@@ -1,0 +1,120 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&family=Barlow:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap');
+
+@theme {
+  /* === KEYSTONE BRAND COLORS (matched exactly from logo) === */
+
+  /* Primary Navy Blue — from the "Key" text and K lettermark */
+  --color-brand-blue:        #1B2E6B;
+  --color-brand-blue-light:  #2A45A0;
+  --color-brand-blue-dark:   #0F1A40;
+
+  /* Primary Red — from the airplane and "stone" text */
+  --color-brand-red:         #D91E18;
+  --color-brand-red-light:   #F02020;
+  --color-brand-red-dark:    #A81410;
+
+  /* Neutral / UI */
+  --color-surface:           #F7F8FC;
+  --color-surface-dark:      #0F1A40;
+
+  /* Typography */
+  --font-sans:    "Nunito", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Barlow", ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply text-slate-900 antialiased;
+  font-family: var(--font-sans);
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+}
+
+/* Glassmorphism utility */
+.glass {
+  @apply bg-white/70 backdrop-blur-md border border-white/20;
+}
+
+/* Standard modern scrollbar (Baseline 2024+) */
+:root {
+  --scrollbar-thumb: #1B2E6B;
+  --scrollbar-track: #F7F8FC;
+  scrollbar-width: thin;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+}
+
+/* Legacy fallback for older WebKit browsers */
+@supports not (scrollbar-color: auto) {
+  :root {
+    scrollbar-width: auto;
+  }
+  ::-webkit-scrollbar {
+    width: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: var(--scrollbar-track);
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--scrollbar-thumb);
+    border-radius: 99px;
+    border: 2px solid var(--scrollbar-track);
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #D91E18;
+  }
+}
+
+/* Selection color — brand blue tint */
+::selection {
+  background: rgba(27, 46, 107, 0.15);
+  color: #1B2E6B;
+}
+
+/* ===== MOBILE OPTIMIZATIONS ===== */
+
+/* Minimum 44px tap targets for all interactive elements */
+button, a, [role="button"] {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+/* Safe area padding for bottom nav on iOS notch devices */
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+/* Prevent text size adjustment on orientation change */
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+/* Smooth momentum scrolling on iOS */
+body {
+  -webkit-overflow-scrolling: touch;
+}
+
+/* Prevent double-tap zoom on buttons */
+button, a {
+  touch-action: manipulation;
+}
+
+/* Disable animations for users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Better image rendering on mobile */
+img {
+  image-rendering: -webkit-optimize-contrast;
+}

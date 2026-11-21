@@ -1,0 +1,78 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        { "type": "host", "value": "keystoneeducations.com" }
+      ],
+      "destination": "https://www.keystoneeducations.com/:path*",
+      "statusCode": 301
+    },
+
+    { "source": "/workforce", "destination": "/manpower-recruitment", "statusCode": 301 },
+    { "source": "/manpower", "destination": "/manpower-recruitment", "statusCode": 301 },
+    { "source": "/recruitment", "destination": "/manpower-recruitment", "statusCode": 301 },
+    { "source": "/jobs", "destination": "/manpower-recruitment", "statusCode": 301 },
+    { "source": "/overseas-jobs", "destination": "/manpower-recruitment", "statusCode": 301 },
+
+    { "source": "/study-abroad", "destination": "/student-consultancy", "statusCode": 301 },
+    { "source": "/students", "destination": "/student-consultancy", "statusCode": 301 },
+    { "source": "/student", "destination": "/student-consultancy", "statusCode": 301 },
+    { "source": "/education", "destination": "/student-consultancy", "statusCode": 301 },
+    { "source": "/education-consultancy", "destination": "/student-consultancy", "statusCode": 301 },
+
+    { "source": "/contact-us", "destination": "/contact", "statusCode": 301 },
+    { "source": "/contacts", "destination": "/contact", "statusCode": 301 },
+    { "source": "/get-in-touch", "destination": "/contact", "statusCode": 301 },
+    { "source": "/about-us", "destination": "/about", "statusCode": 301 },
+    { "source": "/visa", "destination": "/visa-guide", "statusCode": 301 },
+    { "source": "/success", "destination": "/success-stories", "statusCode": 301 },
+
+    { "source": "/country/:id", "destination": "/student-consultancy/study-in-:id-from-bangladesh", "statusCode": 301 },
+    { "source": "/malaysia", "destination": "/student-consultancy/study-in-malaysia-from-bangladesh", "statusCode": 301 },
+    { "source": "/south-korea", "destination": "/student-consultancy/study-in-south-korea-from-bangladesh", "statusCode": 301 },
+    { "source": "/romania", "destination": "/student-consultancy/study-in-romania-from-bangladesh", "statusCode": 301 },
+    { "source": "/cyprus", "destination": "/student-consultancy/study-in-cyprus-from-bangladesh", "statusCode": 301 },
+    { "source": "/hungary", "destination": "/student-consultancy/study-in-hungary-from-bangladesh", "statusCode": 301 },
+    { "source": "/uk", "destination": "/student-consultancy/study-in-uk-from-bangladesh", "statusCode": 301 },
+    { "source": "/canada", "destination": "/student-consultancy/study-in-canada-from-bangladesh", "statusCode": 301 },
+    { "source": "/usa", "destination": "/student-consultancy/study-in-usa-from-bangladesh", "statusCode": 301 },
+    { "source": "/greece", "destination": "/student-consultancy/study-in-greece-from-bangladesh", "statusCode": 301 },
+
+    { "source": "/study-in-malaysia", "destination": "/student-consultancy/study-in-malaysia-from-bangladesh", "statusCode": 301 },
+    { "source": "/study-in-south-korea", "destination": "/student-consultancy/study-in-south-korea-from-bangladesh", "statusCode": 301 },
+    { "source": "/study-in-romania", "destination": "/student-consultancy/study-in-romania-from-bangladesh", "statusCode": 301 },
+    { "source": "/study-in-cyprus", "destination": "/student-consultancy/study-in-cyprus-from-bangladesh", "statusCode": 301 },
+    { "source": "/study-in-hungary", "destination": "/student-consultancy/study-in-hungary-from-bangladesh", "statusCode": 301 }
+  ],
+  "rewrites": [
+    { "source": "/visa-success-score", "destination": "/visa-success-score-v2.html" },
+    { "source": "/districts", "destination": "https://keystone-seo-engine.vercel.app/" },
+    { "source": "/districts/", "destination": "https://keystone-seo-engine.vercel.app/" },
+    { "source": "/districts/:path*/", "destination": "https://keystone-seo-engine.vercel.app/districts/:path*" },
+    { "source": "/districts/:path*", "destination": "https://keystone-seo-engine.vercel.app/districts/:path*" },
+    { "source": "/cyprus-without-ielts/:path*/", "destination": "https://keystone-seo-engine.vercel.app/cyprus-without-ielts/:path*" },
+    { "source": "/cyprus-without-ielts/:path*", "destination": "https://keystone-seo-engine.vercel.app/cyprus-without-ielts/:path*" },
+    { "source": "/romania-prep-year/:path*/", "destination": "https://keystone-seo-engine.vercel.app/romania-prep-year/:path*" },
+    { "source": "/romania-prep-year/:path*", "destination": "https://keystone-seo-engine.vercel.app/romania-prep-year/:path*" },
+    { "source": "/malaysia-fast-eval/:path*/", "destination": "https://keystone-seo-engine.vercel.app/malaysia-fast-eval/:path*" },
+    { "source": "/malaysia-fast-eval/:path*", "destination": "https://keystone-seo-engine.vercel.app/malaysia-fast-eval/:path*" },
+    { "source": "/hungary-schengen/:path*/", "destination": "https://keystone-seo-engine.vercel.app/hungary-schengen/:path*" },
+    { "source": "/hungary-schengen/:path*", "destination": "https://keystone-seo-engine.vercel.app/hungary-schengen/:path*" },
+    { "source": "/south-korea-scholarship/:path*/", "destination": "https://keystone-seo-engine.vercel.app/south-korea-scholarship/:path*" },
+    { "source": "/south-korea-scholarship/:path*", "destination": "https://keystone-seo-engine.vercel.app/south-korea-scholarship/:path*" },
+    { "source": "/ielts-dhanmondi-academy/:path*/", "destination": "https://keystone-seo-engine.vercel.app/ielts-dhanmondi-academy/:path*" },
+    { "source": "/ielts-dhanmondi-academy/:path*", "destination": "https://keystone-seo-engine.vercel.app/ielts-dhanmondi-academy/:path*" },
+    { "source": "/compare", "destination": "https://keystone-seo-engine.vercel.app/compare/" },
+    { "source": "/compare/", "destination": "https://keystone-seo-engine.vercel.app/compare/" },
+    { "source": "/compare/:path*/", "destination": "https://keystone-seo-engine.vercel.app/compare/:path*" },
+    { "source": "/compare/:path*", "destination": "https://keystone-seo-engine.vercel.app/compare/:path*" },
+    { "source": "/counselor", "destination": "https://keystone-counselor-pwa.vercel.app/" },
+    { "source": "/counselor/", "destination": "https://keystone-counselor-pwa.vercel.app/" },
+    { "source": "/counselor/:path*", "destination": "https://keystone-counselor-pwa.vercel.app/:path*" },
+    { "source": "/sitemap-districts.xml", "destination": "https://keystone-seo-engine.vercel.app/sitemap-index.xml" },
+    { "source": "/sitemap-0.xml", "destination": "https://keystone-seo-engine.vercel.app/sitemap-0.xml" },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
