@@ -251,15 +251,12 @@ export default function WorkerCarousel({ showHeader = true }: { showHeader?: boo
         {showHeader && (
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-6">
             <div>
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white border border-black/[0.06] text-[#03203D] text-xs font-mono font-semibold tracking-wide mb-3 shadow-xs">
-                <span className="w-2 h-2 rounded-full bg-[#EB2F33] animate-pulse"></span>
-                <span>VERIFIED VIDEO DOSSIER ARCHIVE</span>
-              </div>
+              <p className="text-xs font-semibold text-[#03203D] uppercase tracking-wider mb-2">Worker Portfolios</p>
               <h2 className="text-3xl sm:text-4xl font-bold text-[#1D1D1F] tracking-tight">
-                Trade-Tested Worker Video Portfolios.
+                Trade-Tested Candidate Video Portfolios.
               </h2>
               <p className="text-sm sm:text-base text-slate-600 max-w-2xl mt-2 font-sans">
-                Evaluate high-definition practical trade test recordings, radiographic weld inspections, and BMET-cleared candidate credentials before booking your demand quota.
+                Review practical trade evaluations, weld assessments, and verified candidate qualifications before reserving your allocation.
               </p>
             </div>
 
@@ -327,14 +324,10 @@ export default function WorkerCarousel({ showHeader = true }: { showHeader?: boo
                 {/* Subtle Vignette */}
                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-black/40" />
 
-                {/* Top Telemetry Header Banner */}
-                <div className="absolute top-3 left-3 right-3 flex items-center justify-between text-[10px] font-mono">
-                  <span className="liquid-glass-dark text-white px-2.5 py-1 rounded-full border border-white/20 font-bold flex items-center gap-1.5">
-                    <span className="w-1.5 h-1.5 rounded-full bg-[#EB2F33] animate-pulse"></span>
-                    BAY TEST VIDEO
-                  </span>
-                  <span className="liquid-glass-dark text-emerald-400 font-bold px-2.5 py-1 rounded-full border border-white/20">
-                    SCORE {worker.tradeTestScore}%
+                {/* Top Right Score Badge */}
+                <div className="absolute top-3 right-3">
+                  <span className="liquid-glass-dark text-emerald-400 font-mono text-[11px] font-semibold px-2.5 py-1 rounded-full border border-white/20">
+                    Score {worker.tradeTestScore}%
                   </span>
                 </div>
 
@@ -349,13 +342,6 @@ export default function WorkerCarousel({ showHeader = true }: { showHeader?: boo
                 <div className="absolute bottom-3 right-3 liquid-glass-dark text-white text-[11px] font-mono px-2.5 py-0.5 rounded-full font-bold flex items-center gap-1 border border-white/20">
                   <Clock className="w-3 h-3 text-slate-300" />
                   <span>{worker.videoDuration}</span>
-                </div>
-
-                {/* Bottom Left Badge */}
-                <div className="absolute bottom-3 left-3">
-                  <span className="liquid-glass-dark text-white text-[10px] font-mono font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full border border-white/20">
-                    {worker.badgeOverlay.split('·')[0]}
-                  </span>
                 </div>
               </div>
 
@@ -496,15 +482,11 @@ export default function WorkerCarousel({ showHeader = true }: { showHeader?: boo
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent" />
 
-                {/* Live Recording Telemetry Overlays */}
-                <div className="absolute top-4 left-4 z-10 font-mono text-[11px] space-y-1">
-                  <div className="liquid-glass-dark text-white px-3 py-1 rounded-full inline-flex items-center gap-1.5 font-bold shadow-md border border-white/20">
-                    <span className="w-2 h-2 rounded-full bg-[#EB2F33] animate-pulse"></span>
-                    <span>1080P 60FPS · TECHNICAL AUDIT LIVE PLAYBACK</span>
-                  </div>
-                  <div className="bg-black/75 text-emerald-400 px-2.5 py-0.5 rounded-full text-[10px]">
-                    TEST STAND: BAY 03 (ISO 9606-1 / AWS D1.1)
-                  </div>
+                {/* Clean Location Tag */}
+                <div className="absolute top-4 left-4 z-10 text-xs">
+                  <span className="liquid-glass-dark text-white px-3 py-1 rounded-full border border-white/20 font-medium">
+                    Dhaka Trade Testing Bay
+                  </span>
                 </div>
 
                 {/* Big Center Play Ring */}
@@ -519,15 +501,15 @@ export default function WorkerCarousel({ showHeader = true }: { showHeader?: boo
                   <div className="w-full h-1.5 bg-white/30 rounded-full overflow-hidden mb-2">
                     <div className="w-2/3 h-full bg-[#EB2F33] rounded-full"></div>
                   </div>
-                  <div className="flex items-center justify-between text-[11px] font-mono text-white">
+                  <div className="flex items-center justify-between text-xs font-mono text-white">
                     <div className="flex items-center gap-3">
                       <span className="text-[#EB2F33] font-bold">02:44</span>
                       <span className="text-slate-400">/</span>
                       <span className="text-slate-300">{selectedWorker.videoDuration}</span>
                       <span className="bg-white/20 px-2 py-0.5 rounded-full text-[10px]">HD 1080p</span>
                     </div>
-                    <div className="text-emerald-400 font-semibold">
-                      INSPECTOR SIGN-OFF: VERIFIED GRADE A
+                    <div className="text-emerald-400 font-medium">
+                      Verified Grade A
                     </div>
                   </div>
                 </div>

@@ -27,12 +27,12 @@ export default function PartnerLogoTicker() {
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
           <div className="flex items-center gap-2">
             <ShieldCheck className="w-4 h-4 text-[#EB2F33]" />
-            <span className="text-xs font-mono font-bold uppercase tracking-widest text-[#03203D]">
-              Accredited International Partner Consortia & Direct Employers
+            <span className="text-xs font-semibold text-[#1D1D1F]">
+              Accredited International Partners & General Contractors
             </span>
           </div>
-          <span className="text-[11px] font-mono text-slate-500">
-            Active European & GCC Supply Agreements · 100% Employer-Pays Principle
+          <span className="text-xs text-slate-500 font-sans">
+            European & GCC Supply Agreements · Ethical Employer-Pays Principle
           </span>
         </div>
       </div>
@@ -52,12 +52,10 @@ export default function PartnerLogoTicker() {
                 <div className="font-extrabold text-xs text-[#03203D] group-hover:text-[#1E40AF] transition-colors whitespace-nowrap font-display">
                   {partner.name}
                 </div>
-                <div className="flex items-center gap-2 text-[10px] font-mono text-slate-500 whitespace-nowrap mt-0.5">
-                  <span className="text-[#03203D] font-semibold">{partner.country}</span>
+                <div className="flex items-center gap-2 text-xs text-slate-500 whitespace-nowrap mt-0.5 font-sans">
+                  <span className="text-[#03203D] font-medium">{partner.country}</span>
                   <span>•</span>
                   <span>{partner.sector}</span>
-                  <span>•</span>
-                  <span className="text-slate-400 font-mono">#{partner.code}</span>
                 </div>
               </div>
             </div>

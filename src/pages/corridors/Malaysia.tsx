@@ -214,7 +214,7 @@ export default function Malaysia() {
       <section id="trades" className="py-20 bg-[#011427] border-b border-[#639CC5]/20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mb-12">
-            <span className="text-xs font-mono font-bold text-[#639CC5] uppercase tracking-widest block mb-2">
+            <span className="text-xs font-semibold text-[#03203D] uppercase tracking-wider mb-2">
               MALAYSIAN INDUSTRY REQUIREMENTS
             </span>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-white font-display">
@@ -252,7 +252,7 @@ export default function Malaysia() {
       <section className="py-20 border-b border-[#639CC5]/20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mb-12">
-            <span className="text-xs font-mono font-bold text-[#639CC5] uppercase tracking-widest block mb-2">
+            <span className="text-xs font-semibold text-[#03203D] uppercase tracking-wider mb-2">
               AUDITED DEPLOYMENT TIMELINE
             </span>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-white font-display">
@@ -284,7 +284,7 @@ export default function Malaysia() {
       <section className="py-20 bg-[#011427] border-b border-[#639CC5]/20">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <span className="text-xs font-mono font-bold text-[#639CC5] uppercase tracking-widest block mb-2">
+            <span className="text-xs font-semibold text-[#03203D] uppercase tracking-wider mb-2">
               FREQUENTLY ASKED QUESTIONS
             </span>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-white font-display">

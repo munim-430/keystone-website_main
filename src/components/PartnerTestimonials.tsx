@@ -59,20 +59,17 @@ const TESTIMONIALS: Testimonial[] = [
 
 export default function PartnerTestimonials() {
   return (
-    <section className="py-20 bg-slate-50 border-b border-slate-200">
+    <section className="py-20 bg-[#FBFBFD] border-b border-black/[0.06]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
         <div className="max-w-3xl mb-12">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-white border border-slate-200 text-[#03203D] text-xs font-mono font-semibold tracking-wide shadow-2xs mb-3">
-            <ShieldCheck className="w-4 h-4 text-[#EB2F33]" />
-            <span>VERIFIED EUROPEAN & GCC CLIENT TESTIMONIALS</span>
-          </div>
-          <h2 className="text-3xl sm:text-4xl font-extrabold text-[#03203D] tracking-tight font-display">
-            Institutional Feedback from Foreign Project Directors.
+          <p className="text-xs font-semibold text-[#03203D] uppercase tracking-wider mb-2">Partner Testimonials</p>
+          <h2 className="text-3xl sm:text-4xl font-bold text-[#1D1D1F] tracking-tight font-sans">
+            Client Feedback from European & GCC Project Directors.
           </h2>
-          <p className="text-sm sm:text-base text-slate-600 mt-2">
-            Read verified case studies from general contractors and industrial employers who mobilize their trade-tested workforce through Keystone Overseas.
+          <p className="text-sm sm:text-base text-slate-600 mt-2 font-sans">
+            Case studies from general contractors and industrial employers who mobilize their technical workforce through Keystone Overseas.
           </p>
         </div>
 
@@ -81,17 +78,17 @@ export default function PartnerTestimonials() {
           {TESTIMONIALS.map((t, i) => (
             <div
               key={i}
-              className="bg-white rounded-2xl border border-slate-200 p-7 shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col justify-between group"
+              className="apple-card bg-white rounded-3xl border border-black/[0.06] p-8 shadow-xs hover:shadow-xl transition-all duration-300 flex flex-col justify-between group"
             >
               <div>
                 {/* Header row with Flag & Project */}
-                <div className="flex items-center justify-between pb-4 mb-4 border-b border-slate-100">
+                <div className="flex items-center justify-between pb-4 mb-4 border-b border-black/[0.04]">
                   <div className="flex items-center gap-2">
                     <span className="text-xl">{t.flag}</span>
-                    <span className="text-xs font-bold text-[#03203D] font-display">{t.corridor}</span>
+                    <span className="text-xs font-bold text-[#03203D]">{t.corridor}</span>
                   </div>
-                  <span className="text-[10px] font-mono text-emerald-800 bg-emerald-50 border border-emerald-200 px-2 py-0.5 rounded font-semibold">
-                    VERIFIED EMPLOYER
+                  <span className="text-xs text-emerald-700 font-medium">
+                    Verified Partner
                   </span>
                 </div>
 

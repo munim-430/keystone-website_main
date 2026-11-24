@@ -57,10 +57,10 @@ export default function Navbar() {
             />
             <div className="hidden sm:block pl-2.5 border-l border-black/[0.08]">
               <span className="block text-[11px] font-bold text-[#03203D] tracking-tight font-sans leading-tight">
-                SOVEREIGN MANPOWER
+                KEYSTONE OVERSEAS
               </span>
-              <span className="block text-[9px] text-[#86868B] font-mono uppercase tracking-widest font-semibold mt-0.5">
-                RL-1939 · BMET VERIFIED
+              <span className="block text-[9px] text-[#86868B] font-mono uppercase tracking-wider font-semibold mt-0.5">
+                RL-1939 · Licensed Manpower Agency
               </span>
             </div>
           </Link>
@@ -145,9 +145,8 @@ export default function Navbar() {
             </a>
 
             {/* 4. Worker Portal */}
-            <Link to="/worker-portal" className="flex items-center gap-1.5 hover:text-[#0071E3] transition-colors">
-              <span>Worker Portfolios</span>
-              <span className="text-[9px] bg-red-100 text-[#EB2F33] font-bold px-1.5 py-0.2 rounded-full font-mono">VIDEOS</span>
+            <Link to="/worker-portal" className="hover:text-[#0071E3] transition-colors">
+              Worker Portfolios
             </Link>
 
             {/* 5. Articles & Intelligence */}
