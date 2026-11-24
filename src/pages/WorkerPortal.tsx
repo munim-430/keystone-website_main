@@ -36,34 +36,6 @@ export default function WorkerPortal() {
   const [isDemandModalOpen, setIsDemandModalOpen] = useState(false);
   const [selectedCountry, setSelectedCountry] = useState('Romania');
 
-  // Candidate Self-Service State (Zero Fee Registration)
-  const [workerName, setWorkerName] = useState('');
-  const [workerPhone, setWorkerPhone] = useState('');
-  const [workerTrade, setWorkerTrade] = useState('6G Pipe Welder');
-  const [workerExp, setWorkerExp] = useState('5-8 Years');
-  const [passportNum, setPassportNum] = useState('');
-  const [regSuccess, setRegSuccess] = useState(false);
-
-  // Status Check State
-  const [statusPassport, setStatusPassport] = useState('');
-  const [statusResult, setStatusResult] = useState<string | null>(null);
-
-  const handleWorkerRegister = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!workerName || !workerPhone) return;
-    setRegSuccess(true);
-  };
-
-  const handleStatusCheck = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (!statusPassport) return;
-    if (statusPassport.toUpperCase().startsWith('A') || statusPassport.toUpperCase().startsWith('B') || statusPassport.toUpperCase().startsWith('E')) {
-      setStatusResult(`Passport ${statusPassport.toUpperCase()}: BMET Smart Card Cleared · Trade Test Grade A · Enrolled for European Corridors (IGI Romania / Poland Voivodeship Type A).`);
-    } else {
-      setStatusResult(`Passport ${statusPassport.toUpperCase()}: Bio-data received. Please report to Dhanmondi HQ Bay 03 for practical trade assessment.`);
-    }
-  };
-
   const filteredGridProfiles = WORKER_PROFILES.filter((worker) => {
     const matchesSearch = worker.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
                           worker.trade.toLowerCase().includes(searchTerm.toLowerCase()) ||
@@ -112,7 +84,7 @@ export default function WorkerPortal() {
               </span>
               <span className="flex items-center gap-1.5">
                 <CheckCircle2 className="w-4 h-4 text-[#EB2F33]" />
-                <span>Zero File Charges / Zero Intermediary</span>
+                <span>Direct Institutional Pipeline · Zero Intermediaries</span>
               </span>
               <span className="flex items-center gap-1.5">
                 <CheckCircle2 className="w-4 h-4 text-blue-400" />
@@ -235,187 +207,69 @@ export default function WorkerPortal() {
         </div>
       </section>
 
-      {/* Section 3: Worker-Side Self-Service Intake (Zero Fee Compliance) */}
-      <section className="py-16 bg-slate-100 border-b border-slate-200">
+      {/* Section 3: Dhanmondi Facility Technical Bays & Employer Invigilation */}
+      <section className="py-16 bg-slate-50 border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid lg:grid-cols-12 gap-10 items-start">
-            
-            {/* Left Column: Artisan Registration & Free Testing */}
-            <div className="lg:col-span-7 bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-mono font-semibold tracking-wide mb-3">
-                <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                <span>100% FREE CANDIDATE INTAKE · statutory labor compliance</span>
+          <div className="grid lg:grid-cols-12 gap-10 items-center">
+            <div className="lg:col-span-7 space-y-4">
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-blue-50 border border-blue-200 text-[#03203D] text-xs font-mono font-semibold tracking-wide">
+                <Factory className="w-4 h-4 text-[#1E40AF]" />
+                <span>DHANMONDI TECHNICAL TESTING BAYS · 4TH FLOOR</span>
               </div>
-
               <h2 className="text-2xl sm:text-3xl font-extrabold text-[#03203D] font-display">
-                Are You a Skilled Tradesperson Seeking Overseas Employment?
+                Employer Trade Invigilation & Live Assessment Audits
               </h2>
-              <p className="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">
-                Keystone Overseas enforces the strict Statutory Compliance Standards. All recruitment expenses, airfare, work permits, and consular fees are funded by verified foreign employers. We never charge candidates for job placement or file opening.
+              <p className="text-sm text-slate-600 leading-relaxed">
+                Foreign general contractors and technical delegates are invited to conduct live on-site trade assessments at our Sobhanbag facility or participate via encrypted, multi-angle HD streaming.
               </p>
-
-              {regSuccess ? (
-                <div className="mt-6 p-4 rounded-xl bg-emerald-50 border border-emerald-300 text-emerald-900 font-mono text-xs space-y-2">
-                  <div className="flex items-center gap-2 font-bold text-emerald-800 text-sm">
-                    <CheckCircle2 className="w-5 h-5 text-emerald-600" />
-                    <span>Application Received Successfully</span>
-                  </div>
-                  <p>
-                    Thank you, {workerName}. Your bio-data has been logged. Our Technical Evaluation team at Dhanmondi HQ will contact you via {workerPhone} to schedule your free trade assessment at Bay 03.
+              <div className="grid sm:grid-cols-2 gap-4 pt-2">
+                <div className="p-4 bg-white rounded-xl border border-slate-200 shadow-2xs">
+                  <h4 className="text-xs font-bold text-[#03203D] uppercase font-mono mb-1">
+                    ISO & EN 9606-1 Welding Bays
+                  </h4>
+                  <p className="text-xs text-slate-600">
+                    Equipped with Lincoln Electric and Miller stations for 3G/4G/6G SMAW, GTAW (TIG), and GMAW (MIG) radiographic testing.
                   </p>
                 </div>
-              ) : (
-                <form onSubmit={handleWorkerRegister} className="mt-6 space-y-4">
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    <div>
-                      <label className="block text-xs font-bold text-slate-700 uppercase tracking-wide font-mono mb-1">
-                        Full Name *
-                      </label>
-                      <input
-                        type="text"
-                        required
-                        placeholder="e.g. Md. Kabir Hossain"
-                        value={workerName}
-                        onChange={(e) => setWorkerName(e.target.value)}
-                        className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-xs text-[#03203D] focus:border-[#03203D] focus:outline-hidden"
-                      />
-                    </div>
-                    <div>
-                      <label className="block text-xs font-bold text-slate-700 uppercase tracking-wide font-mono mb-1">
-                        Mobile Phone / WhatsApp *
-                      </label>
-                      <input
-                        type="tel"
-                        required
-                        placeholder="017XXXXXXXX"
-                        value={workerPhone}
-                        onChange={(e) => setWorkerPhone(e.target.value)}
-                        className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-xs text-[#03203D] focus:border-[#03203D] focus:outline-hidden"
-                      />
-                    </div>
-                  </div>
-
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    <div>
-                      <label className="block text-xs font-bold text-slate-700 uppercase tracking-wide font-mono mb-1">
-                        Primary Trade / Specialization *
-                      </label>
-                      <select
-                        value={workerTrade}
-                        onChange={(e) => setWorkerTrade(e.target.value)}
-                        className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-xs text-[#03203D] focus:border-[#03203D] focus:outline-hidden bg-white"
-                      >
-                        <option value="6G Pipe Welder">6G Pipe Welder (TIG / MIG / SMAW)</option>
-                        <option value="3G Structural Welder">3G Structural Welder</option>
-                        <option value="CNC Lathe / Milling">CNC Lathe & Milling Machinist</option>
-                        <option value="Tower Crane Operator">Heavy Crane Operator (Potain / Liebherr)</option>
-                        <option value="Forklift Operator">Reach Truck & Forklift Driver</option>
-                        <option value="Formwork Carpenter">Formwork & Shuttering Carpenter</option>
-                        <option value="Rebar Bender">Rebar Bender & Steel Fixer</option>
-                        <option value="Industrial Electrician">Industrial MEP & Electrician</option>
-                      </select>
-                    </div>
-                    <div>
-                      <label className="block text-xs font-bold text-slate-700 uppercase tracking-wide font-mono mb-1">
-                        Years of Experience *
-                      </label>
-                      <select
-                        value={workerExp}
-                        onChange={(e) => setWorkerExp(e.target.value)}
-                        className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-xs text-[#03203D] focus:border-[#03203D] focus:outline-hidden bg-white"
-                      >
-                        <option value="1-3 Years">1 to 3 Years</option>
-                        <option value="3-5 Years">3 to 5 Years</option>
-                        <option value="5-8 Years">5 to 8 Years</option>
-                        <option value="8+ Years">8+ Years (Overseas Returnee)</option>
-                      </select>
-                    </div>
-                  </div>
-
-                  <div>
-                    <label className="block text-xs font-bold text-slate-700 uppercase tracking-wide font-mono mb-1">
-                      Passport Number (Optional)
-                    </label>
-                    <input
-                      type="text"
-                      placeholder="e.g. A12345678"
-                      value={passportNum}
-                      onChange={(e) => setPassportNum(e.target.value)}
-                      className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-xs text-[#03203D] focus:border-[#03203D] focus:outline-hidden font-mono"
-                    />
-                  </div>
-
-                  <button
-                    type="submit"
-                    className="w-full bg-[#EB2F33] hover:bg-[#D62226] text-white text-xs font-bold uppercase tracking-wider py-3 rounded-lg shadow-md transition-all flex items-center justify-center gap-2 cursor-pointer"
-                  >
-                    <ShieldCheck className="w-4 h-4" />
-                    <span>Register for Free Trade Test at Dhanmondi HQ</span>
-                  </button>
-
-                  <p className="text-[11px] text-slate-500 font-mono text-center">
-                    Authorized testing facility: {TRADE_FACILITY_ADDRESS}
+                <div className="p-4 bg-white rounded-xl border border-slate-200 shadow-2xs">
+                  <h4 className="text-xs font-bold text-[#03203D] uppercase font-mono mb-1">
+                    CNC & Heavy Machinery Rigs
+                  </h4>
+                  <p className="text-xs text-slate-600">
+                    Standardized test beds for Mazak/Haas CNC lathe, MEP high-voltage setups, and mobile heavy equipment simulators.
                   </p>
-                </form>
-              )}
-            </div>
-
-            {/* Right Column: BMET Smart Card & Visa Status Tracker */}
-            <div className="lg:col-span-5 space-y-6">
-              
-              <div className="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm">
-                <div className="flex items-center gap-2 text-xs font-mono font-bold text-[#03203D] mb-2 uppercase">
-                  <FileCheck className="w-4 h-4 text-[#1E40AF]" />
-                  <span>BMET Smart Card & Clearance Tracker</span>
-                </div>
-                <h3 className="text-lg font-bold text-[#03203D] font-display">
-                  Check Candidate Clearance Status
-                </h3>
-                <p className="text-xs text-slate-600 mt-1">
-                  Enter your passport number to verify BMET database enrollment and work permit filing progress.
-                </p>
-
-                <form onSubmit={handleStatusCheck} className="mt-4 space-y-3">
-                  <div>
-                    <input
-                      type="text"
-                      placeholder="Enter Passport Number (e.g. A01234567)"
-                      value={statusPassport}
-                      onChange={(e) => setStatusPassport(e.target.value)}
-                      className="w-full px-3.5 py-2.5 rounded-lg border border-slate-300 text-xs text-[#03203D] font-mono focus:border-[#03203D] focus:outline-hidden"
-                    />
-                  </div>
-                  <button
-                    type="submit"
-                    className="w-full bg-[#03203D] hover:bg-[#062F59] text-white text-xs font-bold uppercase tracking-wider py-2.5 rounded-lg shadow-xs transition-all cursor-pointer"
-                  >
-                    Verify Status in System
-                  </button>
-                </form>
-
-                {statusResult && (
-                  <div className="mt-4 p-3 rounded-lg bg-blue-50 border border-blue-200 text-xs font-mono text-slate-800">
-                    <p className="font-semibold">{statusResult}</p>
-                  </div>
-                )}
-              </div>
-
-              {/* Regulatory Notice Card */}
-              <div className="bg-amber-50 rounded-2xl p-5 border border-amber-200 text-amber-950 space-y-2">
-                <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider font-mono text-amber-900">
-                  <AlertCircle className="w-4 h-4 text-amber-600" />
-                  <span>Notice Against Fraudulent Sub-Agents</span>
-                </div>
-                <p className="text-xs leading-relaxed">
-                  Keystone Overseas operates solely from our Dhanmondi Headquarters in Dhaka. We have no field middlemen, sub-agents, or district retail brokers. Never pay any cash to unauthorized individuals claiming to represent Keystone Overseas.
-                </p>
-                <div className="pt-2 text-[11px] font-mono text-amber-900 font-bold">
-                  Official B2B Inquiry Desk: {PHONE_DISPLAY}
                 </div>
               </div>
-
             </div>
 
+            <div className="lg:col-span-5 bg-white p-6 sm:p-8 rounded-2xl border border-slate-200 shadow-sm space-y-5">
+              <h3 className="text-lg font-bold text-[#03203D] font-display">
+                Schedule an Employer Audit or Request Video Dossier Vault Access
+              </h3>
+              <p className="text-xs text-slate-600 leading-relaxed">
+                Connect directly with our Dhanmondi technical directorship to reserve testing bays for your upcoming mobilization quota.
+              </p>
+              <div className="space-y-3 pt-2">
+                <button
+                  onClick={() => setIsDemandModalOpen(true)}
+                  className="w-full bg-[#EB2F33] hover:bg-[#D62226] text-white text-xs font-bold uppercase tracking-wider py-3 rounded-lg shadow-md transition-all flex items-center justify-center gap-2 cursor-pointer"
+                >
+                  <FileCheck className="w-4 h-4" />
+                  <span>Submit Workforce Demand Order</span>
+                </button>
+                <a
+                  href={`tel:${PHONE_DISPLAY.replace(/\s+/g, '')}`}
+                  className="w-full bg-[#03203D] hover:bg-[#062F59] text-white text-xs font-bold uppercase tracking-wider py-3 rounded-lg shadow-xs transition-all flex items-center justify-center gap-2 text-center"
+                >
+                  <Phone className="w-4 h-4" />
+                  <span>Direct B2B Desk: {PHONE_DISPLAY}</span>
+                </a>
+              </div>
+              <div className="pt-3 border-t border-slate-100 flex items-center justify-between text-[11px] font-mono text-slate-500">
+                <span>Location: {OFFICE_ADDRESS.split(',')[0]}</span>
+                <span>License: {RECRUITING_LICENSE}</span>
+              </div>
+            </div>
           </div>
         </div>
       </section>

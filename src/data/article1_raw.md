@@ -239,7 +239,7 @@ Candidates pay zero recruitment fees to Keystone Overseas. By eliminating worker
 * **Higher Site Productivity:** Workers focus entirely on project milestones, overtime opportunities, and safe operation rather than debt repayment.
 * **Audit Protection:** European enterprises utilizing EU recovery funds (PNRR) or institutional financing (EIB, EBRD, World Bank) maintain spotless human rights and supply chain compliance records.
 
-### 7.2 The 90-Day Free Candidate Replacement Warranty
+### 7.2 The 90-Day Candidate Replacement Warranty Warranty
 Every technical placement delivered by Keystone Overseas is backed by a contractual **90-Day Free Replacement Warranty**. If a deployed worker fails to satisfy agreed technical competencies or is determined medically unfit within the first 90 calendar days of arrival, Keystone Overseas mobilizes a qualified replacement candidate at zero additional agency cost.
 
 ---

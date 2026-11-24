@@ -1,12 +1,12 @@
 import React from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import { HelmetProvider } from 'react-helmet-async';
-import Navbar from './components/Navbar';
-import Footer from './components/Footer';
-import WhatsAppButton from './components/WhatsAppButton';
-import BottomTabBar from './components/BottomTabBar';
 import ErrorBoundary from './components/ErrorBoundary';
 import ScrollToTop from './components/ScrollToTop';
+
+import B2BLayout from './layouts/B2BLayout';
+import CandidateLayout from './layouts/CandidateLayout';
+import CandidatePortal from './pages/CandidatePortal/CandidatePortal';
 
 import Home from './pages/Home';
 import WorkerPortal from './pages/WorkerPortal';
@@ -18,7 +18,7 @@ import Italy from './pages/corridors/Italy';
 import SaudiArabia from './pages/corridors/SaudiArabia';
 import Malaysia from './pages/corridors/Malaysia';
 import { PrivacyPolicy, TermsOfService } from './pages/LegalPages';
-import { ComplianceStrip, VerifiedSuccessStories } from './components/TrustAndSchema';
+import { VerifiedSuccessStories } from './components/TrustAndSchema';
 
 function RedirectToAcademy() {
   React.useEffect(() => {
@@ -57,56 +57,52 @@ export default function App() {
       <Router>
         <ErrorBoundary>
           <ScrollToTop />
-          <div className="min-h-screen bg-[#03203D] text-slate-100 font-sans selection:bg-[#639CC5]/30 selection:text-white flex flex-col justify-between">
-            <div>
-              <Navbar />
-              <main>
-                <Routes>
-                  {/* B2B Manpower Primary Routes */}
-                  <Route path="/" element={<Home />} />
-                  <Route path="/worker-portal" element={<WorkerPortal />} />
-                  <Route path="/workers" element={<Navigate to="/worker-portal" replace />} />
-                  <Route path="/blog" element={<Blog />} />
-                  <Route path="/blog/:slug" element={<BlogPost />} />
-                  <Route path="/articles" element={<Navigate to="/blog" replace />} />
-                  <Route path="/articles/:slug" element={<Navigate to="/blog/:slug" replace />} />
-                  <Route path="/romania" element={<Romania />} />
-                  <Route path="/poland" element={<Poland />} />
-                  <Route path="/italy" element={<Italy />} />
-                  <Route path="/saudi-arabia" element={<SaudiArabia />} />
-                  <Route path="/malaysia" element={<Malaysia />} />
-                  <Route path="/success-stories" element={<VerifiedSuccessStories />} />
-                  <Route path="/privacy" element={<PrivacyPolicy />} />
-                  <Route path="/terms" element={<TermsOfService />} />
+          <Routes>
+            {/* Standalone Worker-Side Candidate Portal (Isolated Layout & Mobile-First UX) */}
+            <Route path="/candidate" element={<CandidateLayout />}>
+              <Route index element={<CandidatePortal />} />
+              <Route path="*" element={<Navigate to="/candidate" replace />} />
+            </Route>
+            <Route path="/worker-apply" element={<Navigate to="/candidate" replace />} />
 
-                  {/* Legacy Manpower Path Normalization */}
-                  <Route path="/manpower-recruitment" element={<Navigate to="/" replace />} />
-                  <Route path="/manpower-recruitment/:region" element={<Navigate to="/" replace />} />
-                  <Route path="/workforce" element={<Navigate to="/" replace />} />
-                  <Route path="/bn/manpower-recruitment" element={<Navigate to="/" replace />} />
-                  <Route path="/bn/manpower/:region" element={<Navigate to="/" replace />} />
+            {/* Corporate B2B Platform (Standard Navbar, Compliance Strip & B2B Footer) */}
+            <Route element={<B2BLayout />}>
+              <Route path="/" element={<Home />} />
+              <Route path="/worker-portal" element={<WorkerPortal />} />
+              <Route path="/workers" element={<Navigate to="/worker-portal" replace />} />
+              <Route path="/blog" element={<Blog />} />
+              <Route path="/blog/:slug" element={<BlogPost />} />
+              <Route path="/articles" element={<Navigate to="/blog" replace />} />
+              <Route path="/articles/:slug" element={<Navigate to="/blog/:slug" replace />} />
+              <Route path="/romania" element={<Romania />} />
+              <Route path="/poland" element={<Poland />} />
+              <Route path="/italy" element={<Italy />} />
+              <Route path="/saudi-arabia" element={<SaudiArabia />} />
+              <Route path="/malaysia" element={<Malaysia />} />
+              <Route path="/success-stories" element={<VerifiedSuccessStories />} />
+              <Route path="/privacy" element={<PrivacyPolicy />} />
+              <Route path="/terms" element={<TermsOfService />} />
 
-                  {/* Absolute Separation: Student Consultancy Routed to keystoneacademy.bd */}
-                  <Route path="/student-consultancy" element={<RedirectToAcademy />} />
-                  <Route path="/student-consultancy/*" element={<RedirectToAcademy />} />
-                  <Route path="/bn/student-consultancy" element={<RedirectToAcademy />} />
-                  <Route path="/bn/study/*" element={<RedirectToAcademy />} />
-                  <Route path="/bn/guide/*" element={<RedirectToAcademy />} />
-                  <Route path="/districts" element={<RedirectToAcademy />} />
-                  <Route path="/compare" element={<RedirectToAcademy />} />
+              {/* Legacy Manpower Path Normalization */}
+              <Route path="/manpower-recruitment" element={<Navigate to="/" replace />} />
+              <Route path="/manpower-recruitment/:region" element={<Navigate to="/" replace />} />
+              <Route path="/workforce" element={<Navigate to="/" replace />} />
+              <Route path="/bn/manpower-recruitment" element={<Navigate to="/" replace />} />
+              <Route path="/bn/manpower/:region" element={<Navigate to="/" replace />} />
 
-                  {/* Catch-All */}
-                  <Route path="*" element={<NotFound />} />
-                </Routes>
-              </main>
-            </div>
-            <div>
-              <ComplianceStrip />
-              <Footer />
-            </div>
-            <WhatsAppButton />
-            <BottomTabBar />
-          </div>
+              {/* Absolute Separation: Student Consultancy Routed to keystoneacademy.bd */}
+              <Route path="/student-consultancy" element={<RedirectToAcademy />} />
+              <Route path="/student-consultancy/*" element={<RedirectToAcademy />} />
+              <Route path="/bn/student-consultancy" element={<RedirectToAcademy />} />
+              <Route path="/bn/study/*" element={<RedirectToAcademy />} />
+              <Route path="/bn/guide/*" element={<RedirectToAcademy />} />
+              <Route path="/districts" element={<RedirectToAcademy />} />
+              <Route path="/compare" element={<RedirectToAcademy />} />
+
+              {/* Catch-All */}
+              <Route path="*" element={<NotFound />} />
+            </Route>
+          </Routes>
         </ErrorBoundary>
       </Router>
     </HelmetProvider>

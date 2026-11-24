@@ -267,7 +267,7 @@ export const partnerAgencies: PartnerAgency[] = [
     complianceCertifications: [
       'CCNL Metalmeccanico & Alimentare Collective Agreement Compliant',
       'INAIL Workplace Accident Insurance Integrated',
-      'Strict Zero-Fee Recruitment Guarantee'
+      'Strict Statutory Fair Recruitment Guarantee'
     ],
     annualMobilizationCapacity: 250,
     partnershipTenure: 'Active Corridor Since 2022',
@@ -475,7 +475,7 @@ export const partnerAgencies: PartnerAgency[] = [
     complianceCertifications: [
       'QatarEnergy Qualified Maintenance Subcontractor',
       'Qatar Wage Protection System (QWPS) Validated',
-      'Zero-Fee Fair Recruitment Policy (ILO Technical Cooperation Program Aligned)'
+      'Statutory Fair Recruitment Policy (ILO Technical Cooperation Program Aligned)'
     ],
     annualMobilizationCapacity: 500,
     partnershipTenure: 'Active Corridor Since 2019',

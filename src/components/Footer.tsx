@@ -84,10 +84,12 @@ export default function Footer() {
         <div>
           <p>© {new Date().getFullYear()} {BRAND_NAME}. Licensed under the Emigration Ordinance and BMET regulations.</p>
         </div>
-        <div className="flex items-center gap-6">
-          <span className="text-slate-400">Statutory Compliance Framework</span>
+        <div className="flex items-center gap-4 sm:gap-6 flex-wrap">
+          <Link to="/candidate" className="text-[#639CC5] hover:text-white transition-colors font-medium">
+            Candidate Portal (কারিগরি প্রার্থী পোর্টাল)
+          </Link>
           <span>•</span>
-          <span className="text-slate-400">full regulatory compliance</span>
+          <span className="text-slate-400">Statutory Compliance Framework</span>
           <span>•</span>
           <span className="text-slate-400">100% Auditable Dossiers</span>
         </div>

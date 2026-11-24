@@ -189,7 +189,7 @@ export default function Poland() {
               </div>
               <div>
                 <span className="text-slate-300 block text-[10px] uppercase">Replacement Guarantee:</span>
-                <span className="text-white font-bold">90-Day Free Candidate Replacement</span>
+                <span className="text-white font-bold">90-Day Candidate Replacement Warranty</span>
               </div>
             </div>
           </div>
