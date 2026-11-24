@@ -223,18 +223,12 @@ export default function Home() {
             
             {/* Left Column (7 of 12): Pure White Swiss Editorial Card */}
             <div className="lg:col-span-7 space-y-6 bg-white/95 lg:bg-white/90 backdrop-blur-md p-6 sm:p-10 rounded-2xl shadow-2xl border border-slate-200/80">
-              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-md bg-slate-100 border border-slate-200 text-[#03203D] text-xs font-mono font-semibold tracking-wide">
-                <ShieldCheck className="w-4 h-4 text-[#EB2F33]" />
-                <span>B2B CROSS-BORDER WORKFORCE INFRASTRUCTURE</span>
-              </div>
-
-              <h1 className="text-3xl sm:text-5xl lg:text-[3.4rem] font-extrabold text-[#03203D] tracking-tight leading-[1.08] font-display">
-                Institutional Workforce Supply from Bangladesh. <br />
-                <span className="text-[#1E40AF]">Engineered for European Industry & GCC Infrastructure.</span>
+              <h1 className="text-3xl sm:text-5xl lg:text-[3.5rem] font-extrabold text-[#03203D] tracking-tight leading-[1.08] font-display">
+                Institutional Workforce Supply from Bangladesh.
               </h1>
 
               <p className="text-sm sm:text-base text-slate-700 leading-relaxed font-sans max-w-2xl">
-                Keystone Overseas is Bangladesh's sovereign recruitment partner for European staffing aggregators and direct contractors. We deliver fully audited, trade-tested skilled Bangladeshi tradespeople with guaranteed 45-day deployment velocity and 100% regulatory indemnity.
+                Keystone Overseas is Bangladesh's sovereign recruitment partner for international staffing aggregators and direct contractors. We deliver fully audited, trade-tested skilled Bangladeshi tradespeople with guaranteed 45-day deployment velocity and 100% regulatory indemnity.
               </p>
 
               {/* Strict 10% Scarlet Red CTAs */}
@@ -255,41 +249,14 @@ export default function Home() {
                   <span>Explore Worker Portfolios</span>
                 </Link>
               </div>
-
-              {/* Regulatory Trust Badges */}
-              <div className="pt-2 flex flex-wrap items-center gap-y-2 gap-x-6 text-xs text-slate-500 font-mono border-t border-slate-200/80">
-                <span className="flex items-center gap-1.5">
-                  <CheckCircle2 className="w-4 h-4 text-emerald-600" />
-                  <span className="text-slate-800 font-semibold">{RECRUITING_LICENSE.split('(')[0].trim()}</span>
-                </span>
-                <span className="flex items-center gap-1.5">
-                  <CheckCircle2 className="w-4 h-4 text-[#1E40AF]" />
-                  <span className="text-slate-800 font-semibold">BMET & BOESL Integrated</span>
-                </span>
-                <span className="flex items-center gap-1.5">
-                  <CheckCircle2 className="w-4 h-4 text-[#EB2F33]" />
-                  <span className="text-slate-800 font-semibold">Strict Employer Pays Principle</span>
-                </span>
-              </div>
             </div>
 
-            {/* Right Column (5 of 12): Live Telemetry & Verified Candidate Proof Card */}
+            {/* Right Column (5 of 12): Clean Candidate Proof Card */}
             <div className="lg:col-span-5 space-y-4">
-              {/* Telemetry Badge */}
-              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#03203D]/90 backdrop-blur-md border border-white/20 text-white text-xs font-mono shadow-xl">
-                <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse" />
-                <span className="font-bold">LIVE TELEMETRY: BUCHAREST INFRASTRUCTURE</span>
-                <span className="text-slate-400">·</span>
-                <span className="text-emerald-300 font-semibold">100% BANGLADESHI CREW</span>
-              </div>
-
               {/* Tactile B2B Candidate Dossier Card */}
               <div className="bg-white/95 backdrop-blur-md rounded-2xl p-5 shadow-2xl border-2 border-[#03203D] text-slate-800">
                 <div className="flex items-center justify-between pb-3 mb-3 border-b border-slate-100 font-mono text-[11px]">
-                  <span className="text-[#03203D] font-bold">ACTIVE CANDIDATE DOSSIER</span>
-                  <span className="text-emerald-700 font-semibold bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">
-                    VERIFIED DEPLOYABLE
-                  </span>
+                  <span className="text-[#03203D] font-bold">CANDIDATE DOSSIER #BD-RO-8421</span>
                 </div>
 
                 <div className="grid grid-cols-2 gap-3 text-xs font-mono mb-4">

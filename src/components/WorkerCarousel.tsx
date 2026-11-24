@@ -254,10 +254,6 @@ export default function WorkerCarousel({ showHeader = true }: { showHeader?: boo
         {showHeader && (
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-8 gap-6">
             <div>
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-white border border-slate-200 text-[#03203D] text-xs font-mono font-semibold tracking-wide shadow-xs mb-3">
-                <span className="w-2 h-2 rounded-full bg-[#EB2F33] animate-pulse"></span>
-                <span>VERIFIED B2B CANDIDATE DOSSIERS · DHANMONDI TRADE BAYS</span>
-              </div>
               <h2 className="text-3xl sm:text-4xl font-extrabold text-[#03203D] tracking-tight font-display">
                 Trade-Tested Worker Video Portfolios.
               </h2>

@@ -97,11 +97,6 @@ export default function WorkerPortal() {
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="max-w-3xl space-y-4">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-white/10 border border-white/20 text-white text-xs font-mono font-semibold tracking-wide">
-              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-              <span>LIVE B2B WORKER TALENT REPOSITORY · {RECRUITING_LICENSE}</span>
-            </div>
-
             <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight font-display">
               Worker Video Portfolios & Trade Testing Vault.
             </h1>

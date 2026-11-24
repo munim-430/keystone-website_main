@@ -47,31 +47,6 @@ export default function Navbar() {
 
   return (
     <>
-      {/* 01. Top Regulatory Compliance Strip */}
-      <div className="bg-[#03203D] text-slate-200 text-[11px] font-mono py-1.5 px-4 border-b border-[#03203D]">
-        <div className="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
-          <div className="flex items-center gap-3">
-            <span className="flex items-center gap-1.5 text-emerald-300 font-semibold">
-              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-              {RECRUITING_LICENSE}
-            </span>
-            <span className="hidden lg:inline text-slate-500">|</span>
-            <span className="hidden lg:inline text-slate-300">{BMET_CLEARANCE}</span>
-            <span className="hidden xl:inline text-slate-500">|</span>
-            <span className="hidden xl:inline text-blue-200">{ETHICAL_STANDARD}</span>
-          </div>
-
-          <div className="flex items-center gap-4">
-            <a href={`tel:${PHONE_DISPLAY.replace(/\s+/g, '')}`} className="flex items-center gap-1 text-white hover:text-[#EB2F33] transition-colors">
-              <Phone className="w-3 h-3 text-[#EB2F33]" />
-              <span>B2B Desk: {PHONE_DISPLAY}</span>
-            </a>
-            <span className="text-slate-500">|</span>
-            <span className="text-slate-300">Dhanmondi HQ, Dhaka</span>
-          </div>
-        </div>
-      </div>
-
       {/* Main Corporate Header — 60% White Background with 30% Egyptian Blue Typography & 10% Scarlet Red CTA */}
       <nav className="bg-white/95 border-b border-slate-200 sticky top-0 z-40 backdrop-blur-xl shadow-xs">
         <div className="max-w-7xl mx-auto px-4 h-20 flex items-center justify-between">
