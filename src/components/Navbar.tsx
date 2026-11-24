@@ -173,6 +173,13 @@ export default function Navbar() {
             <a href="/#trade-testing" className="hover:text-[#1E40AF] transition-colors">
               Trade Testing Bays
             </a>
+
+            {/* 5. Worker Portal (Video Archive) */}
+            <Link to="/worker-portal" className="flex items-center gap-1.5 hover:text-[#1E40AF] transition-colors font-semibold">
+              <span className="w-1.5 h-1.5 rounded-full bg-[#EB2F33] animate-pulse"></span>
+              <span>Worker Portal</span>
+              <span className="text-[9px] bg-red-100 text-[#EB2F33] font-bold px-1.5 py-0.2 rounded font-mono">VIDEOS</span>
+            </Link>
           </div>
 
           {/* Rightmost Primary CTA — 10% Scarlet Red */}
@@ -231,6 +238,14 @@ export default function Navbar() {
               >
                 Trade Testing Bays
               </a>
+              <Link 
+                to="/worker-portal" 
+                className="px-2 py-1.5 text-sm font-semibold text-[#EB2F33] flex items-center gap-2"
+                onClick={() => setMobileMenuOpen(false)}
+              >
+                <span className="w-2 h-2 rounded-full bg-[#EB2F33] animate-pulse"></span>
+                <span>Worker Portal & Video Dossiers</span>
+              </Link>
               <button
                 onClick={() => { setMobileMenuOpen(false); setIsModalOpen(true); }}
                 className="w-full mt-2 bg-[#EB2F33] hover:bg-[#D62226] text-white text-xs font-bold uppercase tracking-wider py-3 rounded-lg shadow-md flex items-center justify-center gap-2"

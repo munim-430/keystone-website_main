@@ -34,6 +34,7 @@ import {
   WHATSAPP_B2B 
 } from '../constants';
 import DemandOrderModal from '../components/DemandOrderModal';
+import WorkerCarousel from '../components/WorkerCarousel';
 
 export default function Home() {
   const [modalOpen, setModalOpen] = useState(false);
@@ -199,27 +200,41 @@ export default function Home() {
       </Helmet>
 
       {/* =========================================================================
-          SECTION 02: ASYMMETRICAL EDITORIAL SPLIT HERO
+          SECTION 02: FULL-WIDTH HERO WITH BANGLADESHI WORKFORCE IN EUROPE
+          Big photo covering the full hero page with authentic Bangladeshi tradespeople
           Color Discipline: 60% Pure White Canvas | 30% Egyptian Blue (#03203D) | 10% Scarlet Red (#EB2F33)
       ========================================================================== */}
-      <section className="relative pt-10 pb-16 md:pt-16 md:pb-24 overflow-hidden bg-white border-b border-slate-200">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <section className="relative min-h-[640px] md:min-h-[720px] lg:min-h-[760px] flex items-center overflow-hidden border-b border-slate-200">
+        {/* Full Hero Big Photographic Backdrop — Authentic Bangladeshi Workers in Europe */}
+        <div className="absolute inset-0 z-0">
+          <img 
+            src="/hero-bangladeshi-workers-europe.jpg" 
+            alt="Skilled Bangladeshi industrial construction workers actively assembling structural steel on a European project" 
+            className="w-full h-full object-cover object-center scale-105"
+            loading="eager"
+          />
+          {/* Dual Multi-Stop Gradients: Guarantees 100% Crisp Legibility while keeping the authentic workers vivid */}
+          <div className="absolute inset-0 bg-gradient-to-r from-white via-white/95 via-50% to-white/40 lg:to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-white via-transparent to-black/30" />
+        </div>
+
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full py-16 md:py-24">
           <div className="grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
             
-            {/* Left Column (7 of 12 = 58%): Pure White Swiss Editorial Layout */}
-            <div className="lg:col-span-7 space-y-6">
+            {/* Left Column (7 of 12): Pure White Swiss Editorial Card */}
+            <div className="lg:col-span-7 space-y-6 bg-white/95 lg:bg-white/90 backdrop-blur-md p-6 sm:p-10 rounded-2xl shadow-2xl border border-slate-200/80">
               <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-md bg-slate-100 border border-slate-200 text-[#03203D] text-xs font-mono font-semibold tracking-wide">
                 <ShieldCheck className="w-4 h-4 text-[#EB2F33]" />
                 <span>B2B CROSS-BORDER WORKFORCE INFRASTRUCTURE</span>
               </div>
 
-              <h1 className="text-4xl sm:text-5xl lg:text-[3.6rem] font-extrabold text-[#03203D] tracking-tight leading-[1.08] font-display">
+              <h1 className="text-3xl sm:text-5xl lg:text-[3.4rem] font-extrabold text-[#03203D] tracking-tight leading-[1.08] font-display">
                 Institutional Workforce Supply from Bangladesh. <br />
                 <span className="text-[#1E40AF]">Engineered for European Industry & GCC Infrastructure.</span>
               </h1>
 
-              <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-sans max-w-2xl">
-                Keystone Overseas is Bangladesh's sovereign recruitment partner for European staffing aggregators and direct contractors. We deliver fully audited, trade-tested skilled personnel with guaranteed 45-day deployment velocity and 100% regulatory indemnity.
+              <p className="text-sm sm:text-base text-slate-700 leading-relaxed font-sans max-w-2xl">
+                Keystone Overseas is Bangladesh's sovereign recruitment partner for European staffing aggregators and direct contractors. We deliver fully audited, trade-tested skilled Bangladeshi tradespeople with guaranteed 45-day deployment velocity and 100% regulatory indemnity.
               </p>
 
               {/* Strict 10% Scarlet Red CTAs */}
@@ -232,105 +247,85 @@ export default function Home() {
                   <span>Request Manpower Sourcing</span>
                 </button>
 
-                <a
-                  href="#corridors"
+                <Link
+                  to="/worker-portal"
                   className="bg-white hover:bg-slate-50 border-2 border-[#03203D] text-[#03203D] font-bold text-sm px-7 py-4 rounded-xl transition-all flex items-center gap-2"
                 >
-                  <span>Explore Active Corridors</span>
-                  <ArrowRight className="w-4 h-4 text-[#1E40AF]" />
-                </a>
+                  <Play className="w-4 h-4 text-[#EB2F33] fill-[#EB2F33]" />
+                  <span>Explore Worker Portfolios</span>
+                </Link>
               </div>
 
               {/* Regulatory Trust Badges */}
-              <div className="pt-4 flex flex-wrap items-center gap-y-2 gap-x-6 text-xs text-slate-500 font-mono">
+              <div className="pt-2 flex flex-wrap items-center gap-y-2 gap-x-6 text-xs text-slate-500 font-mono border-t border-slate-200/80">
                 <span className="flex items-center gap-1.5">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600" />
-                  <span className="text-slate-700 font-semibold">{RECRUITING_LICENSE.split('(')[0].trim()}</span>
+                  <span className="text-slate-800 font-semibold">{RECRUITING_LICENSE.split('(')[0].trim()}</span>
                 </span>
                 <span className="flex items-center gap-1.5">
                   <CheckCircle2 className="w-4 h-4 text-[#1E40AF]" />
-                  <span className="text-slate-700 font-semibold">BMET & BOESL Integrated</span>
+                  <span className="text-slate-800 font-semibold">BMET & BOESL Integrated</span>
                 </span>
                 <span className="flex items-center gap-1.5">
                   <CheckCircle2 className="w-4 h-4 text-[#EB2F33]" />
-                  <span className="text-slate-700 font-semibold">Strict Employer Pays Principle</span>
+                  <span className="text-slate-800 font-semibold">Strict Employer Pays Principle</span>
                 </span>
               </div>
             </div>
 
-            {/* Right Column (5 of 12 = 42%): Cinematic Documentary Visual & Candidate Proof Card */}
-            <div className="lg:col-span-5">
-              <div className="relative rounded-2xl overflow-hidden shadow-2xl border-2 border-[#03203D] bg-[#03203D]">
-                
-                {/* Authentic Industrial Photography: Real 6G Welder & Structural Fabrication */}
-                <div className="relative h-[440px] sm:h-[480px] w-full overflow-hidden">
-                  <img 
-                    src="/hero-welder.jpg" 
-                    alt="Certified 6G Welder testing at Dhanmondi Technical Bays for European deployment" 
-                    className="w-full h-full object-cover object-center scale-105 hover:scale-100 transition-transform duration-700 ease-out"
-                    loading="eager"
-                  />
-                  {/* Subtle Cinematic Dual-Tone Vignette (Egyptian Blue #03203D) */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#03203D] via-[#03203D]/40 to-transparent" />
+            {/* Right Column (5 of 12): Live Telemetry & Verified Candidate Proof Card */}
+            <div className="lg:col-span-5 space-y-4">
+              {/* Telemetry Badge */}
+              <div className="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-[#03203D]/90 backdrop-blur-md border border-white/20 text-white text-xs font-mono shadow-xl">
+                <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse" />
+                <span className="font-bold">LIVE TELEMETRY: BUCHAREST INFRASTRUCTURE</span>
+                <span className="text-slate-400">·</span>
+                <span className="text-emerald-300 font-semibold">100% BANGLADESHI CREW</span>
+              </div>
+
+              {/* Tactile B2B Candidate Dossier Card */}
+              <div className="bg-white/95 backdrop-blur-md rounded-2xl p-5 shadow-2xl border-2 border-[#03203D] text-slate-800">
+                <div className="flex items-center justify-between pb-3 mb-3 border-b border-slate-100 font-mono text-[11px]">
+                  <span className="text-[#03203D] font-bold">ACTIVE CANDIDATE DOSSIER</span>
+                  <span className="text-emerald-700 font-semibold bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">
+                    VERIFIED DEPLOYABLE
+                  </span>
                 </div>
 
-                {/* Top-Left Live Video Telemetry Pill */}
-                <div className="absolute top-4 left-4 z-20">
-                  <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#03203D]/90 backdrop-blur-md border border-white/20 text-white text-[11px] font-mono shadow-lg">
-                    <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-                    <span className="font-bold">BAY 03: LIVE TRADE TESTING</span>
-                    <span className="text-slate-400">·</span>
-                    <span className="text-emerald-300 font-semibold">ISO 9606-1 AWS</span>
+                <div className="grid grid-cols-2 gap-3 text-xs font-mono mb-4">
+                  <div>
+                    <span className="text-slate-400 block text-[10px] uppercase">Candidate Skill:</span>
+                    <span className="text-[#03203D] font-bold">6G Pipe Welder (TIG/MIG)</span>
+                  </div>
+                  <div>
+                    <span className="text-slate-400 block text-[10px] uppercase">Active Deployment:</span>
+                    <span className="text-[#1E40AF] font-bold">Romania (Bucharest Lot 2)</span>
+                  </div>
+                  <div>
+                    <span className="text-slate-400 block text-[10px] uppercase">Radiographic X-Ray:</span>
+                    <span className="text-emerald-600 font-bold">100% Pass (Grade A)</span>
+                  </div>
+                  <div>
+                    <span className="text-slate-400 block text-[10px] uppercase">Turnaround SLA:</span>
+                    <span className="text-[#EB2F33] font-bold">45 Days Mobilization</span>
                   </div>
                 </div>
 
-                {/* Bottom Overlay: Tactile B2B Candidate Dossier Card */}
-                <div className="absolute bottom-4 left-4 right-4 z-20">
-                  <div className="bg-white/95 backdrop-blur-md rounded-xl p-4 shadow-xl border border-slate-200 text-slate-800">
-                    <div className="flex items-center justify-between pb-2 mb-2 border-b border-slate-100 font-mono text-[11px]">
-                      <span className="text-[#03203D] font-bold">DOSSIER #BD-RO-8421</span>
-                      <span className="text-emerald-700 font-semibold bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">
-                        VERIFIED DEPLOYABLE
-                      </span>
-                    </div>
-
-                    <div className="grid grid-cols-2 gap-2 text-xs font-mono mb-3">
-                      <div>
-                        <span className="text-slate-400 block text-[10px] uppercase">Candidate Skill:</span>
-                        <span className="text-[#03203D] font-bold">6G Pipe Welder (TIG/MIG)</span>
-                      </div>
-                      <div>
-                        <span className="text-slate-400 block text-[10px] uppercase">Allocated Quota:</span>
-                        <span className="text-[#1E40AF] font-bold">Romania (Bucharest Lot 2)</span>
-                      </div>
-                      <div>
-                        <span className="text-slate-400 block text-[10px] uppercase">Radiographic X-Ray:</span>
-                        <span className="text-emerald-600 font-bold">100% Pass (Grade A)</span>
-                      </div>
-                      <div>
-                        <span className="text-slate-400 block text-[10px] uppercase">Turnaround SLA:</span>
-                        <span className="text-[#EB2F33] font-bold">45 Days Arrival</span>
-                      </div>
-                    </div>
-
-                    <div className="flex items-center gap-2 pt-2 border-t border-slate-100">
-                      <button
-                        onClick={() => openDemandModal('Romania')}
-                        className="flex-1 bg-[#03203D] hover:bg-[#062F59] text-white text-xs font-bold py-2 rounded-lg transition-colors flex items-center justify-center gap-1.5 cursor-pointer"
-                      >
-                        <Video className="w-3.5 h-3.5 text-blue-300" />
-                        <span>Inspect Trade Video File</span>
-                      </button>
-                      <button
-                        onClick={() => openDemandModal('Romania')}
-                        className="bg-[#EB2F33] hover:bg-[#D62226] text-white text-xs font-bold px-3 py-2 rounded-lg transition-colors cursor-pointer"
-                      >
-                        Claim Quota
-                      </button>
-                    </div>
-                  </div>
+                <div className="flex items-center gap-2 pt-2 border-t border-slate-100">
+                  <Link
+                    to="/worker-portal"
+                    className="flex-1 bg-[#03203D] hover:bg-[#062F59] text-white text-xs font-bold py-2.5 rounded-lg transition-colors flex items-center justify-center gap-1.5 cursor-pointer text-center"
+                  >
+                    <Play className="w-3.5 h-3.5 text-[#EB2F33] fill-[#EB2F33]" />
+                    <span>Watch Trade Test Video</span>
+                  </Link>
+                  <button
+                    onClick={() => openDemandModal('Romania')}
+                    className="bg-[#EB2F33] hover:bg-[#D62226] text-white text-xs font-bold px-4 py-2.5 rounded-lg transition-colors cursor-pointer"
+                  >
+                    Claim Quota
+                  </button>
                 </div>
-
               </div>
             </div>
 
@@ -370,6 +365,11 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* =========================================================================
+          SECTION 03.5: WORKER VIDEO PORTFOLIOS CAROUSEL (YouTube-Style Thumbnails)
+      ========================================================================== */}
+      <WorkerCarousel showHeader={true} />
 
       {/* =========================================================================
           SECTION 04: WHO WE SERVE (Client Segmentation — Crisp White Cards)

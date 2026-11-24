@@ -9,6 +9,7 @@ import ErrorBoundary from './components/ErrorBoundary';
 import ScrollToTop from './components/ScrollToTop';
 
 import Home from './pages/Home';
+import WorkerPortal from './pages/WorkerPortal';
 import Romania from './pages/corridors/Romania';
 import Poland from './pages/corridors/Poland';
 import Italy from './pages/corridors/Italy';
@@ -61,6 +62,8 @@ export default function App() {
                 <Routes>
                   {/* B2B Manpower Primary Routes */}
                   <Route path="/" element={<Home />} />
+                  <Route path="/worker-portal" element={<WorkerPortal />} />
+                  <Route path="/workers" element={<Navigate to="/worker-portal" replace />} />
                   <Route path="/romania" element={<Romania />} />
                   <Route path="/poland" element={<Poland />} />
                   <Route path="/italy" element={<Italy />} />
