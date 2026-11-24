@@ -50,18 +50,22 @@ export default function Navbar() {
       {/* Main Corporate Header — 60% White Background with 30% Egyptian Blue Typography & 10% Scarlet Red CTA */}
       <nav className="bg-white/95 border-b border-slate-200 sticky top-0 z-40 backdrop-blur-xl shadow-xs">
         <div className="max-w-7xl mx-auto px-4 h-20 flex items-center justify-between">
-          {/* Executive Brandmark */}
+          {/* Executive Brandmark with Official PNG Logo */}
           <Link to="/" className="flex items-center gap-3 group">
-            <div className="w-10 h-10 rounded-xl bg-[#03203D] border border-[#03203D] flex items-center justify-center text-white shadow-md group-hover:bg-[#062F59] transition-all">
-              <Building2 className="w-5 h-5 text-white" />
+            <div className="h-11 flex items-center bg-white/80 backdrop-blur-xs px-2 py-1 rounded-xl border border-slate-200 shadow-2xs group-hover:border-[#03203D] transition-all">
+              <img 
+                src="/logo no background.png" 
+                alt="Keystone Overseas Official Logo" 
+                className="h-9 sm:h-10 w-auto object-contain transition-transform group-hover:scale-105"
+              />
             </div>
-            <div>
-              <div className="text-xl font-extrabold text-[#03203D] tracking-tight flex items-center gap-1.5 font-display">
+            <div className="hidden sm:block">
+              <div className="text-lg font-extrabold text-[#03203D] tracking-tight flex items-center gap-1.5 font-display leading-tight">
                 <span>KEYSTONE</span>
                 <span className="text-[#1E40AF]">OVERSEAS</span>
               </div>
-              <span className="block text-[9px] text-[#03203D]/70 font-mono uppercase tracking-widest font-semibold">
-                Licensed Cross-Border Staffing
+              <span className="block text-[8.5px] text-[#03203D]/70 font-mono uppercase tracking-widest font-semibold">
+                Licensed Cross-Border Staffing · RL-1939
               </span>
             </div>
           </Link>
@@ -155,6 +159,11 @@ export default function Navbar() {
               <span>Worker Portal</span>
               <span className="text-[9px] bg-red-100 text-[#EB2F33] font-bold px-1.5 py-0.2 rounded font-mono">VIDEOS</span>
             </Link>
+
+            {/* 6. Articles & Intelligence */}
+            <Link to="/blog" className="hover:text-[#1E40AF] transition-colors">
+              Articles & Intelligence
+            </Link>
           </div>
 
           {/* Rightmost Primary CTA — 10% Scarlet Red */}
@@ -220,6 +229,13 @@ export default function Navbar() {
               >
                 <span className="w-2 h-2 rounded-full bg-[#EB2F33] animate-pulse"></span>
                 <span>Worker Portal & Video Dossiers</span>
+              </Link>
+              <Link 
+                to="/blog" 
+                className="px-2 py-1.5 text-sm font-semibold text-[#03203D] hover:text-[#1E40AF]"
+                onClick={() => setMobileMenuOpen(false)}
+              >
+                Articles & Intelligence
               </Link>
               <button
                 onClick={() => { setMobileMenuOpen(false); setIsModalOpen(true); }}

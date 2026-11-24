@@ -10,6 +10,8 @@ import ScrollToTop from './components/ScrollToTop';
 
 import Home from './pages/Home';
 import WorkerPortal from './pages/WorkerPortal';
+import Blog from './pages/Blog';
+import BlogPost from './pages/BlogPost';
 import Romania from './pages/corridors/Romania';
 import Poland from './pages/corridors/Poland';
 import Italy from './pages/corridors/Italy';
@@ -64,6 +66,10 @@ export default function App() {
                   <Route path="/" element={<Home />} />
                   <Route path="/worker-portal" element={<WorkerPortal />} />
                   <Route path="/workers" element={<Navigate to="/worker-portal" replace />} />
+                  <Route path="/blog" element={<Blog />} />
+                  <Route path="/blog/:slug" element={<BlogPost />} />
+                  <Route path="/articles" element={<Navigate to="/blog" replace />} />
+                  <Route path="/articles/:slug" element={<Navigate to="/blog/:slug" replace />} />
                   <Route path="/romania" element={<Romania />} />
                   <Route path="/poland" element={<Poland />} />
                   <Route path="/italy" element={<Italy />} />
