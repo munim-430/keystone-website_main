@@ -1,29 +1,22 @@
 export const BRAND_NAME = 'Keystone Overseas';
-export const BRAND_SLOGAN = 'Your Pathway Beyond Borders';
-export const ACADEMY_NAME = 'Keystone Academy';
+export const BRAND_TAGLINE = 'Global Workforce Infrastructure & Cross-Border Staffing';
+export const BRAND_DOMAIN = 'keystoneoverseasbd.com';
+export const BRAND_URL = 'https://www.keystoneoverseasbd.com';
+
+export const RECRUITING_LICENSE = 'RL-XXXX (Approved by Ministry of Expatriates\' Welfare & Overseas Employment)';
+export const BMET_CLEARANCE = 'Bureau of Manpower, Employment and Training (BMET) & BOESL Integrated';
+export const ETHICAL_STANDARD = 'RBA 7.0 & JTKSM Act 1955 Section 60K (Strict Employer Pays Principle)';
 
 export const WHATSAPP_NUMBER = '8801941646278';
-export const WHATSAPP_DISPLAY = '+880 1941 646278';
-export const WHATSAPP_BASE = `https://wa.me/${WHATSAPP_NUMBER}`;
-export const WHATSAPP_CONSULTATION = `${WHATSAPP_BASE}?text=Hi%2C%20I%20want%20a%20free%20consultation%20about%20studying%20abroad.`;
+export const PHONE_DISPLAY = '+880 1941 646278';
+export const WHATSAPP_B2B = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
+  'Hello Keystone Overseas. We are an international employer / staffing agency inquiring about a B2B manpower recruitment quota.'
+)}`;
 
-export const FACEBOOK_URL = 'https://www.facebook.com/share/187gaTjhFD/';
-export const GOOGLE_BUSINESS_CID = '6892951774391999820';
-export const GOOGLE_PLACE_ID = 'ChIJleKDZRu5VTcR2DHMQKuSry0';
-export const GOOGLE_MAPS_URL = `https://www.google.com/maps?cid=${GOOGLE_BUSINESS_CID}`;
-export const GOOGLE_REVIEW_URL = `https://www.google.com/maps?cid=${GOOGLE_BUSINESS_CID}`;
-export const GOOGLE_MAPS_LOCATOR_URL = 'https://storage.googleapis.com/maps-solutions-dz1ep39qyn/locator-plus/aa81/locator-plus.html';
-export const CONTACT_EMAIL = 'munim@keystoneoverseasbd.com';
-export const SECONDARY_CONTACT_EMAIL = 'Fahim@keystoneoverseasbd.com';
-export const OFFICE_ADDRESS = '4th Floor, House 5/4, Sobhanbag, Sobhanbag Road No. 16, Dhaka 1207, Bangladesh';
-export const OFFICE_HOURS = 'Sat–Thu: 10am–7pm';
+export const B2B_EMAIL = 'b2b@keystoneoverseasbd.com';
+export const COMPLIANCE_EMAIL = 'compliance@keystoneoverseasbd.com';
+export const OPERATIONS_EMAIL = 'munim@keystoneoverseasbd.com';
 
-// Form Destination Email
-export const INQUIRY_EMAIL = CONTACT_EMAIL;
-export const EMAILJS_SERVICE_ID = 'YOUR_EMAILJS_SERVICE_ID';
-export const EMAILJS_TEMPLATE_ID = 'YOUR_EMAILJS_TEMPLATE_ID';
-export const EMAILJS_PUBLIC_KEY = 'YOUR_EMAILJS_PUBLIC_KEY';
-
-// Tawk.to
-export const TAWKTO_PROPERTY_ID = 'YOUR_TAWKTO_PROPERTY_ID';
-export const TAWKTO_WIDGET_ID = '1ib0000000';
+export const OFFICE_ADDRESS = '4th Floor, House 5/4, Sobhanbag, Road No. 16, Dhanmondi, Dhaka 1207, Bangladesh';
+export const TRADE_FACILITY_ADDRESS = 'Dhanmondi Technical Screening Facility & Welding Testing Bays, Dhaka, Bangladesh';
+export const OFFICE_HOURS = 'Sun–Thu: 9:00 AM – 6:00 PM (GMT+6) | 24/7 B2B Emergency Consular Desk';

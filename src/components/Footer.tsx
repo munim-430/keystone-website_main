@@ -1,72 +1,108 @@
+import React from 'react';
 import { Link } from 'react-router-dom';
-import { Facebook, Mail, Phone, MapPin, GraduationCap, BriefcaseBusiness } from 'lucide-react';
-import { BRAND_SLOGAN, CONTACT_EMAIL, SECONDARY_CONTACT_EMAIL, OFFICE_ADDRESS, WHATSAPP_DISPLAY, WHATSAPP_NUMBER, FACEBOOK_URL } from '../constants';
+import { Building2, ShieldCheck, Mail, Phone, MapPin, ExternalLink } from 'lucide-react';
+import { 
+  BRAND_NAME, 
+  BRAND_TAGLINE, 
+  BRAND_DOMAIN, 
+  B2B_EMAIL, 
+  PHONE_DISPLAY, 
+  OFFICE_ADDRESS, 
+  RECRUITING_LICENSE, 
+  BMET_CLEARANCE 
+} from '../constants';
 
-const Footer = () => {
-  const currentYear = new Date().getFullYear();
-
+export default function Footer() {
   return (
-    <footer className="bg-brand-blue-dark text-slate-300 pt-14 pb-8">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
-          <div>
-            <div className="flex items-center gap-2 mb-3">
-              <img src="/logo.png" alt="Keystone Overseas" className="h-10 w-auto" />
-              <span className="font-black text-xl text-white">Keystone<span className="text-brand-red">Overseas</span></span>
+    <footer className="bg-[#011427] text-slate-400 text-sm border-t border-[#639CC5]/20 pt-16 pb-12 px-4 font-sans">
+      <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-[#639CC5]/15">
+        {/* Brand & Corporate Overview */}
+        <div className="lg:col-span-2 space-y-4">
+          <div className="flex items-center gap-3">
+            <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-[#011427] to-[#062F59] border border-[#639CC5]/40 flex items-center justify-center text-white shadow-md">
+              <Building2 className="w-5 h-5 text-[#639CC5]" />
             </div>
-            <p className="text-white font-bold tracking-wide mb-4">{BRAND_SLOGAN}</p>
-            <p className="text-slate-400 leading-relaxed mb-5">Overseas education and manpower support from Bangladesh, operated as two separate workflows with evidence-first public claims.</p>
-            <div className="flex gap-3">
-              <a href={FACEBOOK_URL} target="_blank" rel="noreferrer" aria-label="Facebook" className="bg-slate-800 p-3 rounded-full hover:bg-brand-blue"><Facebook size={18} /></a>
-              <a href={`mailto:${CONTACT_EMAIL}`} aria-label="Email" className="bg-slate-800 p-3 rounded-full hover:bg-brand-blue"><Mail size={18} /></a>
-              <a href={`https://wa.me/${WHATSAPP_NUMBER}`} target="_blank" rel="noreferrer" aria-label="WhatsApp" className="bg-slate-800 p-3 rounded-full hover:bg-brand-blue"><Phone size={18} /></a>
+            <div>
+              <span className="text-xl font-extrabold text-white tracking-tight font-display">KEYSTONE OVERSEAS</span>
+              <span className="block text-[9px] text-[#639CC5] font-mono uppercase tracking-widest">
+                Cross-Border Workforce Infrastructure
+              </span>
             </div>
           </div>
-
-          <div>
-            <h3 className="font-black text-white text-lg mb-5 flex items-center gap-2"><GraduationCap size={20} /> Student Consultancy</h3>
-            <ul className="space-y-3 text-sm">
-              <li><Link className="hover:text-white" to="/student-consultancy">Study Abroad Hub</Link></li>
-              <li><Link className="hover:text-white" to="/student-consultancy/study-in-malaysia-from-bangladesh">Study in Malaysia</Link></li>
-              <li><Link className="hover:text-white" to="/student-consultancy/study-in-south-korea-from-bangladesh">Study in South Korea</Link></li>
-              <li><Link className="hover:text-white" to="/student-consultancy/study-in-romania-from-bangladesh">Study in Romania</Link></li>
-              <li><Link className="hover:text-white" to="/bn/student-consultancy">বাংলা স্টুডেন্ট গাইড</Link></li>
-            </ul>
-          </div>
-
-          <div>
-            <h3 className="font-black text-white text-lg mb-5 flex items-center gap-2"><BriefcaseBusiness size={20} /> Manpower</h3>
-            <ul className="space-y-3 text-sm">
-              <li><Link className="hover:text-white" to="/manpower-recruitment">Manpower Recruitment</Link></li>
-              <li><Link className="hover:text-white" to="/manpower-recruitment/middle-east">Middle East Recruitment</Link></li>
-              <li><Link className="hover:text-white" to="/manpower-recruitment/malaysia">Malaysia Recruitment</Link></li>
-              <li><Link className="hover:text-white" to="/manpower-recruitment/europe">Europe Recruitment</Link></li>
-              <li><Link className="hover:text-white" to="/bn/manpower-recruitment">বাংলা ম্যানপাওয়ার গাইড</Link></li>
-            </ul>
-          </div>
-
-          <div>
-            <h3 className="font-black text-white text-lg mb-5">Contact & Trust</h3>
-            <div className="space-y-4 text-sm">
-              <div className="flex gap-3"><MapPin className="text-brand-red flex-shrink-0" size={18} /><span>{OFFICE_ADDRESS}</span></div>
-              <div className="flex gap-3"><Phone className="text-brand-red flex-shrink-0" size={18} /><span>{WHATSAPP_DISPLAY}</span></div>
-              <div className="flex gap-3"><Mail className="text-brand-red flex-shrink-0" size={18} /><div className="space-y-1"><a className="block break-all hover:text-white" href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a><a className="block break-all hover:text-white" href={`mailto:${SECONDARY_CONTACT_EMAIL}`}>{SECONDARY_CONTACT_EMAIL}</a></div></div>
-            </div>
-            <div className="mt-5 flex flex-wrap gap-x-4 gap-y-2 text-sm">
-              <Link to="/contact" className="hover:text-white">Contact</Link>
-              <Link to="/success-stories" className="hover:text-white">Verified Stories</Link>
-              <Link to="/about" className="hover:text-white">About</Link>
-            </div>
+          <p className="text-xs text-slate-300 leading-relaxed max-w-sm">
+            Institutional B2B manpower recruitment enterprise based in Dhaka, Bangladesh. Licensed to mobilize trade-tested industrial, construction, and logistics personnel for European and GCC contractors under strict international ethical standards.
+          </p>
+          <div className="space-y-1 font-mono text-[11px] text-[#639CC5]">
+            <p>• {RECRUITING_LICENSE}</p>
+            <p>• {BMET_CLEARANCE}</p>
           </div>
         </div>
 
-        <div className="border-t border-slate-800 pt-7 flex flex-col md:flex-row md:items-center md:justify-between gap-4 text-sm text-slate-500">
-          <p>© 2022–{currentYear} Keystone Overseas. {BRAND_SLOGAN}. All rights reserved.</p>
-          <div className="flex gap-5"><Link to="/privacy" className="hover:text-slate-300">Privacy Policy</Link><Link to="/terms" className="hover:text-slate-300">Terms of Service</Link></div>
+        {/* Dedicated European & GCC Corridors */}
+        <div>
+          <h4 className="text-xs font-bold text-white uppercase tracking-wider font-mono mb-4">European & GCC Corridors</h4>
+          <ul className="space-y-2.5 text-xs">
+            <li><Link to="/romania" className="hover:text-white transition-colors">🇷🇴 Romania (IGI Aviz de Muncă)</Link></li>
+            <li><Link to="/poland" className="hover:text-white transition-colors">🇵🇱 Poland (Voivodeship Type A)</Link></li>
+            <li><Link to="/italy" className="hover:text-white transition-colors">🇮🇹 Italy (Decreto Flussi Quotas)</Link></li>
+            <li><Link to="/saudi-arabia" className="hover:text-white transition-colors">🇸🇦 Saudi Arabia (Vision 2030)</Link></li>
+            <li><Link to="/malaysia" className="hover:text-white transition-colors">🇲🇾 Malaysia (KESUMA / JTKSM)</Link></li>
+          </ul>
         </div>
+
+        {/* Industrial Trade Matrices */}
+        <div>
+          <h4 className="text-xs font-bold text-white uppercase tracking-wider font-mono mb-4">Certified Trade Sectors</h4>
+          <ul className="space-y-2.5 text-xs">
+            <li><a href="/#trades" className="hover:text-white transition-colors">3G/4G/6G Certified Welders</a></li>
+            <li><a href="/#trades" className="hover:text-white transition-colors">CNC Machinists & Lathe Techs</a></li>
+            <li><a href="/#trades" className="hover:text-white transition-colors">Civil Formwork & Steel Fixers</a></li>
+            <li><a href="/#trades" className="hover:text-white transition-colors">Category C/CE Heavy Drivers</a></li>
+            <li><a href="/#trades" className="hover:text-white transition-colors">High-Bay Warehouse Operators</a></li>
+            <li><a href="/#trades" className="hover:text-white transition-colors">BTEB Certified Caregivers</a></li>
+          </ul>
+        </div>
+
+        {/* Headquarters & Procurement Desk */}
+        <div>
+          <h4 className="text-xs font-bold text-white uppercase tracking-wider font-mono mb-4">Dhaka Headquarters</h4>
+          <div className="space-y-3 text-xs">
+            <div className="flex items-start gap-2">
+              <MapPin className="w-4 h-4 text-[#639CC5] shrink-0 mt-0.5" />
+              <p className="text-slate-300 leading-snug">{OFFICE_ADDRESS}</p>
+            </div>
+            <div className="flex items-center gap-2">
+              <Mail className="w-4 h-4 text-[#639CC5] shrink-0" />
+              <a href={`mailto:${B2B_EMAIL}`} className="text-slate-300 hover:text-white">{B2B_EMAIL}</a>
+            </div>
+            <div className="flex items-center gap-2">
+              <Phone className="w-4 h-4 text-[#EB2F33] shrink-0" />
+              <a href={`tel:${PHONE_DISPLAY.replace(/\s+/g, '')}`} className="text-white font-semibold">{PHONE_DISPLAY}</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* Legal & Governance Line */}
+      <div className="max-w-7xl mx-auto pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-500">
+        <div>
+          <p>© {new Date().getFullYear()} {BRAND_NAME}. Licensed under the Emigration Ordinance and BMET regulations.</p>
+        </div>
+        <div className="flex items-center gap-6">
+          <span className="text-slate-400">Strict Employer Pays Principle</span>
+          <span>•</span>
+          <span className="text-slate-400">Zero Worker Debt Bondage</span>
+          <span>•</span>
+          <span className="text-slate-400">100% Auditable Dossiers</span>
+        </div>
+      </div>
+
+      {/* Subtle Sister Concern Statement (Strictly isolated from main navigation) */}
+      <div className="max-w-7xl mx-auto mt-4 pt-4 border-t border-[#639CC5]/10 text-center text-[11px] text-slate-500">
+        Keystone Overseas operates exclusively as a licensed cross-border manpower recruitment entity. Sister concern divisions within the Keystone Group ecosystem: 
+        <a href="https://keystoneacademy.bd" target="_blank" rel="noreferrer" className="text-[#639CC5] hover:underline ml-1">Keystone Academy (Higher Education)</a> · 
+        <a href="https://kstravels.bd" target="_blank" rel="noreferrer" className="text-[#639CC5] hover:underline ml-1">KS Travels (Logistics & Tours)</a>.
       </div>
     </footer>
   );
-};
-
-export default Footer;
+}
