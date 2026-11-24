@@ -18,21 +18,13 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-[#639CC5]/15">
         {/* Brand & Corporate Overview */}
         <div className="lg:col-span-2 space-y-4">
-          <div className="flex items-center gap-3.5">
-            <div className="bg-white/95 px-3 py-1.5 rounded-2xl border border-white/20 shadow-md">
-              <img 
-                src="/logo.png" 
-                alt="Keystone Overseas Logo" 
-                className="h-9 w-auto object-contain"
-              />
-            </div>
-            <div>
-              <span className="text-lg font-bold text-white tracking-tight font-sans block leading-tight">KEYSTONE OVERSEAS</span>
-              <span className="block text-[9px] text-[#639CC5] font-mono uppercase tracking-widest mt-0.5">
-                Cross-Border Workforce Infrastructure
-              </span>
-            </div>
-          </div>
+          <Link to="/" className="inline-block group">
+            <img 
+              src="/logo.png" 
+              alt="Keystone Overseas" 
+              className="h-11 w-auto object-contain transition-transform group-hover:scale-102"
+            />
+          </Link>
           <p className="text-xs text-slate-300 leading-relaxed max-w-sm">
             Institutional B2B manpower recruitment enterprise based in Dhaka, Bangladesh. Licensed to mobilize trade-tested industrial, construction, and logistics personnel for European and GCC contractors under strict international ethical standards.
           </p>
