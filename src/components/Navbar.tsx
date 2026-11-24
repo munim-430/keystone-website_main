@@ -6,19 +6,16 @@ import {
   Phone, 
   Menu, 
   X, 
-  Building2, 
   HardHat, 
-  Truck, 
   Factory, 
+  Truck, 
   Wheat, 
   HeartHandshake 
 } from 'lucide-react';
 import { 
   BRAND_NAME, 
   PHONE_DISPLAY, 
-  RECRUITING_LICENSE, 
-  BMET_CLEARANCE, 
-  ETHICAL_STANDARD 
+  RECRUITING_LICENSE 
 } from '../constants';
 import DemandOrderModal from './DemandOrderModal';
 
@@ -42,36 +39,38 @@ export default function Navbar() {
     { name: 'Manufacturing & CNC Metal Fabrication', icon: Factory, desc: 'SMT Cleanroom, Lathe Technicians, Assemblers' },
     { name: 'Logistics, Fulfillment & Cold-Chain', icon: Truck, desc: 'Forklift Operators, RF Pickers, Category C/CE Drivers' },
     { name: 'Commercial Agriculture & Plantation', icon: Wheat, desc: 'Mechanized Harvesters, Greenhouse Supervisors' },
-    { name: 'Institutional Healthcare & Caregiving', icon: HeartHandshake, desc: 'BTEB Certified Caregivers & English Assisted Living' },
+    { name: 'Institutional Healthcare & Caregiving', icon: HeartHandshake, desc: 'BTEB Certified Caregivers & Assisted Living' },
   ];
 
   return (
     <>
-      {/* Main Corporate Header — 60% White Background with 30% Egyptian Blue Typography & 10% Scarlet Red CTA */}
-      <nav className="bg-white/95 border-b border-slate-200 sticky top-0 z-40 backdrop-blur-xl shadow-xs">
-        <div className="max-w-7xl mx-auto px-4 h-20 flex items-center justify-between">
+      {/* Apple Liquid Glass Floating Header */}
+      <nav className="sticky top-0 z-50 liquid-glass border-b border-black/[0.06] transition-all duration-300">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-18 flex items-center justify-between">
+          
           {/* Executive Brandmark with Official PNG Logo */}
           <Link to="/" className="flex items-center gap-3 group">
-            <div className="h-11 flex items-center bg-white/80 backdrop-blur-xs px-2 py-1 rounded-xl border border-slate-200 shadow-2xs group-hover:border-[#03203D] transition-all">
+            <div className="h-10 flex items-center bg-white/90 backdrop-blur-md px-2.5 py-1 rounded-xl border border-black/[0.08] shadow-xs group-hover:border-[#03203D] transition-all">
               <img 
                 src="/logo no background.png" 
                 alt="Keystone Overseas Official Logo" 
-                className="h-9 sm:h-10 w-auto object-contain transition-transform group-hover:scale-105"
+                className="h-8 sm:h-9 w-auto object-contain transition-transform group-hover:scale-102"
               />
             </div>
             <div className="hidden sm:block">
-              <div className="text-lg font-extrabold text-[#03203D] tracking-tight flex items-center gap-1.5 font-display leading-tight">
+              <div className="text-base font-bold text-[#1D1D1F] tracking-tight flex items-center gap-1.5 font-display leading-tight">
                 <span>KEYSTONE</span>
-                <span className="text-[#1E40AF]">OVERSEAS</span>
+                <span className="text-[#0071E3]">OVERSEAS</span>
               </div>
-              <span className="block text-[8.5px] text-[#03203D]/70 font-mono uppercase tracking-widest font-semibold">
-                Licensed Cross-Border Staffing · RL-1939
+              <span className="block text-[9px] text-[#86868B] font-mono uppercase tracking-widest font-semibold">
+                Sovereign Manpower · RL-1939
               </span>
             </div>
           </Link>
 
-          {/* Desktop Executive 4-Pillar Navigation */}
-          <div className="hidden lg:flex items-center gap-8 text-sm font-semibold text-[#03203D]">
+          {/* Desktop Navigation: Apple System Typographic Hierarchy */}
+          <div className="hidden lg:flex items-center gap-7 text-[13px] font-medium text-[#1D1D1F]">
+            
             {/* 1. Corridors Dropdown */}
             <div 
               className="relative py-2"
@@ -79,27 +78,27 @@ export default function Navbar() {
               onMouseLeave={() => setCorridorsOpen(false)}
             >
               <button 
-                className="flex items-center gap-1 hover:text-[#1E40AF] transition-colors cursor-pointer py-1"
+                className="flex items-center gap-1 hover:text-[#0071E3] transition-colors cursor-pointer py-1"
                 aria-expanded={corridorsOpen}
               >
                 <span>Active Corridors</span>
-                <ChevronDown className="w-3.5 h-3.5 text-[#1E40AF]" />
+                <ChevronDown className="w-3.5 h-3.5 text-[#86868B]" />
               </button>
 
               {corridorsOpen && (
-                <div className="absolute top-full left-0 w-80 bg-white border border-slate-200 rounded-xl p-3 shadow-xl animate-fade-in space-y-1">
+                <div className="absolute top-full left-0 w-80 bg-white/95 backdrop-blur-xl border border-black/[0.08] rounded-2xl p-3 shadow-xl animate-fade-in space-y-1">
                   {corridors.map((c) => (
                     <Link
                       key={c.path}
                       to={c.path}
-                      className="block p-2.5 rounded-lg hover:bg-slate-50 transition-colors group"
+                      className="block p-2.5 rounded-xl hover:bg-slate-100/70 transition-colors group"
                       onClick={() => setCorridorsOpen(false)}
                     >
                       <div className="flex items-center gap-2">
                         <span className="text-base">{c.flag}</span>
-                        <span className="font-bold text-[#03203D] group-hover:text-[#1E40AF] text-sm">{c.name}</span>
+                        <span className="font-semibold text-[#1D1D1F] group-hover:text-[#0071E3] text-xs">{c.name}</span>
                       </div>
-                      <p className="text-[11px] text-slate-500 mt-0.5 ml-6">{c.desc}</p>
+                      <p className="text-[11px] text-[#86868B] mt-0.5 ml-6">{c.desc}</p>
                     </Link>
                   ))}
                 </div>
@@ -113,29 +112,29 @@ export default function Navbar() {
               onMouseLeave={() => setSectorsOpen(false)}
             >
               <button 
-                className="flex items-center gap-1 hover:text-[#1E40AF] transition-colors cursor-pointer py-1"
+                className="flex items-center gap-1 hover:text-[#0071E3] transition-colors cursor-pointer py-1"
                 aria-expanded={sectorsOpen}
               >
                 <span>Industry Sectors</span>
-                <ChevronDown className="w-3.5 h-3.5 text-[#1E40AF]" />
+                <ChevronDown className="w-3.5 h-3.5 text-[#86868B]" />
               </button>
 
               {sectorsOpen && (
-                <div className="absolute top-full left-0 w-88 bg-white border border-slate-200 rounded-xl p-3 shadow-xl animate-fade-in space-y-1">
+                <div className="absolute top-full left-0 w-84 bg-white/95 backdrop-blur-xl border border-black/[0.08] rounded-2xl p-3 shadow-xl animate-fade-in space-y-1">
                   {sectors.map((s) => {
                     const Icon = s.icon;
                     return (
                       <a
                         key={s.name}
                         href="/#trades"
-                        className="block p-2.5 rounded-lg hover:bg-slate-50 transition-colors group"
+                        className="block p-2.5 rounded-xl hover:bg-slate-100/70 transition-colors group"
                         onClick={() => setSectorsOpen(false)}
                       >
                         <div className="flex items-center gap-2">
-                          <Icon className="w-4 h-4 text-[#1E40AF] group-hover:text-[#03203D]" />
-                          <span className="font-bold text-[#03203D] group-hover:text-[#1E40AF] text-xs">{s.name}</span>
+                          <Icon className="w-4 h-4 text-[#0071E3]" />
+                          <span className="font-semibold text-[#1D1D1F] group-hover:text-[#0071E3] text-xs">{s.name}</span>
                         </div>
-                        <p className="text-[11px] text-slate-500 mt-0.5 ml-6">{s.desc}</p>
+                        <p className="text-[11px] text-[#86868B] mt-0.5 ml-6">{s.desc}</p>
                       </a>
                     );
                   })}
@@ -143,34 +142,28 @@ export default function Navbar() {
               )}
             </div>
 
-            {/* 3. Compliance & SLA */}
-            <a href="/#compliance" className="hover:text-[#1E40AF] transition-colors">
-              Compliance & SLA
-            </a>
-
-            {/* 4. Trade Testing Facility */}
-            <a href="/#trade-testing" className="hover:text-[#1E40AF] transition-colors">
+            {/* 3. Trade Testing Facility */}
+            <a href="/#trade-testing" className="hover:text-[#0071E3] transition-colors">
               Trade Testing Bays
             </a>
 
-            {/* 5. Worker Portal (Video Archive) */}
-            <Link to="/worker-portal" className="flex items-center gap-1.5 hover:text-[#1E40AF] transition-colors font-semibold">
-              <span className="w-1.5 h-1.5 rounded-full bg-[#EB2F33] animate-pulse"></span>
-              <span>Worker Portal</span>
-              <span className="text-[9px] bg-red-100 text-[#EB2F33] font-bold px-1.5 py-0.2 rounded font-mono">VIDEOS</span>
+            {/* 4. Worker Portal */}
+            <Link to="/worker-portal" className="flex items-center gap-1.5 hover:text-[#0071E3] transition-colors">
+              <span>Worker Portfolios</span>
+              <span className="text-[9px] bg-red-100 text-[#EB2F33] font-bold px-1.5 py-0.2 rounded-full font-mono">VIDEOS</span>
             </Link>
 
-            {/* 6. Articles & Intelligence */}
-            <Link to="/blog" className="hover:text-[#1E40AF] transition-colors">
-              Articles & Intelligence
+            {/* 5. Articles & Intelligence */}
+            <Link to="/blog" className="hover:text-[#0071E3] transition-colors">
+              Intelligence Briefs
             </Link>
           </div>
 
-          {/* Rightmost Primary CTA — 10% Scarlet Red */}
+          {/* Rightmost Primary CTA — Apple Filled Pill Standard */}
           <div className="hidden sm:flex items-center gap-3">
             <button
               onClick={() => setIsModalOpen(true)}
-              className="bg-[#EB2F33] hover:bg-[#D62226] text-white text-xs font-bold uppercase tracking-wider px-5 py-2.5 rounded-lg shadow-md hover:shadow-red-500/20 transition-all flex items-center gap-2 cursor-pointer"
+              className="bg-[#EB2F33] hover:bg-[#D62226] text-white text-xs font-semibold px-4.5 py-2.5 rounded-full shadow-xs hover:shadow-red-500/20 transition-all flex items-center gap-1.5 cursor-pointer apple-spring"
             >
               <ShieldCheck className="w-4 h-4" />
               <span>Submit Demand Order</span>
@@ -181,7 +174,7 @@ export default function Navbar() {
           <div className="lg:hidden flex items-center">
             <button 
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="p-2 text-[#03203D] hover:text-[#1E40AF] cursor-pointer"
+              className="p-2 text-[#1D1D1F] hover:text-[#0071E3] cursor-pointer"
               aria-label="Toggle Navigation Menu"
             >
               {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -189,16 +182,16 @@ export default function Navbar() {
           </div>
         </div>
 
-        {/* Mobile Dropdown Menu */}
+        {/* Mobile Dropdown Menu (Liquid Glass Drawer) */}
         {mobileMenuOpen && (
-          <div className="lg:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-6 space-y-4 shadow-xl">
+          <div className="lg:hidden bg-white/95 backdrop-blur-2xl border-b border-black/[0.08] px-4 pt-2 pb-6 space-y-4 shadow-xl">
             <div className="space-y-1">
-              <p className="text-xs font-bold text-slate-400 uppercase tracking-wider px-2 py-1 font-mono">Corridors</p>
+              <p className="text-[11px] font-bold text-[#86868B] uppercase tracking-wider px-2 py-1 font-mono">Bilateral Corridors</p>
               {corridors.map((c) => (
                 <Link
                   key={c.path}
                   to={c.path}
-                  className="flex items-center gap-2.5 p-2 rounded-lg text-sm font-semibold text-[#03203D] hover:bg-slate-50"
+                  className="flex items-center gap-2.5 p-2 rounded-xl text-xs font-semibold text-[#1D1D1F] hover:bg-slate-100/70"
                   onClick={() => setMobileMenuOpen(false)}
                 >
                   <span>{c.flag}</span>
@@ -207,39 +200,31 @@ export default function Navbar() {
               ))}
             </div>
 
-            <div className="pt-2 border-t border-slate-100 flex flex-col gap-2">
-              <a 
-                href="/#compliance" 
-                className="px-2 py-1.5 text-sm font-semibold text-[#03203D]"
-                onClick={() => setMobileMenuOpen(false)}
-              >
-                Compliance & SLA
-              </a>
+            <div className="pt-2 border-t border-black/[0.06] flex flex-col gap-1 text-xs font-semibold">
               <a 
                 href="/#trade-testing" 
-                className="px-2 py-1.5 text-sm font-semibold text-[#03203D]"
+                className="px-2 py-1.5 text-[#1D1D1F]"
                 onClick={() => setMobileMenuOpen(false)}
               >
                 Trade Testing Bays
               </a>
               <Link 
                 to="/worker-portal" 
-                className="px-2 py-1.5 text-sm font-semibold text-[#EB2F33] flex items-center gap-2"
+                className="px-2 py-1.5 text-[#EB2F33] flex items-center gap-2"
                 onClick={() => setMobileMenuOpen(false)}
               >
-                <span className="w-2 h-2 rounded-full bg-[#EB2F33] animate-pulse"></span>
-                <span>Worker Portal & Video Dossiers</span>
+                <span>Worker Portfolios & Video Dossiers</span>
               </Link>
               <Link 
                 to="/blog" 
-                className="px-2 py-1.5 text-sm font-semibold text-[#03203D] hover:text-[#1E40AF]"
+                className="px-2 py-1.5 text-[#1D1D1F]"
                 onClick={() => setMobileMenuOpen(false)}
               >
-                Articles & Intelligence
+                Intelligence Briefs
               </Link>
               <button
                 onClick={() => { setMobileMenuOpen(false); setIsModalOpen(true); }}
-                className="w-full mt-2 bg-[#EB2F33] hover:bg-[#D62226] text-white text-xs font-bold uppercase tracking-wider py-3 rounded-lg shadow-md flex items-center justify-center gap-2"
+                className="w-full mt-2 bg-[#EB2F33] hover:bg-[#D62226] text-white text-xs font-semibold py-3 rounded-full shadow-xs flex items-center justify-center gap-1.5 cursor-pointer"
               >
                 <ShieldCheck className="w-4 h-4" />
                 <span>Submit Demand Order</span>
