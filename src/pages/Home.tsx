@@ -209,7 +209,7 @@ export default function Home() {
           Full-bleed authentic photography of Bangladeshi tradespeople in Europe.
           Apple Keynote typography, zero artificial telemetry capsules.
       ========================================================================== */}
-      <section className="relative min-h-[78vh] lg:min-h-[84vh] flex items-center overflow-hidden border-b border-black/[0.08]">
+      <section className="relative -mt-18 min-h-screen flex items-center overflow-hidden border-b border-black/[0.08]">
         {/* Full Hero Big Photographic Backdrop — Authentic Bangladeshi Workers in Europe */}
         <div className="absolute inset-0 z-0">
           <img 
@@ -223,8 +223,8 @@ export default function Home() {
           <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-black/20" />
         </div>
 
-        {/* Content Container */}
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full py-16 sm:py-20">
+        {/* Content Container with Proper Top Spacing */}
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full pt-32 sm:pt-36 lg:pt-40 pb-20 sm:pb-24 lg:pb-28">
           
           <div className="max-w-2xl space-y-6">
             {/* Display Headline */}

@@ -24,7 +24,20 @@ export default function Navbar() {
   const [corridorsOpen, setCorridorsOpen] = useState(false);
   const [sectorsOpen, setSectorsOpen] = useState(false);
   const [isModalOpen, setIsModalOpen] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false);
   const location = useLocation();
+
+  React.useEffect(() => {
+    const handleScroll = () => {
+      setIsScrolled(window.scrollY > 30);
+    };
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    handleScroll();
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
+
+  const isHome = location.pathname === '/';
+  const isTransparent = isHome && !isScrolled;
 
   const corridors = [
     { name: 'Romania (EU)', path: '/romania', flag: '🇷🇴', desc: 'IGI Aviz de Muncă · 45-Day Construction & Logistics SLA' },
@@ -44,8 +57,14 @@ export default function Navbar() {
 
   return (
     <>
-      {/* Apple Liquid Glass Floating Header */}
-      <nav className="sticky top-0 z-50 liquid-glass border-b border-black/[0.06] transition-all duration-300">
+      {/* Apple Liquid Glass Floating Header — Fully Transparent on Hero, Frosted on Scroll */}
+      <nav 
+        className={`sticky top-0 z-50 transition-all duration-300 ${
+          isTransparent
+            ? 'bg-transparent border-b border-transparent shadow-none'
+            : 'liquid-glass border-b border-black/[0.06] shadow-xs'
+        }`}
+      >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-18 flex items-center justify-between">
           
           {/* Executive Brandmark with Official PNG Logo */}
@@ -55,18 +74,26 @@ export default function Navbar() {
               alt="Keystone Overseas Official Logo" 
               className="h-9 sm:h-11 w-auto object-contain transition-transform group-hover:scale-102"
             />
-            <div className="hidden sm:block pl-2.5 border-l border-black/[0.08]">
-              <span className="block text-[11px] font-bold text-[#03203D] tracking-tight font-sans leading-tight">
+            <div className={`hidden sm:block pl-2.5 border-l transition-colors ${
+              isTransparent ? 'border-white/25' : 'border-black/[0.08]'
+            }`}>
+              <span className={`block text-[11px] font-bold tracking-tight font-sans leading-tight transition-colors ${
+                isTransparent ? 'text-white drop-shadow-xs' : 'text-[#03203D]'
+              }`}>
                 KEYSTONE OVERSEAS
               </span>
-              <span className="block text-[9px] text-[#86868B] font-mono uppercase tracking-wider font-semibold mt-0.5">
+              <span className={`block text-[9px] font-mono uppercase tracking-wider font-semibold mt-0.5 transition-colors ${
+                isTransparent ? 'text-slate-300' : 'text-[#86868B]'
+              }`}>
                 RL-1939 · Licensed Manpower Agency
               </span>
             </div>
           </Link>
 
           {/* Desktop Navigation: Apple System Typographic Hierarchy */}
-          <div className="hidden lg:flex items-center gap-7 text-[13px] font-medium text-[#1D1D1F]">
+          <div className={`hidden lg:flex items-center gap-7 text-[13px] font-medium transition-colors ${
+            isTransparent ? 'text-white/90' : 'text-[#1D1D1F]'
+          }`}>
             
             {/* 1. Corridors Dropdown */}
             <div 
@@ -75,15 +102,19 @@ export default function Navbar() {
               onMouseLeave={() => setCorridorsOpen(false)}
             >
               <button 
-                className="flex items-center gap-1 hover:text-[#0071E3] transition-colors cursor-pointer py-1"
+                className={`flex items-center gap-1 transition-colors cursor-pointer py-1 ${
+                  isTransparent ? 'hover:text-white' : 'hover:text-[#0071E3]'
+                }`}
                 aria-expanded={corridorsOpen}
               >
                 <span>Active Corridors</span>
-                <ChevronDown className="w-3.5 h-3.5 text-[#86868B]" />
+                <ChevronDown className={`w-3.5 h-3.5 transition-colors ${
+                  isTransparent ? 'text-white/70' : 'text-[#86868B]'
+                }`} />
               </button>
 
               {corridorsOpen && (
-                <div className="absolute top-full left-0 w-80 bg-white/95 backdrop-blur-xl border border-black/[0.08] rounded-2xl p-3 shadow-xl animate-fade-in space-y-1">
+                <div className="absolute top-full left-0 w-80 bg-white/95 backdrop-blur-xl border border-black/[0.08] rounded-2xl p-3 shadow-xl animate-fade-in space-y-1 text-[#1D1D1F]">
                   {corridors.map((c) => (
                     <Link
                       key={c.path}
@@ -109,15 +140,19 @@ export default function Navbar() {
               onMouseLeave={() => setSectorsOpen(false)}
             >
               <button 
-                className="flex items-center gap-1 hover:text-[#0071E3] transition-colors cursor-pointer py-1"
+                className={`flex items-center gap-1 transition-colors cursor-pointer py-1 ${
+                  isTransparent ? 'hover:text-white' : 'hover:text-[#0071E3]'
+                }`}
                 aria-expanded={sectorsOpen}
               >
                 <span>Industry Sectors</span>
-                <ChevronDown className="w-3.5 h-3.5 text-[#86868B]" />
+                <ChevronDown className={`w-3.5 h-3.5 transition-colors ${
+                  isTransparent ? 'text-white/70' : 'text-[#86868B]'
+                }`} />
               </button>
 
               {sectorsOpen && (
-                <div className="absolute top-full left-0 w-84 bg-white/95 backdrop-blur-xl border border-black/[0.08] rounded-2xl p-3 shadow-xl animate-fade-in space-y-1">
+                <div className="absolute top-full left-0 w-84 bg-white/95 backdrop-blur-xl border border-black/[0.08] rounded-2xl p-3 shadow-xl animate-fade-in space-y-1 text-[#1D1D1F]">
                   {sectors.map((s) => {
                     const Icon = s.icon;
                     return (
@@ -140,17 +175,26 @@ export default function Navbar() {
             </div>
 
             {/* 3. Trade Testing Facility */}
-            <a href="/#trade-testing" className="hover:text-[#0071E3] transition-colors">
+            <a 
+              href="/#trade-testing" 
+              className={`transition-colors ${isTransparent ? 'hover:text-white' : 'hover:text-[#0071E3]'}`}
+            >
               Trade Testing Bays
             </a>
 
             {/* 4. Worker Portal */}
-            <Link to="/worker-portal" className="hover:text-[#0071E3] transition-colors">
+            <Link 
+              to="/worker-portal" 
+              className={`transition-colors ${isTransparent ? 'hover:text-white' : 'hover:text-[#0071E3]'}`}
+            >
               Worker Portfolios
             </Link>
 
             {/* 5. Articles & Intelligence */}
-            <Link to="/blog" className="hover:text-[#0071E3] transition-colors">
+            <Link 
+              to="/blog" 
+              className={`transition-colors ${isTransparent ? 'hover:text-white' : 'hover:text-[#0071E3]'}`}
+            >
               Intelligence Briefs
             </Link>
           </div>
@@ -170,7 +214,9 @@ export default function Navbar() {
           <div className="lg:hidden flex items-center">
             <button 
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="p-2 text-[#1D1D1F] hover:text-[#0071E3] cursor-pointer"
+              className={`p-2 cursor-pointer transition-colors ${
+                isTransparent ? 'text-white hover:text-slate-200' : 'text-[#1D1D1F] hover:text-[#0071E3]'
+              }`}
               aria-label="Toggle Navigation Menu"
             >
               {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
