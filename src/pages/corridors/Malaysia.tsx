@@ -83,20 +83,20 @@ export default function Malaysia() {
 
   const faqs = [
     {
-      q: 'How does Keystone Overseas ensure compliance with JTKSM Section 60K?',
-      a: 'We operate strictly under the Employment Act 1955 (Act 265) Section 60K provisions as enforced by Jabatan Tenaga Kerja Semenanjung Malaysia (JTKSM). We ensure statutory contract registration, minimum wage compliance (RM 1,500+ standard base), and complete employer-paid recruitment costs.'
+      q: 'How does Keystone Overseas ensure compliance with JTKSM Section 60K and Minimum Wage Orders?',
+      a: 'We operate strictly under the Employment Act 1955 (Act 265) Section 60K provisions as enforced by Jabatan Tenaga Kerja Semenanjung Malaysia (JTKSM). We enforce statutory contract registration, minimum wage compliance (RM 1,700 standard base under MWO 2024/2025), digital salary disbursement, and complete employer-paid recruitment costs.'
     },
     {
       q: 'What is the deployment turnaround time for Malaysian KESUMA quotas?',
-      a: 'From the formal transmission of the KESUMA quota and calling visa (e-VDR), average mobilization to Kuala Lumpur International Airport (KLIA) is completed within 35 to 45 calendar days.'
+      a: 'From the formal transmission of the KESUMA quota and calling visa (e-VDR via FWCMS), average mobilization to Kuala Lumpur International Airport (KLIA) is completed within 35 to 45 calendar days.'
     },
     {
       q: 'How does Keystone Overseas eliminate forced labor and debt bondage risks?',
-      a: 'Keystone Overseas adheres strictly to the Employer Pays Principle and international RBA 7.0 standards. Bangladeshi candidates are never charged recruitment fees, safeguarding Malaysian export manufacturers against US-CBP Withhold Release Orders (WROs).'
+      a: 'Keystone Overseas adheres strictly to the Employer Pays Principle and international RBA 8.0 standards. Bangladeshi candidates are never charged recruitment fees, safeguarding Malaysian export manufacturers against US-CBP Withhold Release Orders (WROs). Under Section 12(1)(f) of the Passport Act 1966 (Act 150), workers retain physical custody of their passports at all times.'
     },
     {
       q: 'What accommodation and welfare standards must Malaysian employers provide?',
-      a: 'Employers must provide workers with accommodation meeting the Workers\' Minimum Standards of Housing and Amenities Act 1990 (Act 446), as well as mandatory SOCSO (PERKESO) social security coverage and medical insurance.'
+      a: 'Employers must provide workers with accommodation certified by JTKSM (Perakuan Penginapan) under the Workers\' Minimum Standards of Housing and Amenities Act 1990 (Act 446), as well as mandatory SOCSO (PERKESO) Employment Injury Scheme coverage and medical insurance.'
     },
     {
       q: 'Are candidate replacement warranties provided for Malaysian deployments?',
@@ -176,15 +176,22 @@ export default function Malaysia() {
             <div className="lg:col-span-4 bg-[#011427] border border-[#639CC5]/30 rounded-2xl p-6 text-xs font-mono space-y-4 shadow-2xl">
               <div className="flex items-center justify-between pb-3 border-b border-[#639CC5]/20">
                 <span className="text-[#639CC5] font-bold">MALAYSIA STATUTORY SPEC</span>
-                <span className="text-emerald-400">KESUMA AUDITED</span>
+                <span className="text-emerald-400 font-semibold flex items-center gap-1.5">
+                  <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                  KESUMA & JTKSM AUDITED
+                </span>
               </div>
               <div>
                 <span className="text-slate-400 block text-[10px] uppercase">Statutory Framework:</span>
-                <span className="text-white font-bold">Employment Act 1955 Sec 60K (JTKSM)</span>
+                <span className="text-white font-bold">Employment Act 1955 Sec 60K & Act 446 (JTKSM)</span>
+              </div>
+              <div>
+                <span className="text-slate-400 block text-[10px] uppercase">Wage & Passport Guarantee:</span>
+                <span className="text-emerald-400 font-bold">RM 1,700 Baseline (MWO 2024/25) • Act 150 Self-Held Passport</span>
               </div>
               <div>
                 <span className="text-slate-400 block text-[10px] uppercase">Visa Endorsement:</span>
-                <span className="text-white font-bold">Calling Visa (e-VDR / JIM Endorsement)</span>
+                <span className="text-white font-bold">Calling Visa (FWCMS / e-VDR Endorsement)</span>
               </div>
               <div>
                 <span className="text-slate-400 block text-[10px] uppercase">Deployment SLA:</span>
@@ -192,7 +199,7 @@ export default function Malaysia() {
               </div>
               <div>
                 <span className="text-slate-400 block text-[10px] uppercase">Ethical Guarantee:</span>
-                <span className="text-white font-bold">Zero Worker Fee / US-CBP Indemnity</span>
+                <span className="text-white font-bold">Zero Worker Fee / US-CBP WRO Indemnity</span>
               </div>
               <div>
                 <span className="text-slate-400 block text-[10px] uppercase">Warranty:</span>

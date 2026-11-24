@@ -10,17 +10,8 @@ import {
   Scale, 
   Clock, 
   Send, 
-  FileCheck2,
-  ChevronDown
+  ChevronDown 
 } from 'lucide-react';
-import { 
-  BRAND_NAME, 
-  RECRUITING_LICENSE, 
-  PHONE_DISPLAY, 
-  B2B_EMAIL, 
-  OFFICE_ADDRESS, 
-  WHATSAPP_B2B 
-} from '../../constants';
 import DemandOrderModal from '../../components/DemandOrderModal';
 
 export default function Poland() {
@@ -120,7 +111,7 @@ export default function Poland() {
   };
 
   return (
-    <div className="min-h-screen bg-[#03203D] text-slate-100 font-sans selection:bg-[#639CC5]/30 selection:text-white">
+    <div className="min-h-screen bg-white text-[#03203D] font-sans selection:bg-red-100 selection:text-[#EB2F33]">
       <Helmet>
         <title>Hire Bangladeshi Workers for Poland | Licensed Manpower Supply Bangladesh</title>
         <meta 
@@ -132,72 +123,72 @@ export default function Poland() {
       </Helmet>
 
       {/* Hero Section */}
-      <section className="relative pt-12 pb-20 md:pt-20 md:pb-28 border-b border-[#639CC5]/20 overflow-hidden">
+      <section className="relative pt-12 pb-20 md:pt-20 md:pb-28 border-b border-slate-200 overflow-hidden bg-white">
         <div 
-          className="absolute inset-0 opacity-[0.04] pointer-events-none" 
-          style={{ backgroundImage: 'radial-gradient(#639CC5 1px, transparent 1px)', backgroundSize: '32px 32px' }} 
+          className="absolute inset-0 opacity-[0.035] pointer-events-none" 
+          style={{ backgroundImage: 'radial-gradient(#03203D 1px, transparent 1px)', backgroundSize: '32px 32px' }} 
         />
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-md bg-[#011427] border border-[#639CC5]/30 text-[#639CC5] text-xs font-mono font-semibold tracking-wide mb-6">
+          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-md bg-slate-100 border border-slate-200 text-[#03203D] text-xs font-mono font-semibold tracking-wide mb-6">
             <span>🇵🇱 POLAND CORRIDOR</span>
             <span>•</span>
-            <span>VOIVODESHIP TYPE A PIPELINE</span>
+            <span className="text-[#1E40AF]">VOIVODESHIP TYPE A PIPELINE</span>
           </div>
 
           <div className="grid lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-8 space-y-6">
-              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-[1.1] font-display">
+              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-[#03203D] tracking-tight leading-[1.1] font-display">
                 Hire Bangladeshi Workers for Poland. <br />
-                <span className="text-[#639CC5]">Licensed Manpower Supply Agency from Bangladesh.</span>
+                <span className="text-[#1E40AF]">Licensed Manpower Supply Agency from Bangladesh.</span>
               </h1>
 
               {/* Exact First 100 Words Grounding */}
-              <p className="text-base sm:text-lg text-slate-300 leading-relaxed font-sans max-w-3xl">
+              <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-sans max-w-3xl">
                 Poland stands as Central Europe's premier industrial and logistics engine, with employers across Warsaw, Katowice, and Wrocław requiring dependable international workforce partners. Keystone Overseas delivers audited manpower supply from Bangladesh to Poland, connecting certified manufacturing operators, warehouse specialists, and metal fabrication technicians with Polish enterprises. Operating strictly under regional Voivodeship Governor-endorsed Type A Work Permit regulations (Zezwolenie Typ A), Keystone provides complete end-to-end recruitment with zero employer liability, biometric vetting, and rapid consular execution through official European diplomatic channels in Dhaka.
               </p>
 
               <div className="flex flex-wrap gap-4 pt-2">
                 <button
                   onClick={() => setModalOpen(true)}
-                  className="bg-[#EB2F33] hover:bg-[#D62226] text-white font-bold text-sm uppercase tracking-wider px-7 py-3.5 rounded-lg shadow-xl hover:shadow-red-900/30 transition-all flex items-center gap-2 cursor-pointer"
+                  className="bg-[#EB2F33] hover:bg-[#D62226] text-white font-bold text-sm uppercase tracking-wider px-7 py-3.5 rounded-lg shadow-lg hover:shadow-red-500/20 transition-all flex items-center gap-2 cursor-pointer"
                 >
                   <Send className="w-4 h-4" />
                   <span>Submit Polish Workforce Demand Order</span>
                 </button>
                 <a
                   href="#trades"
-                  className="bg-[#011427] hover:bg-[#639CC5]/10 border border-[#639CC5]/40 text-white font-semibold text-sm px-6 py-3.5 rounded-lg transition-all flex items-center gap-2"
+                  className="bg-white hover:bg-slate-50 border-2 border-[#03203D] text-[#03203D] font-bold text-sm px-6 py-3.5 rounded-lg transition-all flex items-center gap-2"
                 >
                   <span>In-Demand Trades</span>
-                  <ArrowRight className="w-4 h-4 text-[#639CC5]" />
+                  <ArrowRight className="w-4 h-4 text-[#1E40AF]" />
                 </a>
               </div>
             </div>
 
-            <div className="lg:col-span-4 bg-[#011427] border border-[#639CC5]/30 rounded-2xl p-6 text-xs font-mono space-y-4 shadow-2xl">
-              <div className="flex items-center justify-between pb-3 border-b border-[#639CC5]/20">
-                <span className="text-[#639CC5] font-bold">POLAND WORK PERMIT SPECS</span>
-                <span className="text-emerald-400">ZEZWOLENIE TYP A</span>
+            <div className="lg:col-span-4 bg-[#03203D] text-white border border-[#03203D] rounded-2xl p-6 text-xs font-mono space-y-4 shadow-xl">
+              <div className="flex items-center justify-between pb-3 border-b border-white/15">
+                <span className="text-blue-300 font-bold">POLAND WORK PERMIT SPECS</span>
+                <span className="text-emerald-300">ZEZWOLENIE TYP A</span>
               </div>
               <div>
-                <span className="text-slate-400 block text-[10px] uppercase">Permit Type:</span>
+                <span className="text-slate-300 block text-[10px] uppercase">Permit Type:</span>
                 <span className="text-white font-bold">Voivodeship Type A Work Permit</span>
               </div>
               <div>
-                <span className="text-slate-400 block text-[10px] uppercase">Consular Visa:</span>
+                <span className="text-slate-300 block text-[10px] uppercase">Consular Visa:</span>
                 <span className="text-white font-bold">National D-Type Schengen Visa (D05/D06)</span>
               </div>
               <div>
-                <span className="text-slate-400 block text-[10px] uppercase">Deployment Velocity:</span>
-                <span className="text-emerald-400 font-bold">60–75 Calendar Days</span>
+                <span className="text-slate-300 block text-[10px] uppercase">Deployment Velocity:</span>
+                <span className="text-emerald-300 font-bold">60–75 Calendar Days</span>
               </div>
               <div>
-                <span className="text-slate-400 block text-[10px] uppercase">Jurisdiction Authority:</span>
+                <span className="text-slate-300 block text-[10px] uppercase">Jurisdiction Authority:</span>
                 <span className="text-white font-bold">Regional Voivode / PIP Labor Inspectorate</span>
               </div>
               <div>
-                <span className="text-slate-400 block text-[10px] uppercase">Replacement Guarantee:</span>
+                <span className="text-slate-300 block text-[10px] uppercase">Replacement Guarantee:</span>
                 <span className="text-white font-bold">90-Day Free Candidate Replacement</span>
               </div>
             </div>
@@ -206,13 +197,13 @@ export default function Poland() {
       </section>
 
       {/* In-Demand Trades */}
-      <section id="trades" className="py-20 bg-[#011427] border-b border-[#639CC5]/20">
+      <section id="trades" className="py-20 bg-slate-50 border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mb-12">
-            <span className="text-xs font-mono font-bold text-[#639CC5] uppercase tracking-widest block mb-2">
+            <span className="text-xs font-mono font-bold text-[#1E40AF] uppercase tracking-widest block mb-2">
               POLISH INDUSTRIAL SECTORS
             </span>
-            <h2 className="text-3xl sm:text-4xl font-extrabold text-white font-display">
+            <h2 className="text-3xl sm:text-4xl font-extrabold text-[#03203D] font-display">
               Core Trades in Demand Across Poland.
             </h2>
           </div>
@@ -221,17 +212,17 @@ export default function Poland() {
             {trades.map((t, idx) => {
               const Icon = t.icon;
               return (
-                <div key={idx} className="bg-[#03203D] border border-[#639CC5]/25 rounded-xl p-6">
+                <div key={idx} className="bg-white border border-slate-200 rounded-2xl p-6 shadow-xs">
                   <div className="flex items-center gap-3 mb-4">
-                    <div className="w-10 h-10 rounded-lg bg-[#639CC5]/10 border border-[#639CC5]/30 flex items-center justify-center text-[#639CC5]">
-                      <Icon className="w-5 h-5" />
+                    <div className="w-10 h-10 rounded-lg bg-blue-100 flex items-center justify-center">
+                      <Icon className="w-5 h-5 text-[#1E40AF]" />
                     </div>
-                    <h3 className="font-bold text-white text-base font-display">{t.title}</h3>
+                    <h3 className="font-bold text-[#03203D] text-base font-display">{t.title}</h3>
                   </div>
                   <ul className="space-y-2">
                     {t.items.map((item, iIdx) => (
-                      <li key={iIdx} className="text-xs text-slate-300 flex items-center gap-2">
-                        <CheckCircle2 className="w-3.5 h-3.5 text-[#639CC5]" />
+                      <li key={iIdx} className="text-xs text-slate-600 flex items-center gap-2">
+                        <CheckCircle2 className="w-3.5 h-3.5 text-[#1E40AF]" />
                         <span>{item}</span>
                       </li>
                     ))}
@@ -244,29 +235,29 @@ export default function Poland() {
       </section>
 
       {/* 5-Step Process Timeline */}
-      <section className="py-20 border-b border-[#639CC5]/20">
+      <section className="py-20 bg-white border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mb-12">
-            <span className="text-xs font-mono font-bold text-[#639CC5] uppercase tracking-widest block mb-2">
+            <span className="text-xs font-mono font-bold text-[#1E40AF] uppercase tracking-widest block mb-2">
               DEPLOYMENT SLA TIMELINE
             </span>
-            <h2 className="text-3xl sm:text-4xl font-extrabold text-white font-display">
+            <h2 className="text-3xl sm:text-4xl font-extrabold text-[#03203D] font-display">
               Poland Workforce Procurement Protocol.
             </h2>
           </div>
 
           <div className="grid lg:grid-cols-5 gap-6">
             {steps.map((s, idx) => (
-              <div key={idx} className="bg-[#011427] border border-[#639CC5]/30 rounded-xl p-5 flex flex-col justify-between">
+              <div key={idx} className="bg-slate-50 border border-slate-200 rounded-xl p-5 flex flex-col justify-between">
                 <div>
                   <div className="flex items-center justify-between mb-3">
-                    <span className="text-2xl font-black font-display text-[#639CC5]">{s.step}</span>
-                    <span className="text-[11px] font-mono text-[#EB2F33] bg-[#EB2F33]/10 border border-[#EB2F33]/30 px-2 py-0.5 rounded">{s.timing}</span>
+                    <span className="text-2xl font-black font-display text-[#1E40AF]">{s.step}</span>
+                    <span className="text-[11px] font-mono font-bold text-[#EB2F33] bg-red-50 border border-red-200 px-2 py-0.5 rounded">{s.timing}</span>
                   </div>
-                  <h3 className="font-bold text-white text-sm mb-2">{s.title}</h3>
-                  <p className="text-xs text-slate-300 leading-relaxed">{s.desc}</p>
+                  <h3 className="font-bold text-[#03203D] text-sm mb-2">{s.title}</h3>
+                  <p className="text-xs text-slate-600 leading-relaxed">{s.desc}</p>
                 </div>
-                <div className="mt-4 pt-3 border-t border-[#639CC5]/15 text-[10px] font-mono text-emerald-400">
+                <div className="mt-4 pt-3 border-t border-slate-200 text-[10px] font-mono font-semibold text-emerald-700">
                   VOIVODESHIP COMPLIANT
                 </div>
               </div>
@@ -276,29 +267,29 @@ export default function Poland() {
       </section>
 
       {/* FAQs */}
-      <section className="py-20 bg-[#011427] border-b border-[#639CC5]/20">
+      <section className="py-20 bg-slate-50 border-b border-slate-200">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
-            <span className="text-xs font-mono font-bold text-[#639CC5] uppercase tracking-widest block mb-2">
+            <span className="text-xs font-mono font-bold text-[#1E40AF] uppercase tracking-widest block mb-2">
               FREQUENTLY ASKED QUESTIONS
             </span>
-            <h2 className="text-3xl sm:text-4xl font-extrabold text-white font-display">
+            <h2 className="text-3xl sm:text-4xl font-extrabold text-[#03203D] font-display">
               Polish Employer Recruitment & Legal FAQs.
             </h2>
           </div>
 
           <div className="space-y-4">
             {faqs.map((faq, idx) => (
-              <div key={idx} className="bg-[#03203D] border border-[#639CC5]/25 rounded-xl overflow-hidden transition-all">
+              <div key={idx} className="bg-white border border-slate-200 rounded-xl overflow-hidden transition-all shadow-xs">
                 <button
                   onClick={() => setOpenFaq(openFaq === idx ? null : idx)}
-                  className="w-full text-left p-5 flex items-center justify-between gap-4 cursor-pointer hover:bg-[#639CC5]/5"
+                  className="w-full text-left p-5 flex items-center justify-between gap-4 cursor-pointer hover:bg-slate-50"
                 >
-                  <span className="font-bold text-white text-sm sm:text-base">{faq.q}</span>
-                  <ChevronDown className={`w-4 h-4 text-[#639CC5] transition-transform ${openFaq === idx ? 'rotate-180' : ''}`} />
+                  <span className="font-bold text-[#03203D] text-sm sm:text-base">{faq.q}</span>
+                  <ChevronDown className={`w-4 h-4 text-[#1E40AF] transition-transform ${openFaq === idx ? 'rotate-180' : ''}`} />
                 </button>
                 {openFaq === idx && (
-                  <div className="p-5 pt-0 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-[#639CC5]/15 font-sans">
+                  <div className="p-5 pt-0 text-xs sm:text-sm text-slate-600 leading-relaxed border-t border-slate-100 font-sans">
                     {faq.a}
                   </div>
                 )}
@@ -309,18 +300,18 @@ export default function Poland() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 text-center">
+      <section className="py-20 text-center bg-white">
         <div className="max-w-4xl mx-auto px-4">
-          <div className="bg-gradient-to-br from-[#011427] to-[#03203D] border-2 border-[#639CC5]/40 rounded-3xl p-8 sm:p-12 shadow-2xl">
-            <h2 className="text-3xl sm:text-4xl font-extrabold text-white mb-4 font-display">
+          <div className="bg-slate-50 border-2 border-slate-200 rounded-3xl p-8 sm:p-12 shadow-xl">
+            <h2 className="text-3xl sm:text-4xl font-extrabold text-[#03203D] mb-4 font-display">
               Mobilize Your Polish Industrial Quota.
             </h2>
-            <p className="text-sm text-slate-300 max-w-xl mx-auto mb-8 font-sans">
+            <p className="text-sm text-slate-600 max-w-xl mx-auto mb-8 font-sans">
               Connect directly with our Polish corridor desk. We deliver verified candidate dossiers, trade test recordings, and consular scheduling within 4 business hours.
             </p>
             <button
               onClick={() => setModalOpen(true)}
-              className="bg-[#EB2F33] hover:bg-[#D62226] text-white font-bold text-sm uppercase tracking-wider px-8 py-4 rounded-xl shadow-2xl transition-all cursor-pointer"
+              className="bg-[#EB2F33] hover:bg-[#D62226] text-white font-bold text-sm uppercase tracking-wider px-8 py-4 rounded-xl shadow-lg hover:shadow-red-500/20 transition-all cursor-pointer"
             >
               Submit Polish Demand Order
             </button>

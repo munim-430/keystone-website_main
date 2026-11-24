@@ -2,26 +2,25 @@
 @import "tailwindcss";
 
 @theme {
-  /* === PIERRE'S 60-30-10 B2B BRAND SYSTEM === */
+  /* === 60-30-10 B2B BRAND RATIO: 60% WHITE | 30% BLUE | 10% RED === */
 
-  /* 60% Dominant Canvas — Egyptian Blue (#03203D) */
+  /* 60% Dominant Canvas — Pure & Frost White */
+  --color-canvas-white:       #FFFFFF;
+  --color-canvas-frost:       #F8FAFC;
+  --color-canvas-slate:       #F1F5F9;
+
+  /* 30% Structural Secondary — Corporate Navy & Egyptian Blue */
   --color-egyptian-blue:       #03203D;
   --color-egyptian-blue-dark:  #011427;
-  --color-egyptian-blue-light: #062F59;
+  --color-egyptian-blue-light: #0B3A68;
+  --color-stone-blue:          #1E40AF;
+  --color-stone-blue-light:    #3B82F6;
+  --color-brand-cyan:          #0284C7;
 
-  /* 30% Structural Secondary — Stone Blue (#639CC5) */
-  --color-stone-blue:          #639CC5;
-  --color-stone-blue-light:    #8BB8DB;
-  --color-stone-blue-dark:     #4A80A6;
-
-  /* 10% Accent Strike — Scarlet Red (#EB2F33) */
+  /* 10% Accent Strike — Scarlet Red (CTAs, Badges & Highlights ONLY) */
   --color-scarlet-red:         #EB2F33;
   --color-scarlet-red-hover:   #D62226;
-
-  /* Neutrals */
-  --color-surface-card:        rgba(99, 156, 197, 0.07);
-  --color-surface-border:      rgba(99, 156, 197, 0.22);
-  --color-text-frost:          #F8FAFC;
+  --color-scarlet-red-light:   #FEE2E2;
 
   /* Typography */
   --font-sans:    "Inter", ui-sans-serif, system-ui, sans-serif;
@@ -34,25 +33,26 @@ html {
 }
 
 body {
-  background-color: var(--color-egyptian-blue);
-  color: #F8FAFC;
+  background-color: #FFFFFF;
+  color: #03203D;
   font-family: var(--font-sans);
-  @apply antialiased selection:bg-scarlet-red/20 selection:text-scarlet-red;
+  @apply antialiased selection:bg-red-100 selection:text-[#EB2F33];
 }
 
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-display);
+  color: #03203D;
 }
 
 .font-mono-data {
   font-family: var(--font-mono);
 }
 
-/* Glassmorphic B2B Card */
+/* Luxury B2B Card — Crisp White with Subtle Slate-Blue Border */
 .b2b-card {
-  background: rgba(99, 156, 197, 0.06);
-  border: 1px solid rgba(99, 156, 197, 0.2);
-  backdrop-filter: blur(12px);
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 1px 3px 0 rgba(3, 32, 61, 0.05);
   border-radius: 1rem;
 }
 
@@ -61,35 +61,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .b2b-card-hover:hover {
-  border-color: rgba(99, 156, 197, 0.5);
-  background: rgba(99, 156, 197, 0.1);
+  border-color: #03203D;
+  box-shadow: 0 10px 25px -5px rgba(3, 32, 61, 0.08);
   transform: translateY(-2px);
-}
-
-/* Standard modern scrollbar (Baseline 2024+) */
-:root {
-  --scrollbar-thumb: #639CC5;
-  --scrollbar-track: #03203D;
-  scrollbar-width: thin;
-  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
-}
-
-@supports not (scrollbar-color: auto) {
-  :root {
-    scrollbar-width: auto;
-  }
-  ::-webkit-scrollbar {
-    width: 8px;
-  }
-  ::-webkit-scrollbar-track {
-    background: var(--scrollbar-track);
-  }
-  ::-webkit-scrollbar-thumb {
-    background: var(--scrollbar-thumb);
-    border-radius: 99px;
-    border: 2px solid var(--scrollbar-track);
-  }
-  ::-webkit-scrollbar-thumb:hover {
-    background: #EB2F33;
-  }
 }

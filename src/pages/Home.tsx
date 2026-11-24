@@ -6,23 +6,21 @@ import {
   ArrowRight, 
   Building2, 
   CheckCircle2, 
-  Clock, 
-  Globe2, 
   HardHat, 
   Factory, 
   Truck, 
-  Wheat, 
   HeartHandshake, 
-  Wrench, 
-  FileCheck2, 
-  Video, 
   Scale, 
   Award, 
   Users, 
   Cpu, 
   ChevronRight,
   Send,
-  Download
+  Download,
+  Video,
+  Play,
+  FileCheck,
+  BadgeCheck
 } from 'lucide-react';
 import { 
   BRAND_NAME, 
@@ -40,7 +38,7 @@ import DemandOrderModal from '../components/DemandOrderModal';
 export default function Home() {
   const [modalOpen, setModalOpen] = useState(false);
   const [selectedCorridor, setSelectedCorridor] = useState<string>('Romania');
-  const [activeTab, setActiveTab] = useState<number>(0);
+  const [isVideoModalOpen, setIsVideoModalOpen] = useState(false);
 
   const openDemandModal = (country = 'Romania') => {
     setSelectedCorridor(country);
@@ -90,8 +88,7 @@ export default function Home() {
       sla: '45–60 Days',
       demand: 'High Quota Volume',
       sectors: 'Construction, 6G Welders, Logistics, Factory',
-      description: 'Eastern Europe’s most dynamic infrastructure corridor with expedited bilateral IGI labor quotas and direct Type D/AM visa issuance.',
-      badgeColor: 'border-[#639CC5]/40 text-[#639CC5]'
+      description: 'Eastern Europe’s most dynamic infrastructure corridor with expedited bilateral IGI labor quotas and direct Type D/AM visa issuance.'
     },
     {
       slug: 'poland',
@@ -102,8 +99,7 @@ export default function Home() {
       sla: '60–75 Days',
       demand: 'Steady Industrial Intake',
       sectors: 'Automotive, Warehouse Automation, CNC Metal, Food',
-      description: 'Central Europe’s manufacturing titan offering regional Voivode work authorizations, PIP wage compliance, and full Schengen mobility.',
-      badgeColor: 'border-[#639CC5]/40 text-[#639CC5]'
+      description: 'Central Europe’s manufacturing titan offering regional Voivode work authorizations, PIP wage compliance, and full Schengen mobility.'
     },
     {
       slug: 'italy',
@@ -114,8 +110,7 @@ export default function Home() {
       sla: '30 Days Post-Nulla Osta',
       demand: 'Annual Government Decree',
       sectors: 'Agri-Business, Heavy Transport, Civil, Hospitality',
-      description: 'Institutional bilateral government labor corridor executed via the Italian Ministry of Interior, Prefettura Sportello Unico, and Embassy in Dhaka.',
-      badgeColor: 'border-[#639CC5]/40 text-[#639CC5]'
+      description: 'Institutional bilateral government labor corridor executed via the Italian Ministry of Interior, Prefettura Sportello Unico, and Embassy in Dhaka.'
     },
     {
       slug: 'saudi-arabia',
@@ -126,8 +121,7 @@ export default function Home() {
       sla: '30–40 Days (Batch Deployment)',
       demand: 'Mega-Project High Volume',
       sectors: 'Heavy Civil, MEP Infrastructure, Plant Machinery, Camps',
-      description: 'Unprecedented workforce scale for NEOM, Red Sea, and Riyadh infrastructure with verified video trade testing and GAMCA medical fitness.',
-      badgeColor: 'border-[#639CC5]/40 text-[#639CC5]'
+      description: 'Unprecedented workforce scale for NEOM, Red Sea, and Riyadh infrastructure with verified video trade testing and GAMCA medical fitness.'
     },
     {
       slug: 'malaysia',
@@ -138,8 +132,7 @@ export default function Home() {
       sla: '35–45 Days',
       demand: 'Approved Quota Corridors',
       sectors: 'Electronics (E&E), Palm Plantation, Precision Rubber',
-      description: 'Strict JTKSM Section 60K employer-pays recruitment model guaranteeing zero candidate debt bondage and direct KLIA mobilization.',
-      badgeColor: 'border-[#639CC5]/40 text-[#639CC5]'
+      description: 'Strict JTKSM Section 60K employer-pays recruitment model guaranteeing zero candidate debt bondage and direct KLIA mobilization.'
     }
   ];
 
@@ -177,7 +170,7 @@ export default function Home() {
   ];
 
   return (
-    <div className="min-h-screen bg-[#03203D] text-slate-100 font-sans selection:bg-[#639CC5]/30 selection:text-white">
+    <div className="min-h-screen bg-white text-[#03203D] font-sans selection:bg-red-100 selection:text-[#EB2F33]">
       <Helmet>
         <title>Keystone Overseas — Institutional Cross-Border Workforce Supply from Bangladesh</title>
         <meta name="description" content="Premier licensed B2B manpower agency in Bangladesh. Sourcing trade-tested welders, construction crews, and logistics personnel for European and GCC employers with guaranteed 45-day SLA and 100% regulatory indemnity." />
@@ -200,56 +193,40 @@ export default function Home() {
             },
             "telephone": PHONE_DISPLAY,
             "email": B2B_EMAIL,
-            "areaServed": ["RO", "PL", "IT", "SA", "MY"],
-            "hasOfferCatalog": {
-              "@type": "OfferCatalog",
-              "name": "B2B Manpower Supply Services",
-              "itemListElement": [
-                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "European Industrial & Construction Manpower" } },
-                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "GCC Vision 2030 Infrastructure Workforce" } }
-              ]
-            }
+            "areaServed": ["RO", "PL", "IT", "SA", "MY"]
           })}
         </script>
       </Helmet>
 
       {/* =========================================================================
-          SECTION 02: HERO SECTION (The $1M B2B Proposition)
-          Dominant Canvas: Egyptian Blue #03203D | Stone Blue #639CC5 | Scarlet Red #EB2F33
+          SECTION 02: ASYMMETRICAL EDITORIAL SPLIT HERO
+          Color Discipline: 60% Pure White Canvas | 30% Egyptian Blue (#03203D) | 10% Scarlet Red (#EB2F33)
       ========================================================================== */}
-      <section className="relative pt-12 pb-20 md:pt-20 md:pb-32 overflow-hidden border-b border-[#639CC5]/20">
-        {/* Subtle Architectural Grid Texture */}
-        <div 
-          className="absolute inset-0 opacity-[0.04] pointer-events-none" 
-          style={{ 
-            backgroundImage: 'radial-gradient(#639CC5 1px, transparent 1px)', 
-            backgroundSize: '32px 32px' 
-          }} 
-        />
-
+      <section className="relative pt-10 pb-16 md:pt-16 md:pb-24 overflow-hidden bg-white border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <div className="grid lg:grid-cols-12 gap-12 items-center">
-            {/* Left 7 Columns: Authoritative Executive Pitch */}
+          <div className="grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
+            
+            {/* Left Column (7 of 12 = 58%): Pure White Swiss Editorial Layout */}
             <div className="lg:col-span-7 space-y-6">
-              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-md bg-[#011427] border border-[#639CC5]/30 text-[#639CC5] text-xs font-mono font-semibold tracking-wide">
+              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-md bg-slate-100 border border-slate-200 text-[#03203D] text-xs font-mono font-semibold tracking-wide">
                 <ShieldCheck className="w-4 h-4 text-[#EB2F33]" />
                 <span>B2B CROSS-BORDER WORKFORCE INFRASTRUCTURE</span>
               </div>
 
-              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white tracking-tight leading-[1.1] font-display">
-                Institutional Workforce Supply from Bangladesh. <br className="hidden sm:inline" />
-                <span className="text-[#639CC5]">Engineered for European Industry & GCC Infrastructure.</span>
+              <h1 className="text-4xl sm:text-5xl lg:text-[3.6rem] font-extrabold text-[#03203D] tracking-tight leading-[1.08] font-display">
+                Institutional Workforce Supply from Bangladesh. <br />
+                <span className="text-[#1E40AF]">Engineered for European Industry & GCC Infrastructure.</span>
               </h1>
 
-              <p className="text-base sm:text-lg text-slate-300 leading-relaxed font-sans max-w-2xl">
+              <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-sans max-w-2xl">
                 Keystone Overseas is Bangladesh's sovereign recruitment partner for European staffing aggregators and direct contractors. We deliver fully audited, trade-tested skilled personnel with guaranteed 45-day deployment velocity and 100% regulatory indemnity.
               </p>
 
-              {/* Strict 60-30-10 CTAs */}
+              {/* Strict 10% Scarlet Red CTAs */}
               <div className="flex flex-wrap gap-4 pt-2">
                 <button
                   onClick={() => openDemandModal('Romania')}
-                  className="bg-[#EB2F33] hover:bg-[#D62226] text-white font-bold text-sm uppercase tracking-wider px-7 py-3.5 rounded-lg shadow-xl hover:shadow-red-900/30 transition-all flex items-center gap-2 cursor-pointer"
+                  className="bg-[#EB2F33] hover:bg-[#D62226] text-white font-bold text-sm uppercase tracking-wider px-8 py-4 rounded-xl shadow-lg hover:shadow-red-500/25 transition-all flex items-center gap-2 cursor-pointer"
                 >
                   <Send className="w-4 h-4" />
                   <span>Request Manpower Sourcing</span>
@@ -257,206 +234,228 @@ export default function Home() {
 
                 <a
                   href="#corridors"
-                  className="bg-[#011427] hover:bg-[#639CC5]/10 border border-[#639CC5]/40 text-white font-semibold text-sm px-6 py-3.5 rounded-lg transition-all flex items-center gap-2"
+                  className="bg-white hover:bg-slate-50 border-2 border-[#03203D] text-[#03203D] font-bold text-sm px-7 py-4 rounded-xl transition-all flex items-center gap-2"
                 >
                   <span>Explore Active Corridors</span>
-                  <ArrowRight className="w-4 h-4 text-[#639CC5]" />
+                  <ArrowRight className="w-4 h-4 text-[#1E40AF]" />
                 </a>
               </div>
 
-              {/* Trust Subtext */}
-              <div className="pt-4 flex flex-wrap items-center gap-y-2 gap-x-6 text-xs text-slate-400 font-mono">
+              {/* Regulatory Trust Badges */}
+              <div className="pt-4 flex flex-wrap items-center gap-y-2 gap-x-6 text-xs text-slate-500 font-mono">
                 <span className="flex items-center gap-1.5">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" />
-                  <span>{RECRUITING_LICENSE.split('(')[0].trim()}</span>
+                  <CheckCircle2 className="w-4 h-4 text-emerald-600" />
+                  <span className="text-slate-700 font-semibold">{RECRUITING_LICENSE.split('(')[0].trim()}</span>
                 </span>
                 <span className="flex items-center gap-1.5">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-[#639CC5]" />
-                  <span>BMET & BOESL Integrated</span>
+                  <CheckCircle2 className="w-4 h-4 text-[#1E40AF]" />
+                  <span className="text-slate-700 font-semibold">BMET & BOESL Integrated</span>
                 </span>
                 <span className="flex items-center gap-1.5">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-[#EB2F33]" />
-                  <span>Strict Employer Pays Principle</span>
+                  <CheckCircle2 className="w-4 h-4 text-[#EB2F33]" />
+                  <span className="text-slate-700 font-semibold">Strict Employer Pays Principle</span>
                 </span>
               </div>
             </div>
 
-            {/* Right 5 Columns: Sovereign Institutional Dossier Card */}
+            {/* Right Column (5 of 12 = 42%): Cinematic Documentary Visual & Candidate Proof Card */}
             <div className="lg:col-span-5">
-              <div className="bg-[#011427] border border-[#639CC5]/30 rounded-2xl p-6 sm:p-8 shadow-2xl relative">
-                <div className="flex items-center justify-between pb-4 mb-5 border-b border-[#639CC5]/20">
-                  <div className="flex items-center gap-2">
-                    <Building2 className="w-5 h-5 text-[#639CC5]" />
-                    <span className="text-xs font-mono font-bold uppercase text-white tracking-wider">Operational Clearance SLA</span>
-                  </div>
-                  <span className="text-[11px] font-mono text-emerald-400 bg-emerald-950/60 border border-emerald-500/30 px-2 py-0.5 rounded">
-                    ACTIVE PIPELINE
-                  </span>
+              <div className="relative rounded-2xl overflow-hidden shadow-2xl border-2 border-[#03203D] bg-[#03203D]">
+                
+                {/* Authentic Industrial Photography: Real 6G Welder & Structural Fabrication */}
+                <div className="relative h-[440px] sm:h-[480px] w-full overflow-hidden">
+                  <img 
+                    src="https://images.unsplash.com/photo-1504917599217-d4dc5ebe6122?auto=format&fit=crop&w=1200&q=85" 
+                    alt="Certified 6G Welder testing at Dhanmondi Technical Bays for European deployment" 
+                    className="w-full h-full object-cover object-center scale-105 hover:scale-100 transition-transform duration-700 ease-out"
+                    loading="eager"
+                  />
+                  {/* Subtle Cinematic Dual-Tone Vignette (Egyptian Blue #03203D) */}
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#03203D] via-[#03203D]/40 to-transparent" />
                 </div>
 
-                <div className="space-y-4 text-xs font-mono">
-                  <div className="flex justify-between items-center py-2 border-b border-[#639CC5]/10">
-                    <span className="text-slate-400">Sovereign Jurisdiction:</span>
-                    <span className="text-white font-bold">Government of Bangladesh</span>
-                  </div>
-                  <div className="flex justify-between items-center py-2 border-b border-[#639CC5]/10">
-                    <span className="text-slate-400">Accredited License:</span>
-                    <span className="text-[#639CC5] font-bold">RL-XXXX (Ministry of Expatriates)</span>
-                  </div>
-                  <div className="flex justify-between items-center py-2 border-b border-[#639CC5]/10">
-                    <span className="text-slate-400">Ethical Framework:</span>
-                    <span className="text-white font-bold">RBA 7.0 / JTKSM 1955</span>
-                  </div>
-                  <div className="flex justify-between items-center py-2 border-b border-[#639CC5]/10">
-                    <span className="text-slate-400">Screening Center:</span>
-                    <span className="text-white font-bold">Dhanmondi Testing Bays, Dhaka</span>
-                  </div>
-                  <div className="flex justify-between items-center py-2">
-                    <span className="text-slate-400">Worker Recruitment Fee:</span>
-                    <span className="text-emerald-400 font-bold">$0.00 (Zero Worker Fee)</span>
+                {/* Top-Left Live Video Telemetry Pill */}
+                <div className="absolute top-4 left-4 z-20">
+                  <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-[#03203D]/90 backdrop-blur-md border border-white/20 text-white text-[11px] font-mono shadow-lg">
+                    <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+                    <span className="font-bold">BAY 03: LIVE TRADE TESTING</span>
+                    <span className="text-slate-400">·</span>
+                    <span className="text-emerald-300 font-semibold">ISO 9606-1 AWS</span>
                   </div>
                 </div>
 
-                <div className="mt-6 pt-5 border-t border-[#639CC5]/20">
-                  <div className="flex items-center gap-3">
-                    <div className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse" />
-                    <p className="text-xs text-slate-300">
-                      European consular slots & biometrics active for <span className="text-white font-bold">Q1/Q2 2026</span> quotas.
-                    </p>
+                {/* Bottom Overlay: Tactile B2B Candidate Dossier Card */}
+                <div className="absolute bottom-4 left-4 right-4 z-20">
+                  <div className="bg-white/95 backdrop-blur-md rounded-xl p-4 shadow-xl border border-slate-200 text-slate-800">
+                    <div className="flex items-center justify-between pb-2 mb-2 border-b border-slate-100 font-mono text-[11px]">
+                      <span className="text-[#03203D] font-bold">DOSSIER #BD-RO-8421</span>
+                      <span className="text-emerald-700 font-semibold bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">
+                        VERIFIED DEPLOYABLE
+                      </span>
+                    </div>
+
+                    <div className="grid grid-cols-2 gap-2 text-xs font-mono mb-3">
+                      <div>
+                        <span className="text-slate-400 block text-[10px] uppercase">Candidate Skill:</span>
+                        <span className="text-[#03203D] font-bold">6G Pipe Welder (TIG/MIG)</span>
+                      </div>
+                      <div>
+                        <span className="text-slate-400 block text-[10px] uppercase">Allocated Quota:</span>
+                        <span className="text-[#1E40AF] font-bold">Romania (Bucharest Lot 2)</span>
+                      </div>
+                      <div>
+                        <span className="text-slate-400 block text-[10px] uppercase">Radiographic X-Ray:</span>
+                        <span className="text-emerald-600 font-bold">100% Pass (Grade A)</span>
+                      </div>
+                      <div>
+                        <span className="text-slate-400 block text-[10px] uppercase">Turnaround SLA:</span>
+                        <span className="text-[#EB2F33] font-bold">45 Days Arrival</span>
+                      </div>
+                    </div>
+
+                    <div className="flex items-center gap-2 pt-2 border-t border-slate-100">
+                      <button
+                        onClick={() => openDemandModal('Romania')}
+                        className="flex-1 bg-[#03203D] hover:bg-[#062F59] text-white text-xs font-bold py-2 rounded-lg transition-colors flex items-center justify-center gap-1.5 cursor-pointer"
+                      >
+                        <Video className="w-3.5 h-3.5 text-blue-300" />
+                        <span>Inspect Trade Video File</span>
+                      </button>
+                      <button
+                        onClick={() => openDemandModal('Romania')}
+                        className="bg-[#EB2F33] hover:bg-[#D62226] text-white text-xs font-bold px-3 py-2 rounded-lg transition-colors cursor-pointer"
+                      >
+                        Claim Quota
+                      </button>
+                    </div>
                   </div>
-                  <button
-                    onClick={() => openDemandModal('Romania')}
-                    className="w-full mt-4 bg-[#639CC5]/15 hover:bg-[#639CC5]/25 border border-[#639CC5]/50 text-white font-semibold text-xs py-2.5 rounded-lg transition-colors flex items-center justify-center gap-2 cursor-pointer"
-                  >
-                    <span>Download SLA Protocol & Demand Specs</span>
-                    <Download className="w-3.5 h-3.5 text-[#639CC5]" />
-                  </button>
                 </div>
+
               </div>
             </div>
+
           </div>
         </div>
       </section>
 
       {/* =========================================================================
-          SECTION 03: AUDITED TELEMETRY TICKER
-          High-density JetBrains Mono data bar
+          SECTION 03: AUDITED TELEMETRY TICKER (30% Blue Bar against 60% White)
       ========================================================================== */}
-      <section className="bg-[#011427] border-b border-[#639CC5]/20 py-8">
+      <section className="bg-[#03203D] text-white py-10 border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8 font-mono">
-            <div className="border-l-2 border-[#639CC5] pl-4">
+            <div className="border-l-2 border-blue-400 pl-4">
               <div className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">5,200+</div>
-              <p className="text-xs text-[#639CC5] uppercase tracking-wider mt-1">Certified Tradespeople Deployed</p>
-              <p className="text-[11px] text-slate-400 font-sans mt-0.5">Across Romania, Poland, Italy & GCC</p>
+              <p className="text-xs text-blue-200 uppercase tracking-wider mt-1 font-bold">Certified Tradespeople Deployed</p>
+              <p className="text-[11px] text-slate-300 font-sans mt-0.5">Across Romania, Poland, Italy & GCC</p>
             </div>
 
             <div className="border-l-2 border-[#EB2F33] pl-4">
-              <div className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">45 Days</div>
-              <p className="text-xs text-[#EB2F33] uppercase tracking-wider mt-1">Average Mobilization SLA</p>
-              <p className="text-[11px] text-slate-400 font-sans mt-0.5">Demand letter ingestion to consular stamping</p>
+              <div className="text-3xl sm:text-4xl font-extrabold text-[#EB2F33] tracking-tight">45 Days</div>
+              <p className="text-xs text-red-200 uppercase tracking-wider mt-1 font-bold">Average Mobilization SLA</p>
+              <p className="text-[11px] text-slate-300 font-sans mt-0.5">Demand letter ingestion to consular stamping</p>
             </div>
 
-            <div className="border-l-2 border-[#639CC5] pl-4">
+            <div className="border-l-2 border-blue-400 pl-4">
               <div className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">100%</div>
-              <p className="text-xs text-[#639CC5] uppercase tracking-wider mt-1">Employer-Pay Compliance</p>
-              <p className="text-[11px] text-slate-400 font-sans mt-0.5">RBA 7.0 & zero worker debt bondage</p>
+              <p className="text-xs text-blue-200 uppercase tracking-wider mt-1 font-bold">Employer-Pay Compliance</p>
+              <p className="text-[11px] text-slate-300 font-sans mt-0.5">RBA 7.0 & zero worker debt bondage</p>
             </div>
 
-            <div className="border-l-2 border-[#639CC5] pl-4">
+            <div className="border-l-2 border-blue-400 pl-4">
               <div className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">90-Day</div>
-              <p className="text-xs text-[#639CC5] uppercase tracking-wider mt-1">Replacement Guarantee</p>
-              <p className="text-[11px] text-slate-400 font-sans mt-0.5">Zero financial risk for foreign employers</p>
+              <p className="text-xs text-blue-200 uppercase tracking-wider mt-1 font-bold">Replacement Guarantee</p>
+              <p className="text-[11px] text-slate-300 font-sans mt-0.5">Zero financial risk for foreign employers</p>
             </div>
           </div>
         </div>
       </section>
 
       {/* =========================================================================
-          SECTION 04: WHO WE SERVE (Client Segmentation)
+          SECTION 04: WHO WE SERVE (Client Segmentation — Crisp White Cards)
       ========================================================================== */}
-      <section className="py-20 border-b border-[#639CC5]/20">
+      <section className="py-20 bg-slate-50 border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mb-12">
-            <span className="text-xs font-mono font-bold text-[#639CC5] uppercase tracking-widest block mb-2">
+            <span className="text-xs font-mono font-bold text-[#1E40AF] uppercase tracking-widest block mb-2">
               CLIENT SEGMENTATION & INSTITUTIONAL PARTNERSHIPS
             </span>
-            <h2 className="text-3xl sm:text-4xl font-extrabold text-white font-display">
+            <h2 className="text-3xl sm:text-4xl font-extrabold text-[#03203D] font-display">
               Built for Foreign Enterprises Demanding High-Capacity Workforce Velocity.
             </h2>
           </div>
 
           <div className="grid md:grid-cols-3 gap-6">
             {/* Card 1 */}
-            <div className="bg-[#011427] border border-[#639CC5]/25 hover:border-[#639CC5]/60 rounded-xl p-7 transition-all flex flex-col justify-between">
+            <div className="bg-white border border-slate-200 hover:border-[#03203D] rounded-2xl p-7 shadow-xs hover:shadow-lg transition-all flex flex-col justify-between">
               <div className="space-y-4">
-                <div className="w-12 h-12 rounded-lg bg-[#639CC5]/10 border border-[#639CC5]/30 flex items-center justify-center text-[#639CC5]">
-                  <Users className="w-6 h-6" />
+                <div className="w-12 h-12 rounded-xl bg-blue-50 border border-blue-100 flex items-center justify-center text-[#03203D]">
+                  <Users className="w-6 h-6 text-[#1E40AF]" />
                 </div>
-                <h3 className="text-xl font-bold text-white font-display">
+                <h3 className="text-xl font-bold text-[#03203D] font-display">
                   European Staffing Aggregators & Subcontractors
                 </h3>
-                <p className="text-sm text-slate-300 leading-relaxed font-sans">
+                <p className="text-sm text-slate-600 leading-relaxed font-sans">
                   Turnkey candidate pooling for Romanian, Polish, and Italian staffing firms facing acute domestic shortages. Pre-cleared technical talent ready for direct client placement.
                 </p>
               </div>
-              <ul className="mt-6 pt-4 border-t border-[#639CC5]/15 space-y-2 text-xs font-mono text-slate-400">
+              <ul className="mt-6 pt-4 border-t border-slate-100 space-y-2 text-xs font-mono text-slate-600">
                 <li className="flex items-center gap-2">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-[#639CC5]" />
+                  <CheckCircle2 className="w-3.5 h-3.5 text-[#1E40AF]" />
                   <span>Batch interviews via Dhaka video bays</span>
                 </li>
                 <li className="flex items-center gap-2">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-[#639CC5]" />
+                  <CheckCircle2 className="w-3.5 h-3.5 text-[#1E40AF]" />
                   <span>Full consular documentation assistance</span>
                 </li>
               </ul>
             </div>
 
             {/* Card 2 */}
-            <div className="bg-[#011427] border border-[#639CC5]/25 hover:border-[#639CC5]/60 rounded-xl p-7 transition-all flex flex-col justify-between">
+            <div className="bg-white border border-slate-200 hover:border-[#03203D] rounded-2xl p-7 shadow-xs hover:shadow-lg transition-all flex flex-col justify-between">
               <div className="space-y-4">
-                <div className="w-12 h-12 rounded-lg bg-[#639CC5]/10 border border-[#639CC5]/30 flex items-center justify-center text-[#639CC5]">
-                  <Building2 className="w-6 h-6" />
+                <div className="w-12 h-12 rounded-xl bg-blue-50 border border-blue-100 flex items-center justify-center text-[#03203D]">
+                  <Building2 className="w-6 h-6 text-[#1E40AF]" />
                 </div>
-                <h3 className="text-xl font-bold text-white font-display">
+                <h3 className="text-xl font-bold text-[#03203D] font-display">
                   Direct Civil & Industrial General Contractors
                 </h3>
-                <p className="text-sm text-slate-300 leading-relaxed font-sans">
+                <p className="text-sm text-slate-600 leading-relaxed font-sans">
                   Turnkey mobilization of certified 3G/6G welders, formwork carpenters, steel fixers, and MEP crews for multi-year civil infrastructure and highway tenders.
                 </p>
               </div>
-              <ul className="mt-6 pt-4 border-t border-[#639CC5]/15 space-y-2 text-xs font-mono text-slate-400">
+              <ul className="mt-6 pt-4 border-t border-slate-100 space-y-2 text-xs font-mono text-slate-600">
                 <li className="flex items-center gap-2">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-[#639CC5]" />
+                  <CheckCircle2 className="w-3.5 h-3.5 text-[#1E40AF]" />
                   <span>AWS / ISO certified welding testing</span>
                 </li>
                 <li className="flex items-center gap-2">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-[#639CC5]" />
+                  <CheckCircle2 className="w-3.5 h-3.5 text-[#1E40AF]" />
                   <span>EU workplace safety pre-orientation</span>
                 </li>
               </ul>
             </div>
 
             {/* Card 3 */}
-            <div className="bg-[#011427] border border-[#639CC5]/25 hover:border-[#639CC5]/60 rounded-xl p-7 transition-all flex flex-col justify-between">
+            <div className="bg-white border border-slate-200 hover:border-[#03203D] rounded-2xl p-7 shadow-xs hover:shadow-lg transition-all flex flex-col justify-between">
               <div className="space-y-4">
-                <div className="w-12 h-12 rounded-lg bg-[#639CC5]/10 border border-[#639CC5]/30 flex items-center justify-center text-[#639CC5]">
-                  <Truck className="w-6 h-6" />
+                <div className="w-12 h-12 rounded-xl bg-blue-50 border border-blue-100 flex items-center justify-center text-[#03203D]">
+                  <Truck className="w-6 h-6 text-[#1E40AF]" />
                 </div>
-                <h3 className="text-xl font-bold text-white font-display">
+                <h3 className="text-xl font-bold text-[#03203D] font-display">
                   Logistics & Automated Fulfillment Networks
                 </h3>
-                <p className="text-sm text-slate-300 leading-relaxed font-sans">
+                <p className="text-sm text-slate-600 leading-relaxed font-sans">
                   Pre-screened reach truck and forklift operators, inventory scanners, and Category C/CE heavy commercial drivers trained for automated supply chains.
                 </p>
               </div>
-              <ul className="mt-6 pt-4 border-t border-[#639CC5]/15 space-y-2 text-xs font-mono text-slate-400">
+              <ul className="mt-6 pt-4 border-t border-slate-100 space-y-2 text-xs font-mono text-slate-600">
                 <li className="flex items-center gap-2">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-[#639CC5]" />
+                  <CheckCircle2 className="w-3.5 h-3.5 text-[#1E40AF]" />
                   <span>EU road regulations & simulator training</span>
                 </li>
                 <li className="flex items-center gap-2">
-                  <CheckCircle2 className="w-3.5 h-3.5 text-[#639CC5]" />
+                  <CheckCircle2 className="w-3.5 h-3.5 text-[#1E40AF]" />
                   <span>High-bay cold-chain & pallet experience</span>
                 </li>
               </ul>
@@ -468,18 +467,18 @@ export default function Home() {
       {/* =========================================================================
           SECTION 05: CERTIFIED TRADE COMPETENCY MATRIX
       ========================================================================== */}
-      <section id="trades" className="py-20 bg-[#011427] border-b border-[#639CC5]/20">
+      <section id="trades" className="py-20 bg-white border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
             <div>
-              <span className="text-xs font-mono font-bold text-[#639CC5] uppercase tracking-widest block mb-2">
+              <span className="text-xs font-mono font-bold text-[#1E40AF] uppercase tracking-widest block mb-2">
                 OPERATIONAL TRADE COMPETENCIES
               </span>
-              <h2 className="text-3xl sm:text-4xl font-extrabold text-white font-display">
+              <h2 className="text-3xl sm:text-4xl font-extrabold text-[#03203D] font-display">
                 Certified Technical Skillsets & Trade Testing Standards.
               </h2>
             </div>
-            <p className="text-sm text-slate-300 max-w-md font-sans">
+            <p className="text-sm text-slate-600 max-w-md font-sans">
               All personnel undergo practical skill benchmarking at our Dhanmondi testing bays before candidate files are transmitted to foreign employers.
             </p>
           </div>
@@ -490,31 +489,31 @@ export default function Home() {
               return (
                 <div 
                   key={idx} 
-                  className="bg-[#03203D] border border-[#639CC5]/25 rounded-xl p-6 hover:border-[#639CC5]/50 transition-all flex flex-col justify-between"
+                  className="bg-slate-50 border border-slate-200 hover:border-[#03203D] rounded-2xl p-6 transition-all flex flex-col justify-between"
                 >
                   <div>
                     <div className="flex items-center gap-3 mb-4">
-                      <div className="w-10 h-10 rounded-lg bg-[#639CC5]/10 border border-[#639CC5]/30 flex items-center justify-center text-[#639CC5]">
-                        <Icon className="w-5 h-5" />
+                      <div className="w-10 h-10 rounded-lg bg-blue-100 text-[#03203D] flex items-center justify-center">
+                        <Icon className="w-5 h-5 text-[#1E40AF]" />
                       </div>
-                      <h3 className="font-bold text-white text-base font-display">{cat.title}</h3>
+                      <h3 className="font-bold text-[#03203D] text-base font-display">{cat.title}</h3>
                     </div>
 
                     <ul className="space-y-2.5 my-4">
                       {cat.trades.map((trade, tIdx) => (
-                        <li key={tIdx} className="text-xs text-slate-300 flex items-start gap-2">
-                          <span className="text-[#639CC5] font-mono mt-0.5">›</span>
+                        <li key={tIdx} className="text-xs text-slate-600 flex items-start gap-2">
+                          <span className="text-[#1E40AF] font-mono mt-0.5 font-bold">›</span>
                           <span>{trade}</span>
                         </li>
                       ))}
                     </ul>
                   </div>
 
-                  <div className="pt-4 border-t border-[#639CC5]/15 flex items-center justify-between text-[11px] font-mono text-[#639CC5]">
-                    <span>VIDEO DOSSIER AVAILABLE</span>
+                  <div className="pt-4 border-t border-slate-200 flex items-center justify-between text-[11px] font-mono text-[#03203D]">
+                    <span className="font-semibold text-slate-500">VIDEO DOSSIER VERIFIED</span>
                     <button 
                       onClick={() => openDemandModal('Romania')}
-                      className="text-white hover:text-[#639CC5] font-semibold flex items-center gap-1 cursor-pointer"
+                      className="text-[#1E40AF] hover:text-[#03203D] font-bold flex items-center gap-1 cursor-pointer"
                     >
                       <span>Inquire Trade</span>
                       <ChevronRight className="w-3 h-3" />
@@ -530,16 +529,16 @@ export default function Home() {
       {/* =========================================================================
           SECTION 06: ACTIVE CORRIDORS GRID
       ========================================================================== */}
-      <section id="corridors" className="py-20 border-b border-[#639CC5]/20">
+      <section id="corridors" className="py-20 bg-slate-50 border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mb-12">
-            <span className="text-xs font-mono font-bold text-[#639CC5] uppercase tracking-widest block mb-2">
+            <span className="text-xs font-mono font-bold text-[#1E40AF] uppercase tracking-widest block mb-2">
               DEDICATED BILATERAL WORKFORCE CORRIDORS
             </span>
-            <h2 className="text-3xl sm:text-4xl font-extrabold text-white font-display">
+            <h2 className="text-3xl sm:text-4xl font-extrabold text-[#03203D] font-display">
               Bilateral Labor Channels with Verified Quotas & Consular Clearances.
             </h2>
-            <p className="text-sm text-slate-300 mt-3 font-sans">
+            <p className="text-sm text-slate-600 mt-3 font-sans">
               Select an active corridor to inspect regulatory permits, wage benchmarks, deployment timelines, and legal frameworks.
             </p>
           </div>
@@ -548,51 +547,51 @@ export default function Home() {
             {corridors.map((c) => (
               <div 
                 key={c.slug}
-                className="bg-[#011427] border border-[#639CC5]/25 hover:border-[#639CC5]/60 rounded-2xl p-7 transition-all flex flex-col justify-between group"
+                className="bg-white border border-slate-200 hover:border-[#03203D] rounded-2xl p-7 shadow-xs hover:shadow-xl transition-all flex flex-col justify-between group"
               >
                 <div>
                   <div className="flex items-center justify-between mb-4">
                     <div className="flex items-center gap-2.5">
                       <span className="text-2xl">{c.flag}</span>
                       <div>
-                        <h3 className="font-extrabold text-white text-lg font-display group-hover:text-[#639CC5] transition-colors">
+                        <h3 className="font-extrabold text-[#03203D] text-lg font-display group-hover:text-[#1E40AF] transition-colors">
                           {c.country}
                         </h3>
-                        <span className="text-[11px] font-mono text-slate-400">{c.region}</span>
+                        <span className="text-[11px] font-mono text-slate-500 font-medium">{c.region}</span>
                       </div>
                     </div>
-                    <span className="text-[10px] font-mono px-2 py-0.5 rounded border border-[#639CC5]/30 text-[#639CC5]">
+                    <span className="text-[10px] font-mono font-bold px-2 py-0.5 rounded border border-blue-200 bg-blue-50 text-[#1E40AF]">
                       {c.sla}
                     </span>
                   </div>
 
-                  <p className="text-xs text-slate-300 leading-relaxed mb-4">
+                  <p className="text-xs text-slate-600 leading-relaxed mb-4">
                     {c.description}
                   </p>
 
-                  <div className="space-y-2 text-xs font-mono bg-[#03203D] p-3 rounded-lg border border-[#639CC5]/15 mb-6">
+                  <div className="space-y-2 text-xs font-mono bg-slate-50 p-3 rounded-lg border border-slate-200 mb-6">
                     <div>
-                      <span className="text-slate-400 block text-[10px] uppercase">Permit Architecture:</span>
-                      <span className="text-white font-semibold">{c.permit}</span>
+                      <span className="text-slate-400 block text-[10px] uppercase font-bold">Permit Architecture:</span>
+                      <span className="text-[#03203D] font-bold">{c.permit}</span>
                     </div>
                     <div>
-                      <span className="text-slate-400 block text-[10px] uppercase">Target Trades:</span>
-                      <span className="text-[#639CC5]">{c.sectors}</span>
+                      <span className="text-slate-400 block text-[10px] uppercase font-bold">Target Trades:</span>
+                      <span className="text-[#1E40AF] font-medium">{c.sectors}</span>
                     </div>
                   </div>
                 </div>
 
-                <div className="flex items-center justify-between pt-4 border-t border-[#639CC5]/15">
+                <div className="flex items-center justify-between pt-4 border-t border-slate-100">
                   <Link 
                     to={`/${c.slug}`}
-                    className="text-xs font-bold text-white group-hover:text-[#639CC5] flex items-center gap-1.5 transition-colors"
+                    className="text-xs font-bold text-[#03203D] group-hover:text-[#1E40AF] flex items-center gap-1.5 transition-colors"
                   >
                     <span>View Corridor Dossier</span>
-                    <ArrowRight className="w-3.5 h-3.5 text-[#639CC5]" />
+                    <ArrowRight className="w-3.5 h-3.5 text-[#1E40AF]" />
                   </Link>
                   <button
                     onClick={() => openDemandModal(c.country)}
-                    className="text-xs font-bold text-[#EB2F33] hover:text-[#ff474b] transition-colors cursor-pointer"
+                    className="text-xs font-bold text-[#EB2F33] hover:text-[#D62226] transition-colors cursor-pointer"
                   >
                     Order Quota
                   </button>
@@ -606,48 +605,41 @@ export default function Home() {
       {/* =========================================================================
           SECTION 07: 5-STEP B2B PROCUREMENT PROTOCOL
       ========================================================================== */}
-      <section id="protocol" className="py-20 bg-[#011427] border-b border-[#639CC5]/20">
+      <section id="protocol" className="py-20 bg-white border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mb-14">
-            <span className="text-xs font-mono font-bold text-[#639CC5] uppercase tracking-widest block mb-2">
+            <span className="text-xs font-mono font-bold text-[#1E40AF] uppercase tracking-widest block mb-2">
               AUDITED 45-DAY RECRUITMENT TIMELINE
             </span>
-            <h2 className="text-3xl sm:text-4xl font-extrabold text-white font-display">
+            <h2 className="text-3xl sm:text-4xl font-extrabold text-[#03203D] font-display">
               The 5-Step B2B Procurement Protocol.
             </h2>
-            <p className="text-sm text-slate-300 mt-2 font-sans">
+            <p className="text-sm text-slate-600 mt-2 font-sans">
               Rigorous SLA tracking from demand letter validation to final consular stamping and direct flight departure.
             </p>
           </div>
 
-          <div className="relative">
-            {/* Timeline Bar */}
-            <div className="hidden lg:block absolute top-1/2 left-0 right-0 h-0.5 bg-[#639CC5]/20 -translate-y-1/2 z-0" />
-
-            <div className="grid lg:grid-cols-5 gap-6 relative z-10">
-              {deploymentSteps.map((s, idx) => (
-                <div 
-                  key={idx}
-                  className="bg-[#03203D] border border-[#639CC5]/30 rounded-xl p-5 hover:border-[#639CC5]/60 transition-all flex flex-col justify-between"
-                >
-                  <div>
-                    <div className="flex items-center justify-between mb-3">
-                      <span className="text-2xl font-black font-display text-[#639CC5]">{s.step}</span>
-                      <span className="text-[11px] font-mono text-[#EB2F33] bg-[#EB2F33]/10 border border-[#EB2F33]/30 px-2 py-0.5 rounded">
-                        {s.days}
-                      </span>
-                    </div>
-                    <h3 className="font-bold text-white text-sm font-display mb-2">{s.title}</h3>
-                    <p className="text-xs text-slate-300 leading-relaxed font-sans">{s.desc}</p>
+          <div className="grid lg:grid-cols-5 gap-6">
+            {deploymentSteps.map((s, idx) => (
+              <div 
+                key={idx}
+                className="bg-slate-50 border border-slate-200 rounded-xl p-5 hover:border-[#03203D] transition-all flex flex-col justify-between"
+              >
+                <div>
+                  <div className="flex items-center justify-between mb-3">
+                    <span className="text-2xl font-black font-display text-[#1E40AF]">{s.step}</span>
+                    <span className="text-[11px] font-mono font-bold text-[#EB2F33] bg-red-50 border border-red-200 px-2 py-0.5 rounded">{s.days}</span>
                   </div>
-
-                  <div className="mt-4 pt-3 border-t border-[#639CC5]/15 text-[10px] font-mono text-emerald-400 flex items-center gap-1.5">
-                    <CheckCircle2 className="w-3 h-3 text-emerald-400" />
-                    <span>AUDITED MILESTONE</span>
-                  </div>
+                  <h3 className="font-bold text-[#03203D] text-sm font-display mb-2">{s.title}</h3>
+                  <p className="text-xs text-slate-600 leading-relaxed font-sans">{s.desc}</p>
                 </div>
-              ))}
-            </div>
+
+                <div className="mt-4 pt-3 border-t border-slate-200 text-[10px] font-mono text-emerald-700 font-semibold flex items-center gap-1.5">
+                  <CheckCircle2 className="w-3 h-3 text-emerald-600" />
+                  <span>AUDITED MILESTONE</span>
+                </div>
+              </div>
+            ))}
           </div>
         </div>
       </section>
@@ -655,59 +647,59 @@ export default function Home() {
       {/* =========================================================================
           SECTION 08: STATUTORY COMPLIANCE & LEGAL INDEMNITY VAULT
       ========================================================================== */}
-      <section id="compliance" className="py-20 border-b border-[#639CC5]/20">
+      <section id="compliance" className="py-20 bg-slate-50 border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-5 space-y-4">
-              <span className="text-xs font-mono font-bold text-[#639CC5] uppercase tracking-widest block">
+              <span className="text-xs font-mono font-bold text-[#1E40AF] uppercase tracking-widest block">
                 LEGAL INDEMNITY & GOVERNANCE
               </span>
-              <h2 className="text-3xl sm:text-4xl font-extrabold text-white font-display">
+              <h2 className="text-3xl sm:text-4xl font-extrabold text-[#03203D] font-display">
                 Zero Debt Bondage. Total Legal Protection.
               </h2>
-              <p className="text-sm text-slate-300 leading-relaxed font-sans">
+              <p className="text-sm text-slate-600 leading-relaxed font-sans">
                 Foreign enterprises are shielded from international compliance liabilities. Keystone Overseas operates with zero candidate fees and full integration with the Ministry of Expatriates' Welfare & Overseas Employment.
               </p>
               <div className="pt-2">
                 <button
                   onClick={() => openDemandModal('Romania')}
-                  className="bg-[#639CC5]/15 hover:bg-[#639CC5]/25 border border-[#639CC5]/50 text-white font-semibold text-xs px-5 py-3 rounded-lg transition-colors flex items-center gap-2 cursor-pointer"
+                  className="bg-white hover:bg-slate-100 border border-slate-300 text-[#03203D] font-semibold text-xs px-5 py-3 rounded-lg transition-colors flex items-center gap-2 cursor-pointer shadow-xs"
                 >
-                  <Scale className="w-4 h-4 text-[#639CC5]" />
+                  <Scale className="w-4 h-4 text-[#1E40AF]" />
                   <span>Request Corporate Compliance Dossier</span>
                 </button>
               </div>
             </div>
 
             <div className="lg:col-span-7 grid sm:grid-cols-2 gap-5">
-              <div className="bg-[#011427] border border-[#639CC5]/25 p-6 rounded-xl">
-                <ShieldCheck className="w-8 h-8 text-[#639CC5] mb-3" />
-                <h3 className="font-bold text-white text-base mb-2">BMET Recruiting License RL-XXXX</h3>
-                <p className="text-xs text-slate-300 leading-relaxed">
+              <div className="bg-white border border-slate-200 p-6 rounded-xl shadow-xs">
+                <ShieldCheck className="w-8 h-8 text-[#1E40AF] mb-3" />
+                <h3 className="font-bold text-[#03203D] text-base mb-2">BMET Recruiting License RL-XXXX</h3>
+                <p className="text-xs text-slate-600 leading-relaxed">
                   Full government authorization under the Bangladesh Emigration Ordinance. Direct biometric clearance and BMET Smart Card verification.
                 </p>
               </div>
 
-              <div className="bg-[#011427] border border-[#639CC5]/25 p-6 rounded-xl">
-                <Scale className="w-8 h-8 text-emerald-400 mb-3" />
-                <h3 className="font-bold text-white text-base mb-2">Employer Pays Principle</h3>
-                <p className="text-xs text-slate-300 leading-relaxed">
+              <div className="bg-white border border-slate-200 p-6 rounded-xl shadow-xs">
+                <Scale className="w-8 h-8 text-emerald-600 mb-3" />
+                <h3 className="font-bold text-[#03203D] text-base mb-2">Employer Pays Principle</h3>
+                <p className="text-xs text-slate-600 leading-relaxed">
                   Zero worker recruitment charges. Compliance with RBA 7.0 and international labor laws, preventing debt bondage and US-CBP scrutiny.
                 </p>
               </div>
 
-              <div className="bg-[#011427] border border-[#639CC5]/25 p-6 rounded-xl">
+              <div className="bg-white border border-slate-200 p-6 rounded-xl shadow-xs">
                 <Award className="w-8 h-8 text-[#EB2F33] mb-3" />
-                <h3 className="font-bold text-white text-base mb-2">90-Day Free Replacement</h3>
-                <p className="text-xs text-slate-300 leading-relaxed">
+                <h3 className="font-bold text-[#03203D] text-base mb-2">90-Day Free Replacement</h3>
+                <p className="text-xs text-slate-600 leading-relaxed">
                   Contractual replacement guarantee if any mobilized candidate fails trade competency or medical requirements during probation.
                 </p>
               </div>
 
-              <div className="bg-[#011427] border border-[#639CC5]/25 p-6 rounded-xl">
-                <FileCheck2 className="w-8 h-8 text-[#639CC5] mb-3" />
-                <h3 className="font-bold text-white text-base mb-2">Consular Attestation Track</h3>
-                <p className="text-xs text-slate-300 leading-relaxed">
+              <div className="bg-white border border-slate-200 p-6 rounded-xl shadow-xs">
+                <CheckCircle2 className="w-8 h-8 text-[#1E40AF] mb-3" />
+                <h3 className="font-bold text-[#03203D] text-base mb-2">Consular Attestation Track</h3>
+                <p className="text-xs text-slate-600 leading-relaxed">
                   Direct liaison with destination embassies (Dhaka & New Delhi) and VFS Global for expedited apostilles and work permit clearances.
                 </p>
               </div>
@@ -719,59 +711,59 @@ export default function Home() {
       {/* =========================================================================
           SECTION 09: DHANMONDI TRADE SCREENING FACILITY
       ========================================================================== */}
-      <section id="trade-testing" className="py-20 bg-[#011427] border-b border-[#639CC5]/20">
+      <section id="trade-testing" className="py-20 bg-white border-b border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-12 gap-10 items-center">
             <div className="lg:col-span-7 space-y-4">
-              <span className="text-xs font-mono font-bold text-[#639CC5] uppercase tracking-widest block">
+              <span className="text-xs font-mono font-bold text-[#1E40AF] uppercase tracking-widest block">
                 DHANMONDI HEADQUARTERS & TECHNICAL BAYS
               </span>
-              <h2 className="text-3xl sm:text-4xl font-extrabold text-white font-display">
+              <h2 className="text-3xl sm:text-4xl font-extrabold text-[#03203D] font-display">
                 Live Video Trade Testing & Remote Employer Audits.
               </h2>
-              <p className="text-sm text-slate-300 leading-relaxed font-sans">
+              <p className="text-sm text-slate-600 leading-relaxed font-sans">
                 Foreign project managers and technical directors can inspect candidates in real-time without leaving their European headquarters. Our technical center features high-definition testing bays for live practical examinations.
               </p>
 
               <div className="space-y-3 pt-2 text-xs font-mono">
                 <div className="flex items-center gap-3">
                   <Video className="w-4 h-4 text-[#EB2F33]" />
-                  <span className="text-white">Live Zoom / Teams remote trade test evaluations</span>
+                  <span className="text-[#03203D] font-bold">Live Zoom / Teams remote trade test evaluations</span>
                 </div>
                 <div className="flex items-center gap-3">
-                  <CheckCircle2 className="w-4 h-4 text-[#639CC5]" />
-                  <span className="text-white">Bilingual European workplace safety & terminology courses</span>
+                  <CheckCircle2 className="w-4 h-4 text-[#1E40AF]" />
+                  <span className="text-[#03203D] font-bold">Bilingual European workplace safety & terminology courses</span>
                 </div>
                 <div className="flex items-center gap-3">
-                  <CheckCircle2 className="w-4 h-4 text-[#639CC5]" />
-                  <span className="text-white">Biometric identity verification linked to Bangladesh MOFA database</span>
+                  <CheckCircle2 className="w-4 h-4 text-[#1E40AF]" />
+                  <span className="text-[#03203D] font-bold">Biometric identity verification linked to Bangladesh MOFA database</span>
                 </div>
               </div>
             </div>
 
-            <div className="lg:col-span-5 bg-[#03203D] border border-[#639CC5]/30 rounded-2xl p-6 text-xs font-mono space-y-4">
-              <div className="flex items-center justify-between pb-3 border-b border-[#639CC5]/20">
-                <span className="text-[#639CC5] font-bold">FACILITY TELEMETRY</span>
-                <span className="text-emerald-400">OPERATIONAL</span>
+            <div className="lg:col-span-5 bg-slate-50 border border-slate-200 rounded-2xl p-6 text-xs font-mono space-y-4">
+              <div className="flex items-center justify-between pb-3 border-b border-slate-200">
+                <span className="text-[#03203D] font-bold">FACILITY TELEMETRY</span>
+                <span className="text-emerald-600 font-bold">OPERATIONAL</span>
               </div>
               <div>
-                <span className="text-slate-400 block text-[10px] uppercase">Testing Bay Address:</span>
-                <span className="text-white font-medium">{TRADE_FACILITY_ADDRESS}</span>
+                <span className="text-slate-400 block text-[10px] uppercase font-bold">Testing Bay Address:</span>
+                <span className="text-[#03203D] font-semibold">{TRADE_FACILITY_ADDRESS}</span>
               </div>
               <div>
-                <span className="text-slate-400 block text-[10px] uppercase">Executive Headquarters:</span>
-                <span className="text-white font-medium">{OFFICE_ADDRESS}</span>
+                <span className="text-slate-400 block text-[10px] uppercase font-bold">Executive Headquarters:</span>
+                <span className="text-[#03203D] font-semibold">{OFFICE_ADDRESS}</span>
               </div>
               <div>
-                <span className="text-slate-400 block text-[10px] uppercase">Hours of Evaluation:</span>
-                <span className="text-white font-medium">Sunday – Thursday: 09:00 - 18:00 (GMT+6)</span>
+                <span className="text-slate-400 block text-[10px] uppercase font-bold">Hours of Evaluation:</span>
+                <span className="text-[#03203D] font-semibold">Sunday – Thursday: 09:00 - 18:00 (GMT+6)</span>
               </div>
               <div className="pt-2">
                 <button
                   onClick={() => openDemandModal('Romania')}
-                  className="w-full bg-[#EB2F33] hover:bg-[#D62226] text-white font-bold py-2.5 rounded-lg transition-colors flex items-center justify-center gap-2 cursor-pointer"
+                  className="w-full bg-[#03203D] hover:bg-[#062F59] text-white font-bold py-2.5 rounded-lg transition-colors flex items-center justify-center gap-2 cursor-pointer"
                 >
-                  <Video className="w-4 h-4" />
+                  <Video className="w-4 h-4 text-white" />
                   <span>Book Remote Trade Test Session</span>
                 </button>
               </div>
@@ -783,26 +775,26 @@ export default function Home() {
       {/* =========================================================================
           SECTION 10: EXECUTIVE ACTION GATEWAY
       ========================================================================== */}
-      <section className="py-20 relative overflow-hidden">
+      <section className="py-20 bg-slate-50 relative overflow-hidden">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <div className="bg-gradient-to-br from-[#011427] to-[#03203D] border-2 border-[#639CC5]/40 rounded-3xl p-8 sm:p-14 text-center shadow-2xl relative">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-[#639CC5]/10 border border-[#639CC5]/30 text-[#639CC5] text-xs font-mono font-semibold mb-4">
+          <div className="bg-white border-2 border-slate-200 rounded-3xl p-8 sm:p-14 text-center shadow-xl relative">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-slate-100 border border-slate-200 text-[#03203D] text-xs font-mono font-semibold mb-4">
               <ShieldCheck className="w-4 h-4 text-[#EB2F33]" />
               <span>DIRECT EXECUTIVE ENGAGEMENT</span>
             </div>
 
-            <h2 className="text-3xl sm:text-5xl font-extrabold text-white tracking-tight font-display mb-4">
+            <h2 className="text-3xl sm:text-5xl font-extrabold text-[#03203D] tracking-tight font-display mb-4">
               Ready to Mobilize Your Next Workforce Quota?
             </h2>
 
-            <p className="text-sm sm:text-base text-slate-300 max-w-2xl mx-auto mb-8 font-sans">
+            <p className="text-sm sm:text-base text-slate-600 max-w-2xl mx-auto mb-8 font-sans">
               Submit your manpower demand specifications or request a custom deployment SLA report within 4 business hours. Our senior corridor directors manage full legal attestation.
             </p>
 
             <div className="flex flex-wrap justify-center gap-4">
               <button
                 onClick={() => openDemandModal('Romania')}
-                className="bg-[#EB2F33] hover:bg-[#D62226] text-white font-bold text-sm uppercase tracking-wider px-8 py-4 rounded-xl shadow-2xl hover:shadow-red-900/40 transition-all flex items-center gap-2 cursor-pointer"
+                className="bg-[#EB2F33] hover:bg-[#D62226] text-white font-bold text-sm uppercase tracking-wider px-8 py-4 rounded-xl shadow-lg hover:shadow-red-500/20 transition-all flex items-center gap-2 cursor-pointer"
               >
                 <Send className="w-4 h-4" />
                 <span>Submit Official Demand Letter</span>
@@ -812,13 +804,13 @@ export default function Home() {
                 href={WHATSAPP_B2B}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="bg-[#011427] hover:bg-[#639CC5]/10 border border-[#639CC5]/50 text-white font-semibold text-sm px-6 py-4 rounded-xl transition-all flex items-center gap-2"
+                className="bg-white hover:bg-slate-50 border-2 border-[#03203D] text-[#03203D] font-bold text-sm px-6 py-4 rounded-xl transition-all flex items-center gap-2"
               >
                 <span>WhatsApp B2B Priority Desk</span>
               </a>
             </div>
 
-            <div className="mt-8 pt-6 border-t border-[#639CC5]/20 flex flex-wrap justify-center items-center gap-6 text-xs text-slate-400 font-mono">
+            <div className="mt-8 pt-6 border-t border-slate-200 flex flex-wrap justify-center items-center gap-6 text-xs text-slate-500 font-mono">
               <span>Direct Phone: {PHONE_DISPLAY}</span>
               <span>•</span>
               <span>Email: {B2B_EMAIL}</span>
