@@ -50,20 +50,17 @@ export default function Navbar() {
           
           {/* Executive Brandmark with Official PNG Logo */}
           <Link to="/" className="flex items-center gap-3 group">
-            <div className="h-10 flex items-center bg-white/90 backdrop-blur-md px-2.5 py-1 rounded-xl border border-black/[0.08] shadow-xs group-hover:border-[#03203D] transition-all">
-              <img 
-                src="/logo no background.png" 
-                alt="Keystone Overseas Official Logo" 
-                className="h-8 sm:h-9 w-auto object-contain transition-transform group-hover:scale-102"
-              />
-            </div>
-            <div className="hidden sm:block">
-              <div className="text-base font-bold text-[#1D1D1F] tracking-tight flex items-center gap-1.5 font-display leading-tight">
-                <span>KEYSTONE</span>
-                <span className="text-[#0071E3]">OVERSEAS</span>
-              </div>
-              <span className="block text-[9px] text-[#86868B] font-mono uppercase tracking-widest font-semibold">
-                Sovereign Manpower · RL-1939
+            <img 
+              src="/logo.png" 
+              alt="Keystone Overseas Official Logo" 
+              className="h-9 sm:h-11 w-auto object-contain transition-transform group-hover:scale-102"
+            />
+            <div className="hidden sm:block pl-2.5 border-l border-black/[0.08]">
+              <span className="block text-[11px] font-bold text-[#03203D] tracking-tight font-sans leading-tight">
+                SOVEREIGN MANPOWER
+              </span>
+              <span className="block text-[9px] text-[#86868B] font-mono uppercase tracking-widest font-semibold mt-0.5">
+                RL-1939 · BMET VERIFIED
               </span>
             </div>
           </Link>

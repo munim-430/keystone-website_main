@@ -18,13 +18,17 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-[#639CC5]/15">
         {/* Brand & Corporate Overview */}
         <div className="lg:col-span-2 space-y-4">
-          <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-[#011427] to-[#062F59] border border-[#639CC5]/40 flex items-center justify-center text-white shadow-md">
-              <Building2 className="w-5 h-5 text-[#639CC5]" />
+          <div className="flex items-center gap-3.5">
+            <div className="bg-white/95 px-3 py-1.5 rounded-2xl border border-white/20 shadow-md">
+              <img 
+                src="/logo.png" 
+                alt="Keystone Overseas Logo" 
+                className="h-9 w-auto object-contain"
+              />
             </div>
             <div>
-              <span className="text-xl font-extrabold text-white tracking-tight font-display">KEYSTONE OVERSEAS</span>
-              <span className="block text-[9px] text-[#639CC5] font-mono uppercase tracking-widest">
+              <span className="text-lg font-bold text-white tracking-tight font-sans block leading-tight">KEYSTONE OVERSEAS</span>
+              <span className="block text-[9px] text-[#639CC5] font-mono uppercase tracking-widest mt-0.5">
                 Cross-Border Workforce Infrastructure
               </span>
             </div>
