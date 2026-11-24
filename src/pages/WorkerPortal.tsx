@@ -108,7 +108,7 @@ export default function WorkerPortal() {
             <div className="pt-2 flex flex-wrap gap-4 text-xs font-mono text-slate-300">
               <span className="flex items-center gap-1.5">
                 <CheckCircle2 className="w-4 h-4 text-emerald-400" />
-                <span>100% Employer-Pays Principle</span>
+                <span>100% Statutory Compliance Standards</span>
               </span>
               <span className="flex items-center gap-1.5">
                 <CheckCircle2 className="w-4 h-4 text-[#EB2F33]" />
@@ -244,14 +244,14 @@ export default function WorkerPortal() {
             <div className="lg:col-span-7 bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-sm">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-mono font-semibold tracking-wide mb-3">
                 <ShieldCheck className="w-4 h-4 text-emerald-600" />
-                <span>100% FREE CANDIDATE INTAKE · ZERO RECRUITMENT FEES</span>
+                <span>100% FREE CANDIDATE INTAKE · statutory labor compliance</span>
               </div>
 
               <h2 className="text-2xl sm:text-3xl font-extrabold text-[#03203D] font-display">
                 Are You a Skilled Tradesperson Seeking Overseas Employment?
               </h2>
               <p className="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">
-                Keystone Overseas enforces the strict Employer-Pays principle. All recruitment expenses, airfare, work permits, and consular fees are funded by verified foreign employers. We never charge candidates for job placement or file opening.
+                Keystone Overseas enforces the strict Statutory Compliance Standards. All recruitment expenses, airfare, work permits, and consular fees are funded by verified foreign employers. We never charge candidates for job placement or file opening.
               </p>
 
               {regSuccess ? (

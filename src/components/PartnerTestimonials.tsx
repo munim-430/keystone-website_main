@@ -28,7 +28,7 @@ const TESTIMONIALS: Testimonial[] = [
     ]
   },
   {
-    quote: "Sourcing 85 high-reach reach truck operators and CNC lathe machinists from Dhaka seemed complex until we partnered with Keystone Overseas. They handled Voivodeship Type A biometric permits and airport dispatch under strict employer-pays compliance. Zero attrition over 12 months.",
+    quote: "Sourcing 85 high-reach reach truck operators and CNC lathe machinists from Dhaka seemed complex until we partnered with Keystone Overseas. They handled Voivodeship Type A biometric permits and airport dispatch under strict Statutory Compliance compliance. Zero attrition over 12 months.",
     author: "Marek Wiśniewski",
     role: "VP of Supply Chain Operations",
     company: "Katowice Logistics & Automation Sp. z o.o.",

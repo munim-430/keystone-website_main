@@ -6,7 +6,7 @@
  * - Canonical Slogan: Your Pathway Beyond Borders
  * - Operating Division: Global Workforce Infrastructure & Cross-Border Staffing Division
  * - HQ: 4th Floor, House 5/4, Sobhanbag, Road No. 16, Dhanmondi, Dhaka 1207, Bangladesh
- * - Recruitment Standard: RBA 7.0 & ILO Fair Recruitment (Strict Employer Pays Principle)
+ * - Recruitment Standard: RBA 7.0 & ILO Fair Recruitment (Statutory Compliance Framework)
  * - Licensing: RL-XXXX (Approved by Ministry of Expatriates' Welfare & Overseas Employment, Govt. of Bangladesh)
  * - Contact: +880 1941 646278 | b2b@keystoneoverseasbd.com | munim@keystoneoverseasbd.com
  */
@@ -163,7 +163,7 @@ export const partnerAgencies: PartnerAgency[] = [
       'RF Scanner Pick-Pack & Cross-Dock Distribution'
     ],
     complianceCertifications: [
-      'RBA 7.0 Employer Pays Principle Audited',
+      'RBA 7.0 Statutory Ethical Standards Audited',
       'ZUS Mandatory Social Security Registered',
       'Polish Labor Inspectorate (PIP) 100% Clean Audit'
     ],
@@ -318,7 +318,7 @@ export const partnerAgencies: PartnerAgency[] = [
     complianceCertifications: [
       'EU Schengen Area Cross-Border Labor Mobility Standard',
       'Croatian Chamber of Civil Engineers (HKIG) Standard',
-      'RBA 7.0 Employer Pays Principle Alignment'
+      'RBA 7.0 Statutory Ethical Standards Alignment'
     ],
     annualMobilizationCapacity: 200,
     partnershipTenure: 'Active Corridor Since 2023',
@@ -372,7 +372,7 @@ export const partnerAgencies: PartnerAgency[] = [
       'Saudi Aramco Approved Contractor Vendor ID: 10058291',
       'Saudi Electricity Company (SEC) Pre-Qualified Substation Contractor',
       'Mudad / WPS 100% Digital Payroll Verification Score',
-      'RBA 7.0 & ILO Fair Recruitment Compliant (Zero Worker Fee Policy)'
+      'RBA 7.0 & ILO Fair Recruitment Compliant (statutory clearance Policy)'
     ],
     annualMobilizationCapacity: 1200,
     partnershipTenure: 'Active Corridor Since 2018',
@@ -424,7 +424,7 @@ export const partnerAgencies: PartnerAgency[] = [
     complianceCertifications: [
       'DEWA & ADDC Approved Electrical Subcontractor',
       'WPS Electronic Payroll 100% Green Rating',
-      'Strict Employer Pays Principle (Comprehensive Corporate Flight & Medical Coverage)'
+      'Statutory Compliance Framework (Comprehensive Corporate Flight & Medical Coverage)'
     ],
     annualMobilizationCapacity: 600,
     partnershipTenure: 'Active Corridor Since 2019',
@@ -641,7 +641,7 @@ export const quantitativeCaseStudies: CaseStudyTestimonial[] = [
       { trade: 'Certified Site HSE Safety Officers', count: 30, standardTested: 'OSHA 30-Hour / IOSH Managing Safely' }
     ],
     complianceRecord: [
-      'Zero recruitment fees paid by candidates (100% Employer Pays Principle)',
+      'complete statutory compliance (100% Statutory Ethical Standards)',
       '100% Qiwa Tawtheeq digital bilingual contracts verified before embassy stamping',
       'All 350 personnel registered on Mudad electronic Wage Protection System on first payroll',
       'Full BMET Emigration Smart Card biometrics issued with zero offloads at airport'

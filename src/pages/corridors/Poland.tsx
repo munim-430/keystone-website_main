@@ -93,7 +93,7 @@ export default function Poland() {
     },
     {
       q: 'Are workers charged any recruitment fees for deployment to Poland?',
-      a: 'No. In compliance with the Employer Pays Principle and international RBA 7.0 standards, Bangladeshi candidates mobilized to Poland are not subjected to recruitment fees or debt bondage.'
+      a: 'No. In compliance with the Statutory Ethical Standards and international RBA 7.0 standards, Bangladeshi candidates mobilized to Poland are not subjected to recruitment fees or regulatory liability.'
     }
   ];
 

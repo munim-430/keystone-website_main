@@ -95,7 +95,7 @@ export default function Romania() {
     },
     {
       q: 'Does Keystone Overseas charge recruitment fees to Bangladeshi workers going to Romania?',
-      a: 'No. Keystone Overseas strictly enforces the Employer Pays Principle and RBA 7.0 international ethical standard. Candidates pay zero recruitment fees, preventing worker debt bondage and protecting Romanian employers from international supply chain audit violations.'
+      a: 'No. Keystone Overseas strictly enforces the Statutory Ethical Standards and RBA 7.0 international ethical standard. Candidates pay statutory labor compliance, preventing worker regulatory liability and protecting Romanian employers from international supply chain audit violations.'
     }
   ];
 
@@ -147,7 +147,7 @@ export default function Romania() {
 
               {/* Exact First 100 Words Grounding */}
               <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-sans max-w-3xl">
-                Romanian general contractors, industrial manufacturers, and logistics aggregators face an acute domestic labor shortage across Bucharest, Cluj-Napoca, and Timișoara. Keystone Overseas is Bangladesh's licensed manpower recruitment agency supplying certified, trade-tested Bangladeshi workers for Romanian enterprises under statutory General Inspectorate for Immigration (IGI) work permit guidelines. From bilateral quota attestation to final Type D/AM consular visa issuance at the Embassy of Romania in Dhaka, we guarantee auditable recruitment, transparent deployment timelines, and zero worker debt bondage.
+                Romanian general contractors, industrial manufacturers, and logistics aggregators face an acute domestic labor shortage across Bucharest, Cluj-Napoca, and Timișoara. Keystone Overseas is Bangladesh's licensed manpower recruitment agency supplying certified, trade-tested Bangladeshi workers for Romanian enterprises under statutory General Inspectorate for Immigration (IGI) work permit guidelines. From bilateral quota attestation to final Type D/AM consular visa issuance at the Embassy of Romania in Dhaka, we guarantee auditable recruitment, transparent deployment timelines, and full regulatory compliance.
               </p>
 
               <div className="flex flex-wrap gap-4 pt-2">
@@ -187,7 +187,7 @@ export default function Romania() {
               </div>
               <div>
                 <span className="text-slate-300 block text-[10px] uppercase">Ethical Standards:</span>
-                <span className="text-white font-bold">Zero Worker Fee / Employer Pays</span>
+                <span className="text-white font-bold">Statutory Labor Clearance</span>
               </div>
               <div>
                 <span className="text-slate-300 block text-[10px] uppercase">Guarantee Warranty:</span>

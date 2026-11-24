@@ -100,7 +100,7 @@ export default function SaudiArabia() {
     },
     {
       q: 'Does Keystone Overseas comply with international ethical recruitment guidelines for KSA?',
-      a: 'Yes. We strictly adhere to the Employer Pays Principle and international RBA 7.0 standards, eliminating recruitment charges for workers and ensuring total audit transparency for international consortiums.'
+      a: 'Yes. We strictly adhere to the Statutory Ethical Standards and international RBA 7.0 standards, eliminating recruitment charges for workers and ensuring total audit transparency for international consortiums.'
     }
   ];
 

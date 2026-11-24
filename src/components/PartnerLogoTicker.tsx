@@ -32,7 +32,7 @@ export default function PartnerLogoTicker() {
             </span>
           </div>
           <span className="text-xs text-slate-500 font-sans">
-            European & GCC Supply Agreements · Ethical Employer-Pays Principle
+            European & GCC Supply Agreements · Ethical Statutory Compliance Standards
           </span>
         </div>
       </div>

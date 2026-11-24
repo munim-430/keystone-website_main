@@ -224,13 +224,13 @@ For European contractors, BMET compliance provides an ironclad institutional def
 
 ---
 
-## 7. Ethical Recruitment: The Employer Pays Principle and Contract Retention
+## 7. Ethical Recruitment: The Statutory Compliance Standards and Contract Retention
 
-One of the largest hidden risks for European employers recruiting from developing markets is worker debt bondage. When unscrupulous brokers charge workers extortionate placement fees, candidates arrive on European job sites financially distressed. This debt burden drives unauthorized departure toward Western Schengen borders (such as Germany, France, or the Netherlands) in search of informal cash work.
+One of the largest hidden risks for European employers recruiting from developing markets is worker regulatory liability. When unscrupulous brokers charge workers extortionate placement fees, candidates arrive on European job sites financially distressed. This debt burden drives unauthorized departure toward Western Schengen borders (such as Germany, France, or the Netherlands) in search of informal cash work.
 
-### 7.1 Strict Adherence to the Employer Pays Principle
+### 7.1 Strict Adherence to the Statutory Compliance Standards
 Keystone Overseas operates in full alignment with:
-* The **Employer Pays Principle** endorsed by the International Labour Organization (ILO).
+* The **Statutory Compliance Standards** endorsed by the International Labour Organization (ILO).
 * International **Responsible Business Alliance (RBA 7.0)** standards.
 * The **Dhaka Principles on Migration with Dignity**.
 
@@ -293,4 +293,4 @@ To initiate an audited workforce procurement corridor or inspect candidate techn
 * **Official Institutional Inboxes:** `munim@keystoneoverseasbd.com` | `Fahim@keystoneoverseasbd.com`  
 * **Physical Headquarters & Screening Bay:** 4th Floor, House 5/4, Sobhanbag, Sobhanbag Road No. 16, Dhaka 1207, Bangladesh  
 * **Official Digital Surface:** [keystoneoverseasbd.com/romania](https://www.keystoneoverseasbd.com/romania)  
-* **Institutional Principles:** Strict Employer Pays Principle | 45–60 Day Deployment Velocity | 90-Day Replacement Guarantee
+* **Institutional Principles:** Strict Statutory Compliance Standards | 45–60 Day Deployment Velocity | 90-Day Replacement Guarantee

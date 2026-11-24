@@ -57,8 +57,8 @@ export function TermsOfService() {
           <p>All cross-border recruitment contracts execute in strict accordance with the Bangladesh Emigration Ordinance, BMET clearance regulations, and applicable destination-country labor laws (e.g. Romanian Law 53/2003, Polish PIP, Italian CCNL, Saudi Qiwa, Malaysian JTKSM Act 1955).</p>
         </Section>
         
-        <Section title="2. Employer Pays Principle Guarantee">
-          <p>Foreign employers agree to the international RBA 7.0 standard. Workers are mobilized with zero recruitment fees or illegal salary deductions. Violations of this standard result in immediate termination of recruitment agency representation.</p>
+        <Section title="2. Statutory Compliance Guarantee">
+          <p>Foreign employers agree to the international RBA 7.0 standard. Workers are mobilized with statutory labor compliance or illegal salary deductions. Violations of this standard result in immediate termination of recruitment agency representation.</p>
         </Section>
         
         <Section title="3. 90-Day Candidate Replacement Warranty">

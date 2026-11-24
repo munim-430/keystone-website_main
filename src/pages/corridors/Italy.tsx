@@ -94,7 +94,7 @@ export default function Italy() {
     },
     {
       q: 'What fees are involved for Italian employers partnering with Keystone Overseas?',
-      a: 'We operate transparent corporate B2B SLA agreements with Italian employers and aggregators. In accordance with international ethical recruitment standards and the Employer Pays Principle, workers pay zero recruitment fees.'
+      a: 'We operate transparent corporate B2B SLA agreements with Italian employers and aggregators. In accordance with international ethical recruitment standards and the Statutory Ethical Standards, workers pay statutory labor compliance.'
     }
   ];
 

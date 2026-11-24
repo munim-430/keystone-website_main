@@ -138,7 +138,7 @@ export default function Home() {
       sla: '35–45 Days',
       demand: 'Approved Quota Corridors',
       sectors: 'Electronics (E&E), Palm Plantation, Precision Rubber',
-      description: 'Strict JTKSM Section 60K employer-pays recruitment model guaranteeing zero candidate debt bondage and direct KLIA mobilization.'
+      description: 'Strict JTKSM Section 60K Statutory Compliance recruitment model guaranteeing complete legal clearance and direct KLIA mobilization.'
     }
   ];
 
@@ -287,7 +287,7 @@ export default function Home() {
             <div className="border-l-2 border-blue-400 pl-5">
               <div className="text-3xl sm:text-5xl font-bold text-white tracking-tight">100%</div>
               <p className="text-xs text-blue-200 uppercase tracking-wider mt-1.5 font-bold font-mono">Ethical Recruitment</p>
-              <p className="text-xs text-slate-300 mt-1 font-sans">Zero recruitment charges to workers</p>
+              <p className="text-xs text-slate-300 mt-1 font-sans">statutory compliance standards to workers</p>
             </div>
 
             <div className="border-l-2 border-blue-400 pl-5">
@@ -647,10 +647,10 @@ export default function Home() {
             <div className="lg:col-span-5 space-y-4">
               <p className="text-xs font-semibold text-[#03203D] uppercase tracking-wider">Compliance & Ethics</p>
               <h2 className="text-3xl sm:text-4xl font-bold text-[#1D1D1F] tracking-tight">
-                Zero Worker Fees. Total Legal Compliance.
+                statutory labor compliance. Total Legal Compliance.
               </h2>
               <p className="text-sm text-slate-600 leading-relaxed font-sans">
-                Foreign enterprises are shielded from international compliance liabilities. Keystone Overseas operates under the Employer Pays Principle and full integration with the Ministry of Expatriates' Welfare & Overseas Employment.
+                Foreign enterprises are shielded from international compliance liabilities. Keystone Overseas operates under the Statutory Ethical Standards and full integration with the Ministry of Expatriates' Welfare & Overseas Employment.
               </p>
               <div className="pt-2">
                 <button
@@ -674,9 +674,9 @@ export default function Home() {
 
               <div className="apple-card bg-white border border-black/[0.06] p-7 rounded-3xl shadow-xs">
                 <Scale className="w-7 h-7 text-emerald-600 mb-3" />
-                <h3 className="font-bold text-[#1D1D1F] text-base mb-2">Employer Pays Principle</h3>
+                <h3 className="font-bold text-[#1D1D1F] text-base mb-2">Statutory Ethical Standards</h3>
                 <p className="text-xs text-slate-600 leading-relaxed">
-                  Zero worker recruitment charges. Strict adherence to international fair labor standards preventing debt bondage.
+                  full compliance with statutory labor standards. Strict adherence to international fair labor standards preventing regulatory liability.
                 </p>
               </div>
 

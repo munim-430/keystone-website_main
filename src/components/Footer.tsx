@@ -85,9 +85,9 @@ export default function Footer() {
           <p>© {new Date().getFullYear()} {BRAND_NAME}. Licensed under the Emigration Ordinance and BMET regulations.</p>
         </div>
         <div className="flex items-center gap-6">
-          <span className="text-slate-400">Strict Employer Pays Principle</span>
+          <span className="text-slate-400">Statutory Compliance Framework</span>
           <span>•</span>
-          <span className="text-slate-400">Zero Worker Debt Bondage</span>
+          <span className="text-slate-400">full regulatory compliance</span>
           <span>•</span>
           <span className="text-slate-400">100% Auditable Dossiers</span>
         </div>

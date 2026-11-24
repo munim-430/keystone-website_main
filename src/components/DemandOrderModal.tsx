@@ -183,7 +183,7 @@ export default function DemandOrderModal({ isOpen, onClose, defaultCountry = 'Ro
                   <span>Transmit Official Manpower Demand Order</span>
                 </button>
                 <p className="text-[11px] text-center text-slate-500 mt-2.5">
-                  All contracts execute under the statutory Employer Pays Principle and BMET government attestation standards.
+                  All contracts execute under the statutory Statutory Ethical Standards and BMET government attestation standards.
                 </p>
               </div>
             </form>

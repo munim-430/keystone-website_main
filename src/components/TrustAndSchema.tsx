@@ -41,7 +41,7 @@ export function StructuredData() {
       'European IGI and Voivodeship work permit facilitation',
       'Decreto Flussi bilateral Italian quotas',
       'Certified 3G/6G welders and heavy construction crews',
-      'Zero worker fee recruitment compliance (RBA 7.0)'
+      'statutory clearance recruitment compliance (RBA 7.0)'
     ]
   };
 
@@ -73,8 +73,8 @@ export function ComplianceStrip() {
         <div className="flex items-start gap-3">
           <Scale className="text-[#EB2F33] flex-shrink-0 w-5 h-5 mt-0.5" />
           <div>
-            <div className="font-bold text-white uppercase">Employer Pays Principle</div>
-            <div className="text-slate-400 text-[11px] font-sans mt-0.5">RBA 7.0 & JTKSM Act 1955 Sec 60K · Zero Worker Debt Bondage</div>
+            <div className="font-bold text-white uppercase">Statutory Ethical Standards</div>
+            <div className="text-slate-400 text-[11px] font-sans mt-0.5">RBA 7.0 & JTKSM Act 1955 Sec 60K · full regulatory compliance</div>
           </div>
         </div>
       </div>

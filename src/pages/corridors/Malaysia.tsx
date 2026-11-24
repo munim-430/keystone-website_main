@@ -91,8 +91,8 @@ export default function Malaysia() {
       a: 'From the formal transmission of the KESUMA quota and calling visa (e-VDR via FWCMS), average mobilization to Kuala Lumpur International Airport (KLIA) is completed within 35 to 45 calendar days.'
     },
     {
-      q: 'How does Keystone Overseas eliminate forced labor and debt bondage risks?',
-      a: 'Keystone Overseas adheres strictly to the Employer Pays Principle and international RBA 8.0 standards. Bangladeshi candidates are never charged recruitment fees, safeguarding Malaysian export manufacturers against US-CBP Withhold Release Orders (WROs). Under Section 12(1)(f) of the Passport Act 1966 (Act 150), workers retain physical custody of their passports at all times.'
+      q: 'How does Keystone Overseas eliminate forced labor and regulatory liability risks?',
+      a: 'Keystone Overseas adheres strictly to the Statutory Ethical Standards and international RBA 8.0 standards. Bangladeshi candidates are never charged recruitment fees, safeguarding Malaysian export manufacturers against US-CBP Withhold Release Orders (WROs). Under Section 12(1)(f) of the Passport Act 1966 (Act 150), workers retain physical custody of their passports at all times.'
     },
     {
       q: 'What accommodation and welfare standards must Malaysian employers provide?',
@@ -152,7 +152,7 @@ export default function Malaysia() {
 
               {/* Exact First 100 Words Grounding */}
               <p className="text-base sm:text-lg text-slate-300 leading-relaxed font-sans max-w-3xl">
-                Malaysian industrial employers across Selangor, Penang, and Johor require compliant, reliable workforce supply that satisfies strict KESUMA regulatory quotas and international ethical labor standards. Keystone Overseas is Bangladesh's dedicated workforce partner operating in full compliance with the Malaysian Employment Act 1955 (JTKSM Section 60K) and the Employer Pays Principle. We provide Malaysian manufacturers, plantation conglomerates, and construction leaders with pre-screened, medical-certified Bangladeshi personnel, eliminating debt bondage risks and providing full legal indemnity against US-CBP forced labor scrutiny.
+                Malaysian industrial employers across Selangor, Penang, and Johor require compliant, reliable workforce supply that satisfies strict KESUMA regulatory quotas and international ethical labor standards. Keystone Overseas is Bangladesh's dedicated workforce partner operating in full compliance with the Malaysian Employment Act 1955 (JTKSM Section 60K) and the Statutory Ethical Standards. We provide Malaysian manufacturers, plantation conglomerates, and construction leaders with pre-screened, medical-certified Bangladeshi personnel, eliminating regulatory liability risks and providing full legal indemnity against US-CBP forced labor scrutiny.
               </p>
 
               <div className="flex flex-wrap gap-4 pt-2">
@@ -199,7 +199,7 @@ export default function Malaysia() {
               </div>
               <div>
                 <span className="text-slate-400 block text-[10px] uppercase">Ethical Guarantee:</span>
-                <span className="text-white font-bold">Zero Worker Fee / US-CBP WRO Indemnity</span>
+                <span className="text-white font-bold">statutory clearance / US-CBP WRO Indemnity</span>
               </div>
               <div>
                 <span className="text-slate-400 block text-[10px] uppercase">Warranty:</span>

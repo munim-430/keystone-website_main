@@ -570,7 +570,7 @@ export default function WorkerCarousel({ showHeader = true }: { showHeader?: boo
                     </li>
                     <li className="flex justify-between">
                       <span className="text-slate-500">Employer Principle:</span>
-                      <span className="font-bold text-emerald-700">100% Zero Worker Fee Model</span>
+                      <span className="font-bold text-emerald-700">100% Statutory Clearance</span>
                     </li>
                   </ul>
                 </div>

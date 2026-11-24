@@ -170,7 +170,7 @@ Every welder deployed through Keystone Overseas arrives with:
 - A contractually binding **90-Day Free Replacement Guarantee**: If any deployed welder fails initial yard site welding audits, Keystone Overseas mobilizes a qualified replacement at zero additional recruitment cost to the employer.
 
 ### Ethical Recruitment Compliance
-In strict adherence to the Employer Pays Principle (EPP) and international Responsible Business Alliance (RBA 7.0) standards, no candidate mobilized through Dhanmondi Bay 03 pays recruitment fees. This approach eliminates debt bondage, protects employer brand integrity, and guarantees a workforce focused entirely on precision craft execution.
+In strict adherence to the Statutory Compliance Standards (EPP) and international Responsible Business Alliance (RBA 7.0) standards, no candidate mobilized through Dhanmondi Bay 03 incurs unauthorized charges. This approach eliminates regulatory liability, protects employer brand integrity, and guarantees a workforce focused entirely on precision craft execution.
 
 ---
 
