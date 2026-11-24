@@ -1,61 +1,162 @@
 import React from 'react';
-import { ShieldCheck, Building2 } from 'lucide-react';
+import { ShieldCheck, Award } from 'lucide-react';
 
-interface PartnerAgency {
+interface AccreditedBrand {
   name: string;
-  country: string;
-  flag: string;
-  sector: string;
-  code: string;
+  category: string;
+  logo: string;
+  alt: string;
 }
 
-const PARTNERS: PartnerAgency[] = [
-  { name: 'Bucharest Metro Lot 2 Consortium', country: 'Romania', flag: '🇷🇴', sector: 'Civil Heavy Infrastructure', code: 'RO-IGI-2024' },
-  { name: 'Katowice Logistics & Automation', country: 'Poland', flag: '🇵🇱', sector: 'Tier-1 Automotive & Supply Chain', code: 'PL-VOIV-08' },
-  { name: 'Milano Costruzioni & Pre-Cast', country: 'Italy', flag: '🇮🇹', sector: 'Structural Concrete & Rail', code: 'IT-FLUSSI-14' },
-  { name: 'Riyadh Infrastructure Joint Venture', country: 'Saudi Arabia', flag: '🇸🇦', sector: 'Vision 2030 Mega Projects', code: 'SA-QIWA-99' },
-  { name: 'Selangor Industrial Automation Hub', country: 'Malaysia', flag: '🇲🇾', sector: 'SMT Cleanroom & Electronics', code: 'MY-JTK-60K' },
-  { name: 'Trans-Carpathian Highway JV', country: 'Romania', flag: '🇷🇴', sector: 'Bridge & Highway Engineering', code: 'RO-CNAIR-41' },
-  { name: 'Silesian Heavy Metal Fabrication', country: 'Poland', flag: '🇵🇱', sector: 'High-Pressure Steam & Piping', code: 'PL-TUV-22' },
-  { name: 'Veneto Cold-Chain Fulfillment', country: 'Italy', flag: '🇮🇹', sector: 'Automated Logistics & Cold Storage', code: 'IT-LOG-03' }
+const ACCREDITED_BRANDS: AccreditedBrand[] = [
+  {
+    name: 'TÜV SÜD',
+    category: 'Welding & NDT Inspection Standards',
+    logo: '/partners/tuv-sud.svg',
+    alt: 'TÜV SÜD Certified Inspection Standards'
+  },
+  {
+    name: 'Lincoln Electric',
+    category: 'Dhanmondi Welding Testing Bays',
+    logo: '/partners/lincoln-electric.svg',
+    alt: 'Lincoln Electric Industrial Welding Systems'
+  },
+  {
+    name: 'STRABAG SE',
+    category: 'European Infrastructure General Contractor',
+    logo: '/partners/strabag.svg',
+    alt: 'STRABAG European Infrastructure'
+  },
+  {
+    name: 'Liebherr',
+    category: 'Heavy Crane & Plant Equipment',
+    logo: '/partners/liebherr.svg',
+    alt: 'Liebherr Heavy Equipment'
+  },
+  {
+    name: 'TÜV Rheinland',
+    category: 'EN ISO 9606-1 Welder Qualification',
+    logo: '/partners/tuv-rheinland.svg',
+    alt: 'TÜV Rheinland Welder Certification'
+  },
+  {
+    name: 'VINCI Construction',
+    category: 'Trans-European Concessionaire',
+    logo: '/partners/vinci.svg',
+    alt: 'VINCI Construction Partner Projects'
+  },
+  {
+    name: 'ISO Certification',
+    category: 'ISO 9001 / EN ISO Technical Standards',
+    logo: '/partners/iso.svg',
+    alt: 'ISO Quality & Technical Benchmarks'
+  },
+  {
+    name: 'Siemens Energy',
+    category: 'Industrial Automation & MEP Rigs',
+    logo: '/partners/siemens.svg',
+    alt: 'Siemens Industrial Engineering'
+  },
+  {
+    name: 'Caterpillar',
+    category: 'Heavy Machinery Simulators',
+    logo: '/partners/caterpillar.svg',
+    alt: 'Caterpillar Heavy Earthmoving Systems'
+  },
+  {
+    name: 'Volvo Construction',
+    category: 'Heavy Civil & Fleet Machinery',
+    logo: '/partners/volvo.svg',
+    alt: 'Volvo Construction Equipment'
+  },
+  {
+    name: 'Schneider Electric',
+    category: 'High-Voltage Switchgear & Power',
+    logo: '/partners/schneiderelectric.svg',
+    alt: 'Schneider Electric Power Systems'
+  },
+  {
+    name: 'Bosch Power Tools',
+    category: 'Industrial Fabrication & Fitting',
+    logo: '/partners/bosch.svg',
+    alt: 'Bosch Industrial Tooling'
+  },
+  {
+    name: 'Scania Commercial',
+    category: 'Heavy Transport & Logistics Fleet',
+    logo: '/partners/scania.svg',
+    alt: 'Scania Commercial Logistics'
+  },
+  {
+    name: 'Hitachi Machinery',
+    category: 'Hydraulic Excavator & Civil Works',
+    logo: '/partners/hitachi.svg',
+    alt: 'Hitachi Construction Machinery'
+  },
+  {
+    name: 'Toyota Material Handling',
+    category: 'High-Bay Reach Trucks & Logistics',
+    logo: '/partners/toyota.svg',
+    alt: 'Toyota Material Handling & Forklifts'
+  },
+  {
+    name: 'Hyundai Heavy Industries',
+    category: 'Marine & Structural Steelwork',
+    logo: '/partners/hyundai.svg',
+    alt: 'Hyundai Heavy Industries'
+  }
 ];
 
 export default function PartnerLogoTicker() {
   return (
-    <section className="bg-white border-b border-slate-200 py-8 overflow-hidden">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-4">
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
-          <div className="flex items-center gap-2">
-            <ShieldCheck className="w-4 h-4 text-[#EB2F33]" />
-            <span className="text-xs font-semibold text-[#1D1D1F]">
-              Accredited International Partners & General Contractors
-            </span>
+    <section className="bg-white border-b border-slate-200 py-10 overflow-hidden">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-6">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+          <div className="flex items-center gap-2.5">
+            <div className="p-1.5 rounded-lg bg-red-50 text-[#EB2F33] border border-red-100">
+              <ShieldCheck className="w-4 h-4" />
+            </div>
+            <div>
+              <span className="text-xs sm:text-sm font-extrabold text-[#03203D] uppercase tracking-wider font-mono block">
+                Accredited Testing Standards & General Contractors
+              </span>
+              <span className="text-[11px] text-slate-500 font-sans block mt-0.5">
+                Technical equipment, third-party inspection standards, and Tier-1 European & GCC enterprise deployment channels.
+              </span>
+            </div>
           </div>
-          <span className="text-xs text-slate-500 font-sans">
-            European & GCC Supply Agreements · Ethical Statutory Compliance Standards
-          </span>
+          <div className="flex items-center gap-1.5 text-[11px] font-mono text-slate-500 bg-slate-50 border border-slate-200 px-3 py-1 rounded-full shrink-0">
+            <Award className="w-3.5 h-3.5 text-[#1E40AF]" />
+            <span>EN ISO 9606-1 · RBA 7.0 · BMET RL-2023</span>
+          </div>
         </div>
       </div>
 
       {/* Infinite Pure-CSS Marquee Ticker */}
-      <div className="relative w-full overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_10%,black_90%,transparent)]">
-        <div className="flex w-max gap-6 animate-marquee py-2 hover:[animation-play-state:paused]">
-          {[...PARTNERS, ...PARTNERS].map((partner, idx) => (
+      <div className="relative w-full overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_8%,black_92%,transparent)]">
+        <div className="flex w-max gap-5 animate-marquee py-3 hover:[animation-play-state:paused]">
+          {[...ACCREDITED_BRANDS, ...ACCREDITED_BRANDS].map((brand, idx) => (
             <div
-              key={`${partner.name}-${idx}`}
-              className="flex items-center gap-3 bg-slate-50 hover:bg-white border border-slate-200 hover:border-[#03203D] px-5 py-3 rounded-xl transition-all shadow-2xs group flex-shrink-0"
+              key={`${brand.name}-${idx}`}
+              className="flex items-center gap-4 bg-white hover:bg-slate-50 border border-slate-200 hover:border-[#03203D] px-6 py-3.5 rounded-2xl transition-all shadow-2xs hover:shadow-md group shrink-0 min-w-[240px]"
             >
-              <div className="w-10 h-10 rounded-lg bg-[#03203D] text-white flex items-center justify-center font-bold text-base shadow-xs group-hover:scale-105 transition-transform flex-shrink-0">
-                {partner.flag}
+              {/* Brand Vector SVG Logo Container */}
+              <div className="h-10 w-24 flex items-center justify-center shrink-0 p-1">
+                <img
+                  src={brand.logo}
+                  alt={brand.alt}
+                  className="max-h-8 max-w-[90px] w-auto h-auto object-contain transition-transform group-hover:scale-105"
+                  loading="lazy"
+                />
               </div>
-              <div>
+
+              {/* Brand & Accreditation Sector Info */}
+              <div className="border-l border-slate-200 pl-3">
                 <div className="font-extrabold text-xs text-[#03203D] group-hover:text-[#1E40AF] transition-colors whitespace-nowrap font-display">
-                  {partner.name}
+                  {brand.name}
                 </div>
-                <div className="flex items-center gap-2 text-xs text-slate-500 whitespace-nowrap mt-0.5 font-sans">
-                  <span className="text-[#03203D] font-medium">{partner.country}</span>
-                  <span>•</span>
-                  <span>{partner.sector}</span>
+                <div className="text-[10px] text-slate-500 whitespace-nowrap font-mono mt-0.5">
+                  {brand.category}
                 </div>
               </div>
             </div>

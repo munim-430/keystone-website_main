@@ -53,7 +53,7 @@ export default function DigitalPassModal({
         <div className="bg-[#03203D] text-white p-5 flex items-center justify-between border-b-4 border-[#EB2F33]">
           <div className="flex items-center gap-3">
             <img 
-              src="/logo.png" 
+              src="/logo.svg" 
               alt="Keystone Overseas" 
               className="h-8 w-auto object-contain brightness-105"
             />

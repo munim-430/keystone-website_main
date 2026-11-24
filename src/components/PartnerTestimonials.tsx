@@ -8,6 +8,7 @@ interface Testimonial {
   company: string;
   corridor: string;
   flag: string;
+  logo?: string;
   metrics: { label: string; value: string }[];
   verifiedProject: string;
 }
@@ -20,6 +21,7 @@ const TESTIMONIALS: Testimonial[] = [
     company: "Bucharest Infrastructure Consortia",
     corridor: "Romania (EU)",
     flag: "🇷🇴",
+    logo: "/partners/strabag.svg",
     verifiedProject: "Bucharest Metro Line M6 Infrastructure Lot",
     metrics: [
       { label: "Tradespeople Mobilized", value: "140 Welders" },
@@ -34,6 +36,7 @@ const TESTIMONIALS: Testimonial[] = [
     company: "Katowice Logistics & Automation Sp. z o.o.",
     corridor: "Poland (EU Schengen)",
     flag: "🇵🇱",
+    logo: "/partners/scania.svg",
     verifiedProject: "Silesian Automated Fulfillment & Parts Hub",
     metrics: [
       { label: "Specialists Deployed", value: "85 Technicians" },
@@ -48,6 +51,7 @@ const TESTIMONIALS: Testimonial[] = [
     company: "Milano Costruzioni & Pre-Cast SpA",
     corridor: "Italy (EU Schengen)",
     flag: "🇮🇹",
+    logo: "/partners/liebherr.svg",
     verifiedProject: "Lombardy High-Speed Rail Viaduct Framework",
     metrics: [
       { label: "Carpenters Mobilized", value: "60 Specialists" },
@@ -87,9 +91,17 @@ export default function PartnerTestimonials() {
                     <span className="text-xl">{t.flag}</span>
                     <span className="text-xs font-bold text-[#03203D]">{t.corridor}</span>
                   </div>
-                  <span className="text-xs text-emerald-700 font-medium">
-                    Verified Partner
-                  </span>
+                  {t.logo ? (
+                    <img 
+                      src={t.logo} 
+                      alt={t.company} 
+                      className="h-6 w-auto max-w-[85px] object-contain opacity-85 group-hover:opacity-100 transition-opacity" 
+                    />
+                  ) : (
+                    <span className="text-xs text-emerald-700 font-medium">
+                      Verified Partner
+                    </span>
+                  )}
                 </div>
 
                 {/* Star Rating */}

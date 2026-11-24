@@ -20,7 +20,7 @@ export default function Footer() {
         <div className="lg:col-span-2 space-y-4">
           <Link to="/" className="inline-block group">
             <img 
-              src="/logo.png" 
+              src="/logo.svg" 
               alt="Keystone Overseas" 
               className="h-11 w-auto object-contain transition-transform group-hover:scale-102"
             />

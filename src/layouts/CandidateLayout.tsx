@@ -82,7 +82,7 @@ function CandidateLayoutInner() {
           <div className="flex items-center gap-3">
             <Link to="/candidate" className="flex items-center gap-2 group">
               <img 
-                src="/logo.png" 
+                src="/logo.svg" 
                 alt="Keystone Overseas" 
                 className="h-9 w-auto object-contain transition-transform group-hover:scale-102"
               />

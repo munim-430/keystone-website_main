@@ -51,7 +51,7 @@ export default function Navbar() {
           {/* Executive Brandmark with Official PNG Logo */}
           <Link to="/" className="flex items-center gap-3 group">
             <img 
-              src="/logo.png" 
+              src="/logo.svg" 
               alt="Keystone Overseas Official Logo" 
               className="h-9 sm:h-11 w-auto object-contain transition-transform group-hover:scale-102"
             />
