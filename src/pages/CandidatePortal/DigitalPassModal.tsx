@@ -59,10 +59,10 @@ export default function DigitalPassModal({
             />
             <div>
               <span className="text-[10px] font-mono tracking-widest text-slate-300 uppercase block">
-                {lang === 'bn' ? 'অফিসিয়াল গেট পাস' : 'Official Entry Pass'}
+                {lang === 'bn' ? 'অফিসিয়াল গেট পাস' : 'Official Entry Pass'}
               </span>
               <h3 className="text-sm font-bold tracking-wide">
-                {lang === 'bn' ? 'ধানমন্ডি ট্রেড টেস্ট মূল্যায়ন' : 'Dhanmondi Bay Assessment'}
+                {lang === 'bn' ? 'ধানমন্ডি সেন্টারে প্রবেশের গেট পাস' : 'Dhanmondi Bay Assessment'}
               </h3>
             </div>
           </div>
@@ -234,7 +234,7 @@ export default function DigitalPassModal({
             <p className="leading-relaxed text-[11px] text-amber-900">
               {lang === 'bn' ? (
                 <>
-                  এই পাসটি সম্পূর্ণ আপনার ব্যক্তিগত এবং এটি অন্য কাউকে হস্তান্তর করা যাবে না। ধানমন্ডি সেন্টারে আসার সময় অবশ্যই আপনার মূল এনআইডি (NID) কার্ড বা পাসপোর্ট সাথে রাখবেন। নির্ধারিত সময়ের ১৫ মিনিট আগে পৌঁছানো ভালো। কারো সঙ্গে কোনো প্রকার আর্থিক লেনদেন করবেন না।
+                  এই পাসটি শুধু আপনার একার জন্য, অন্য কাউকে দেওয়া যাবে না। সেন্টারে আসার সময় মূল ভোটার আইডি (এনআইডি) কার্ড বা পাসপোর্ট অবশ্যই সাথে আনবেন। নির্ধারিত সময়ের ১৫ মিনিট আগে পৌঁছানো ভালো। কারো সঙ্গে কোনো প্রকার টাকা-পয়সার লেনদেন করবেন না।
                 </>
               ) : (
                 <>

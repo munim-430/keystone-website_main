@@ -158,15 +158,15 @@ export default function CandidatePortal() {
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-white/10 border border-white/20 text-slate-200 text-xs font-mono font-semibold">
                 <HardHat className="w-4 h-4 text-[#EB2F33]" />
                 <span>
-                  {lang === 'bn' ? 'সরাসরি কারিগরি মূল্যায়ন চ্যানেল' : 'Direct Technical Assessment Channel'}
+                  {lang === 'bn' ? 'সরাসরি ধানমন্ডি টেস্ট সেন্টার' : 'Direct Technical Assessment Channel'}
                 </span>
               </div>
 
               <h1 className="text-2xl sm:text-4xl font-extrabold tracking-tight font-display leading-tight">
                 {lang === 'bn' ? (
                   <>
-                    হাতের আসল কাজই আপনার জোর।<br />
-                    ধানমন্ডির ল্যাবে আসুন, সরাসরি দক্ষতা দেখান।
+                    হাতের কাজ জানা থাকলে ভাবনা নেই।<br />
+                    ধানমন্ডির সেন্টারে এসে সরাসরি কাজ দেখান।
                   </>
                 ) : (
                   <>
@@ -179,7 +179,7 @@ export default function CandidatePortal() {
               <p className="text-slate-300 text-xs sm:text-sm leading-relaxed max-w-2xl">
                 {lang === 'bn' ? (
                   <>
-                    বিদেশে চাকরির জন্য কোনো দালাল বা মধ্যস্বত্বভোগীর পেছনে ছোটাছুটির দরকার নেই। আমাদের ধানমন্ডি সেন্টারে সরাসরি এসে মেশিনে কাজ করে আপনার যোগ্যতা প্রমাণ করুন। মূল্যায়নে উত্তীর্ণ কর্মীদের যাবতীয় সরকারি ছাড়পত্র প্রাতিষ্ঠানিকভাবে সম্পন্ন করা হয়।
+                    বিদেশে চাকরির জন্য কোনো দালালের পেছনে ছোটাছুটির দরকার নেই। সরাসরি আমাদের ধানমন্ডি সেন্টারে চলে আসুন। নিজের হাতে মেশিনে কাজ করে পরীক্ষা দিন। পরীক্ষায় টিকলে বাকি সব ব্যবস্থা নিয়মমাফিক সরকারিভাবে হয়ে যাবে।
                   </>
                 ) : (
                   <>
@@ -192,15 +192,15 @@ export default function CandidatePortal() {
               <div className="pt-2 flex flex-wrap gap-3 text-xs font-mono text-slate-300">
                 <span className="flex items-center gap-1.5 bg-white/5 border border-white/10 px-2.5 py-1 rounded-md">
                   <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" />
-                  <span>{lang === 'bn' ? '১০০% প্রাতিষ্ঠানিক মূল্যায়ন' : 'Institutional Trade Testing'}</span>
+                  <span>{lang === 'bn' ? 'সরাসরি প্র্যাকটিক্যাল টেস্ট' : 'Institutional Trade Testing'}</span>
                 </span>
                 <span className="flex items-center gap-1.5 bg-white/5 border border-white/10 px-2.5 py-1 rounded-md">
                   <CheckCircle2 className="w-3.5 h-3.5 text-[#EB2F33]" />
-                  <span>{lang === 'bn' ? 'ধানমন্ডি হেডকোয়ার্টার সরাসরি চ্যানেল' : 'Dhanmondi Facility Direct'}</span>
+                  <span>{lang === 'bn' ? 'ধানমন্ডি নিজস্ব ল্যাব' : 'Dhanmondi Facility Direct'}</span>
                 </span>
                 <span className="flex items-center gap-1.5 bg-white/5 border border-white/10 px-2.5 py-1 rounded-md">
                   <CheckCircle2 className="w-3.5 h-3.5 text-blue-400" />
-                  <span>{lang === 'bn' ? 'বিএমইটি ও কনস্যুলার অনুমোদন' : 'BMET & Consular Attested'}</span>
+                  <span>{lang === 'bn' ? 'সরকারি স্মার্ট কার্ড ও ভিসা' : 'BMET & Consular Attested'}</span>
                 </span>
               </div>
             </div>
@@ -217,7 +217,7 @@ export default function CandidatePortal() {
                   </div>
                   <div>
                     <h3 className="text-lg font-bold text-emerald-900 font-display">
-                      {lang === 'bn' ? 'আপনার বায়ো-ডাটা সফলভাবে সংরক্ষিত হয়েছে' : 'Registration Logged Successfully'}
+                      {lang === 'bn' ? 'আপনার তথ্যগুলো জমা নেওয়া হয়েছে' : 'Registration Logged Successfully'}
                     </h3>
                     <span className="text-xs font-mono text-emerald-700">
                       {lang === 'bn' ? `ট্র্যাকিং কোড: ${passToken}` : `Tracking Token: ${passToken}`}
@@ -228,7 +228,7 @@ export default function CandidatePortal() {
                 <p className="text-xs sm:text-sm leading-relaxed text-emerald-900">
                   {lang === 'bn' ? (
                     <>
-                      ধন্যবাদ, {nameInput}। আপনার প্রাথমিক তথ্যগুলো আমাদের ডাটাবেজে রেকর্ড করা হয়েছে। কোনো বাড়তি দুশ্চিন্তার কারণ নেই। এখন সরাসরি ২ নম্বর ধাপে গিয়ে আপনার সুবিধাজনক দিন ও শিফটে ধানমন্ডি ল্যাবের টেস্ট স্লট নিশ্চিত করুন।
+                      ধন্যবাদ, {nameInput}। আপনার নাম ও পেশা আমাদের তালিকায় রাখা হয়েছে। কোনো দুশ্চিন্তার কারণ নেই। এবার ২ নম্বর ধাপে গিয়ে ধানমন্ডি সেন্টারে আপনার সুবিধার দিন ও সময় বেছে নিন।
                     </>
                   ) : (
                     <>
@@ -244,7 +244,7 @@ export default function CandidatePortal() {
                   >
                     <CalendarCheck className="w-4 h-4" />
                     <span>
-                      {lang === 'bn' ? 'ধানমন্ডি টেস্ট স্লট বুক করুন →' : 'Book Dhanmondi Bay Slot →'}
+                      {lang === 'bn' ? 'পরীক্ষার দিন ঠিক করুন →' : 'Book Dhanmondi Bay Slot →'}
                     </span>
                   </button>
 
@@ -254,7 +254,7 @@ export default function CandidatePortal() {
                   >
                     <SearchCheck className="w-4 h-4" />
                     <span>
-                      {lang === 'bn' ? 'ফাইল অগ্রগতি ট্র্যাক করুন' : 'View File Progress'}
+                      {lang === 'bn' ? 'ফাইলের অবস্থা দেখুন' : 'View File Progress'}
                     </span>
                   </button>
                 </div>
@@ -271,7 +271,7 @@ export default function CandidatePortal() {
                   </h3>
                   <p className="text-xs text-slate-600 mt-1">
                     {lang === 'bn' 
-                      ? `${phoneInput} নম্বরে একটি ৬-সংখ্যার ভেরিফিকেশন কোড পাঠানো হয়েছে।`
+                      ? `${phoneInput} নম্বরে ৬ সংখ্যার একটি ওয়ান-টাইম কোড পাঠানো হয়েছে। কোডটি নিচে লিখুন।`
                       : `A 6-digit verification code has been sent to ${phoneInput}.`}
                   </p>
                 </div>
@@ -287,7 +287,7 @@ export default function CandidatePortal() {
                     className="w-full text-center tracking-widest text-xl font-mono py-3 rounded-xl border border-slate-300 text-[#03203D] focus:border-[#03203D] focus:outline-hidden"
                   />
                   <span className="text-[11px] font-mono text-slate-400 mt-1 block">
-                    {lang === 'bn' ? 'নমুনা ওয়ান-টাইম কোড: 123456' : 'Sample code: 123456'}
+                    {lang === 'bn' ? 'নমুনা কোড: 123456' : 'Sample code: 123456'}
                   </span>
                 </div>
 
@@ -295,7 +295,7 @@ export default function CandidatePortal() {
                   type="submit"
                   className="w-full bg-[#EB2F33] hover:bg-[#D62226] text-white text-xs sm:text-sm font-bold uppercase tracking-wider py-3.5 rounded-xl shadow-md transition-all cursor-pointer"
                 >
-                  {lang === 'bn' ? 'কোড নিশ্চিত করুন ও এগিয়ে যান' : 'Verify Code & Proceed'}
+                  {lang === 'bn' ? 'কোড নিশ্চিত করে এগিয়ে যান' : 'Verify Code & Proceed'}
                 </button>
               </form>
             ) : (
@@ -306,7 +306,7 @@ export default function CandidatePortal() {
                 <div>
                   <div className="flex items-center justify-between mb-3">
                     <label className="text-xs sm:text-sm font-bold text-[#03203D] uppercase tracking-wide font-mono">
-                      {lang === 'bn' ? '১. আপনার পেশা বা কারিগরি ট্রেড বেছে নিন *' : '1. Select Your Trade Specialization *'}
+                      {lang === 'bn' ? '১. আপনি কোন কাজ ভালো পারেন? *' : '1. Select Your Trade Specialization *'}
                     </label>
                     <span className="text-[11px] font-mono text-slate-500">
                       {lang === 'bn' ? '৮টি স্পেশালাইজড ট্রেড' : '8 Specialized Trades'}
@@ -356,13 +356,13 @@ export default function CandidatePortal() {
                 {/* 2. Personal Bio-Data Inputs */}
                 <div className="pt-4 border-t border-slate-100 space-y-4">
                   <label className="text-xs sm:text-sm font-bold text-[#03203D] uppercase tracking-wide font-mono block">
-                    {lang === 'bn' ? '২. প্রার্থীর ব্যক্তিগত তথ্য *' : '2. Personal Contact Information *'}
+                    {lang === 'bn' ? '২. আপনার নাম ও ঠিকানা *' : '2. Personal Contact Information *'}
                   </label>
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                     <div>
                       <label className="block text-xs font-mono font-bold text-slate-700 uppercase mb-1">
-                        {lang === 'bn' ? 'পুরো নাম *' : 'Full Name *'}
+                        {lang === 'bn' ? 'আপনার পুরো নাম *' : 'Full Name *'}
                       </label>
                       <input
                         type="text"
@@ -376,7 +376,7 @@ export default function CandidatePortal() {
 
                     <div>
                       <label className="block text-xs font-mono font-bold text-slate-700 uppercase mb-1">
-                        {lang === 'bn' ? 'মোবাইল / হোয়াটসঅ্যাপ নম্বর *' : 'Mobile Phone / WhatsApp *'}
+                        {lang === 'bn' ? 'মোবাইল নম্বর (হোয়াটসঅ্যাপ থাকলে ভালো) *' : 'Mobile Phone / WhatsApp *'}
                       </label>
                       <input
                         type="tel"
@@ -400,13 +400,13 @@ export default function CandidatePortal() {
                         <option value="1-3 Years">{lang === 'bn' ? '১ থেকে ৩ বছর' : '1 to 3 Years'}</option>
                         <option value="3-5 Years">{lang === 'bn' ? '৩ থেকে ৫ বছর' : '3 to 5 Years'}</option>
                         <option value="5-8 Years">{lang === 'bn' ? '৫ থেকে ৮ বছর' : '5 to 8 Years'}</option>
-                        <option value="8+ Years">{lang === 'bn' ? '৮+ বছর (বিদেশ ফেরত দক্ষ কারিগর)' : '8+ Years (Overseas Returnee)'}</option>
+                        <option value="8+ Years">{lang === 'bn' ? '৮ বছরের বেশি (বিদেশ ফেরত)' : '8+ Years (Overseas Returnee)'}</option>
                       </select>
                     </div>
 
                     <div>
                       <label className="block text-xs font-mono font-bold text-slate-700 uppercase mb-1">
-                        {lang === 'bn' ? 'নিজ বিভাগ *' : 'Home Division *'}
+                        {lang === 'bn' ? 'আপনার বিভাগ *' : 'Home Division *'}
                       </label>
                       <select
                         value={division}
@@ -429,7 +429,7 @@ export default function CandidatePortal() {
                 {/* 3. Document Identification (NID / Passport) */}
                 <div className="pt-4 border-t border-slate-100 space-y-4">
                   <label className="text-xs sm:text-sm font-bold text-[#03203D] uppercase tracking-wide font-mono block">
-                    {lang === 'bn' ? '৩. এনআইডি অথবা পাসপোর্ট নম্বর (যদি থাকে)' : '3. NID or Passport Number (Optional)'}
+                    {lang === 'bn' ? '৩. ভোটার আইডি (এনআইডি) বা পাসপোর্ট নম্বর (যদি থাকে)' : '3. NID or Passport Number (Optional)'}
                   </label>
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
@@ -453,8 +453,8 @@ export default function CandidatePortal() {
                         <Camera className="w-4 h-4 text-slate-500" />
                         <span>
                           {hasDocPhoto 
-                            ? (lang === 'bn' ? '✓ ডকুমেন্টের ছবি যুক্ত হয়েছে' : '✓ Document Photo Attached')
-                            : (lang === 'bn' ? 'ছবি / সার্টিফিকেট আপলোড করুন' : 'Attach Photo or Certificate')}
+                            ? (lang === 'bn' ? '✓ ছবি যুক্ত হয়েছে' : '✓ Document Photo Attached')
+                            : (lang === 'bn' ? 'ভোটার আইডি বা পাসপোর্টের ছবি দিন' : 'Attach Photo or Certificate')}
                         </span>
                       </div>
                       <span className="text-[10px] font-mono text-slate-400">WebP/JPEG</span>
@@ -470,11 +470,11 @@ export default function CandidatePortal() {
                   >
                     <ShieldCheck className="w-5 h-5" />
                     <span>
-                      {lang === 'bn' ? 'ট্রেড নিবন্ধন সম্পন্ন করুন ও কোড যাচাই করুন' : 'Submit Bio-data & Verify Mobile Code'}
+                      {lang === 'bn' ? 'তথ্য জমা দিন ও কোড যাচাই করুন' : 'Submit Bio-data & Verify Mobile Code'}
                     </span>
                   </button>
                   <p className="text-[11px] font-mono text-slate-400 text-center mt-2">
-                    {lang === 'bn' ? `মূল্যায়ন কেন্দ্র: ${TRADE_FACILITY_ADDRESS}` : `Facility: ${TRADE_FACILITY_ADDRESS}`}
+                    {lang === 'bn' ? `পরীক্ষা কেন্দ্র: ${TRADE_FACILITY_ADDRESS}` : `Facility: ${TRADE_FACILITY_ADDRESS}`}
                   </p>
                 </div>
 

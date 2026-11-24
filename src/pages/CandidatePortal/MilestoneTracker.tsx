@@ -263,20 +263,20 @@ export default function MilestoneTracker() {
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-mono font-semibold tracking-wide mb-3">
           <ShieldCheck className="w-4 h-4 text-emerald-600" />
           <span>
-            {lang === 'bn' ? 'বিএমইটি ও কনস্যুলার মাইলস্টোন ট্র্যাকার' : 'BMET & Milestone Tracker'}
+            {lang === 'bn' ? 'ফাইলের খবর ও অগ্রগতি' : 'BMET & Milestone Tracker'}
           </span>
         </div>
 
         <h1 className="text-2xl sm:text-3xl font-extrabold text-[#03203D] font-display">
           {lang === 'bn' 
-            ? 'আপনার ফাইল ও ট্রেড টেস্টের অগ্রগতি যাচাই করুন' 
+            ? 'আপনার ফাইল এখন কোন ধাপে আছে দেখে নিন' 
             : 'Track Your Trade Assessment & Deployment Progress'}
         </h1>
 
         <p className="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">
           {lang === 'bn' ? (
             <>
-              আবেদন করার পর আপনার ফাইলটি কোন ধাপে আছে—ধানমন্ডি টেস্ট, ওয়ার্ক পারমিট কিংবা বিএমইটি স্মার্ট কার্ড—সব তথ্য এখানে সহজে দেখতে পাবেন। কোনো দালাল বা মধ্যস্বত্বভোগীর কথায় বিভ্রান্ত হওয়ার প্রয়োজন নেই।
+              আবেদন করার পর কাজ কতদূর এগোল—ধানমন্ডি টেস্ট, ভিসা কিংবা বিএমইটি স্মার্ট কার্ড হয়েছে কি না—সব খবর এখানে পেয়ে যাবেন। কোনো দালালের কথায় কান দেওয়ার দরকার নেই।
             </>
           ) : (
             <>
@@ -304,7 +304,7 @@ export default function MilestoneTracker() {
             className="bg-[#03203D] hover:bg-[#062F59] text-white text-xs sm:text-sm font-bold uppercase tracking-wider px-6 py-3 rounded-xl shadow-xs transition-all flex items-center justify-center gap-2 cursor-pointer"
           >
             <Search className="w-4 h-4" />
-            <span>{lang === 'bn' ? 'অগ্রগতি দেখুন' : 'Verify Status'}</span>
+            <span>{lang === 'bn' ? 'অবস্থা দেখুন' : 'Verify Status'}</span>
           </button>
         </form>
 

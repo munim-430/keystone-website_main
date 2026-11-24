@@ -1,79 +1,15 @@
-import { useState, useEffect } from 'react';
-import { motion, AnimatePresence } from 'motion/react';
-import { X, ShieldCheck } from 'lucide-react';
+import React from 'react';
+import { motion } from 'motion/react';
 import { trackLeadEvent } from '../lib/leadCapture';
 import { WHATSAPP_B2B } from '../constants';
 
 export default function WhatsAppButton() {
-  const [showPopup, setShowPopup] = useState(false);
-  const [dismissed, setDismissed] = useState(false);
-
-  useEffect(() => {
-    const timer = setTimeout(() => {
-      if (!dismissed) setShowPopup(true);
-    }, 5000);
-    return () => clearTimeout(timer);
-  }, [dismissed]);
-
-  const handleDismiss = () => {
-    setShowPopup(false);
-    setDismissed(true);
-  };
-
-  const handleWhatsAppClick = (placement: string) => {
-    setShowPopup(false);
-    void trackLeadEvent('whatsapp_clicked', { placement });
+  const handleWhatsAppClick = () => {
+    void trackLeadEvent('whatsapp_clicked', { placement: 'floating_button' });
   };
 
   return (
     <div className="fixed bottom-20 right-4 lg:bottom-6 lg:right-6 z-40 flex flex-col items-end gap-3 font-sans">
-      <AnimatePresence>
-        {showPopup && (
-          <motion.div
-            initial={{ opacity: 0, y: 20, scale: 0.92 }}
-            animate={{ opacity: 1, y: 0, scale: 1 }}
-            exit={{ opacity: 0, y: 20, scale: 0.92 }}
-            transition={{ type: 'spring', stiffness: 300, damping: 25 }}
-            className="bg-white border border-slate-200 rounded-2xl shadow-2xl p-4 max-w-[280px] relative text-slate-800"
-          >
-            <button
-              onClick={handleDismiss}
-              className="absolute top-2.5 right-2.5 text-slate-400 hover:text-[#03203D] transition-colors cursor-pointer"
-              aria-label="Dismiss B2B desk prompt"
-            >
-              <X size={15} />
-            </button>
-
-            <div className="flex items-center gap-2.5 mb-2.5 pr-4">
-              <div className="bg-blue-50 border border-blue-200 p-1.5 rounded-lg text-[#03203D]">
-                <ShieldCheck size={16} className="text-[#1E40AF]" />
-              </div>
-              <div>
-                <p className="font-bold text-[#03203D] text-xs font-display">B2B Deployment Desk</p>
-                <div className="flex items-center gap-1.5 text-[10px] text-emerald-600 font-mono font-semibold">
-                  <span className="w-1.5 h-1.5 bg-emerald-500 rounded-full animate-pulse" />
-                  <span>Senior Director Online</span>
-                </div>
-              </div>
-            </div>
-
-            <div className="bg-slate-50 border border-slate-100 rounded-xl p-2.5 mb-3 text-xs text-slate-600 leading-relaxed font-sans">
-              Inquiring about European or GCC skilled workforce quotas? Connect directly with our institutional procurement officers.
-            </div>
-
-            <a
-              href={WHATSAPP_B2B}
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() => handleWhatsAppClick('b2b_popup')}
-              className="block w-full bg-[#EB2F33] hover:bg-[#D62226] text-white text-center py-2 rounded-lg font-bold text-xs tracking-wider uppercase shadow-sm transition-colors"
-            >
-              Connect with B2B Desk
-            </a>
-          </motion.div>
-        )}
-      </AnimatePresence>
-
       <motion.a
         href={WHATSAPP_B2B}
         target="_blank"
@@ -84,8 +20,8 @@ export default function WhatsAppButton() {
         initial={{ opacity: 0, scale: 0.5 }}
         animate={{ opacity: 1, scale: 1 }}
         transition={{ delay: 0.5 }}
-        onClick={() => handleWhatsAppClick('b2b_floating_button')}
-        aria-label="Chat with Keystone Overseas B2B Desk on WhatsApp"
+        onClick={handleWhatsAppClick}
+        aria-label="Chat with Keystone Overseas on WhatsApp"
       >
         <span className="absolute inset-0 rounded-full bg-[#EB2F33] animate-ping opacity-25 pointer-events-none" />
         <svg viewBox="0 0 24 24" className="w-6 h-6 fill-white group-hover:scale-105 transition-transform" aria-hidden="true">

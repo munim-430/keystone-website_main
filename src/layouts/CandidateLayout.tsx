@@ -55,14 +55,14 @@ function CandidateLayoutInner() {
             <span className="w-2 h-2 rounded-full bg-emerald-400 inline-block animate-pulse" />
             <span>
               {lang === 'bn'
-                ? 'ধানমন্ডি ট্রেড ল্যাব ওপেন · অনুমোদিত সরকারি রিক্রুটিং লাইসেন্স RL-2023'
+                ? 'ধানমন্ডি সেন্টারে সরাসরি কাজের পরীক্ষা চলছে · সরকারি লাইসেন্স RL-2023'
                 : 'Dhanmondi Testing Bays Active · BMET Licensed Corridor RL-2023'}
             </span>
           </div>
 
           <div className="flex items-center gap-4 text-xs font-mono">
             <span className="text-slate-400">
-              {lang === 'bn' ? 'সরাসরি হেল্প ডেস্ক:' : 'Direct Candidate Desk:'}
+              {lang === 'bn' ? 'সরাসরি ফোন:' : 'Direct Candidate Desk:'}
             </span>
             <a 
               href={`tel:${PHONE_DISPLAY.replace(/\s+/g, '')}`} 
@@ -92,7 +92,7 @@ function CandidateLayoutInner() {
                 {lang === 'bn' ? 'কারিগরি প্রার্থী পোর্টাল' : 'Technical Candidate Portal'}
               </span>
               <span className="text-xs font-extrabold text-[#03203D]">
-                {lang === 'bn' ? 'ধানমন্ডি ট্রেড টেস্টিং সেন্টার' : 'Dhanmondi Assessment Hub'}
+                {lang === 'bn' ? 'ধানমন্ডি ট্রেড টেস্ট সেন্টার' : 'Dhanmondi Assessment Hub'}
               </span>
             </div>
           </div>
@@ -113,7 +113,7 @@ function CandidateLayoutInner() {
               className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-[#03203D] hover:bg-[#062F59] text-white text-xs font-bold transition-all shadow-xs"
             >
               <Phone className="w-3.5 h-3.5 text-[#EB2F33]" />
-              <span className="hidden sm:inline">{lang === 'bn' ? 'সহায়তা ডেস্ক' : 'Help Desk'}</span>
+              <span className="hidden sm:inline">{lang === 'bn' ? 'ফোন দিন' : 'Help Desk'}</span>
             </a>
           </div>
         </div>
@@ -131,7 +131,7 @@ function CandidateLayoutInner() {
             >
               <UserPlus className="w-3.5 h-3.5" />
               <span className="truncate">
-                {lang === 'bn' ? '১. নিবন্ধন' : '1. Register'}
+                {lang === 'bn' ? '১. নিজের নাম ও কাজ' : '1. Register'}
               </span>
             </button>
 
@@ -145,7 +145,7 @@ function CandidateLayoutInner() {
             >
               <CalendarCheck className="w-3.5 h-3.5" />
               <span className="truncate">
-                {lang === 'bn' ? '২. টেস্ট বুকিং' : '2. Bay Booking'}
+                {lang === 'bn' ? '২. পরীক্ষার দিন' : '2. Bay Booking'}
               </span>
             </button>
 
@@ -159,7 +159,7 @@ function CandidateLayoutInner() {
             >
               <SearchCheck className="w-3.5 h-3.5" />
               <span className="truncate">
-                {lang === 'bn' ? '৩. অগ্রগতি' : '3. Tracker'}
+                {lang === 'bn' ? '৩. ফাইলের খবর' : '3. Tracker'}
               </span>
             </button>
           </div>
@@ -180,13 +180,13 @@ function CandidateLayoutInner() {
             <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-amber-400 font-mono">
               <AlertTriangle className="w-4 h-4 text-amber-400 shrink-0" />
               <span>
-                {lang === 'bn' ? 'একটি বিনীত ও সতর্কবার্তা' : 'Notice Against Unauthorized Intermediaries'}
+                {lang === 'bn' ? 'একটি বিনীত অনুরোধ' : 'Notice Against Unauthorized Intermediaries'}
               </span>
             </div>
             <p className="text-xs sm:text-sm leading-relaxed text-amber-100/90">
               {lang === 'bn' ? (
                 <>
-                  বিদেশে কাজের সুযোগ তৈরির একমাত্র ভিত্তি হলো আপনার আসল কাজের দক্ষতা। কীস্টোন ওভারসিজের যাবতীয় প্রাতিষ্ঠানিক কার্যক্রম পরিচালিত হয় কেবল আমাদের ঢাকার ধানমন্ডি হেডকোয়ার্টার থেকে। দেশের কোনো জেলায় বা মহল্লায় আমাদের কোনো দালাল, মধ্যস্বত্বভোগী কিংবা সাব-এজেন্ট নেই। কারো সঙ্গে কোনো প্রকার ব্যক্তিগত বা অননুমোদিত লেনদেনে জড়াবেন না। ট্রেড মূল্যায়নে উত্তীর্ণ প্রার্থীরা সরকারি নিয়মে সরাসরি বিদেশ গমনের সুযোগ পাবেন।
+                  বিদেশে কাজের সুযোগ পাওয়ার মূল কথা হলো আপনার নিজের হাতের কাজ। কীস্টোন ওভারসিজের যাবতীয় কাজকর্ম চলে ঢাকার ধানমন্ডি অফিস থেকে। দেশের কোনো জেলায় বা মহল্লায় আমাদের কোনো দালাল বা মধ্যস্বত্বভোগী নেই। কারো সঙ্গে কোনো প্রকার টাকা-পয়সার লেনদেন করবেন না। পরীক্ষায় পাস করলে বাকি কাজ নিয়মমাফিক সরকারিভাবে হবে।
                 </>
               ) : (
                 <>
@@ -200,7 +200,7 @@ function CandidateLayoutInner() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 pt-2 text-xs border-b border-slate-800 pb-6">
             <div className="space-y-1.5">
               <h5 className="text-[11px] font-mono font-bold uppercase tracking-wider text-slate-300">
-                {lang === 'bn' ? 'টেস্টিং ল্যাব ও প্রধান কার্যালয়' : 'Assessment Hub & HQ'}
+                {lang === 'bn' ? 'টেস্ট সেন্টার ও অফিস' : 'Assessment Hub & HQ'}
               </h5>
               <div className="flex items-start gap-2 text-slate-400">
                 <MapPin className="w-4 h-4 text-[#639CC5] shrink-0 mt-0.5" />
@@ -220,10 +220,10 @@ function CandidateLayoutInner() {
 
             <div className="space-y-1.5">
               <h5 className="text-[11px] font-mono font-bold uppercase tracking-wider text-slate-300">
-                {lang === 'bn' ? 'সরাসরি যোগাযোগ' : 'Direct Assistance'}
+                {lang === 'bn' ? 'প্রয়োজনে সরাসরি ফোন' : 'Direct Assistance'}
               </h5>
               <p className="text-slate-400">
-                {lang === 'bn' ? 'প্র্যাকটিক্যাল টেস্ট ও ট্র্যাকিং সহায়তা:' : 'Trade test inquiries:'}
+                {lang === 'bn' ? 'পরীক্ষা ও ফাইল সংক্রান্ত তথ্য:' : 'Trade test inquiries:'}
               </p>
               <a 
                 href={`tel:${PHONE_DISPLAY.replace(/\s+/g, '')}`} 
@@ -245,7 +245,7 @@ function CandidateLayoutInner() {
                 className="inline-flex items-center gap-1.5 text-[#639CC5] hover:text-white transition-colors"
               >
                 <span>
-                  {lang === 'bn' ? 'আন্তর্জাতিক নিয়োগকর্তাদের মূল ওয়েবসাইট' : 'Corporate Employer Platform'}
+                  {lang === 'bn' ? 'নিয়োগকর্তাদের মূল ওয়েবসাইট' : 'Corporate Employer Platform'}
                 </span>
                 <ExternalLink className="w-3.5 h-3.5" />
               </a>

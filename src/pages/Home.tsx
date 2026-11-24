@@ -218,9 +218,9 @@ export default function Home() {
             className="w-full h-full object-cover object-[center_35%]"
             loading="eager"
           />
-          {/* Asymmetric Scrim: Deep contrast on the left for crisp white typography; workers remain completely clear and vibrant on the right */}
-          <div className="absolute inset-0 bg-gradient-to-r from-black/90 via-black/60 via-42% to-black/15 lg:to-transparent" />
-          <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-black/40" />
+          {/* Luminous, highly visible hero image with gentle contrast scrim for text readability */}
+          <div className="absolute inset-0 bg-gradient-to-r from-black/75 via-black/40 via-45% to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-black/20" />
         </div>
 
         {/* Content Container */}
@@ -234,15 +234,15 @@ export default function Home() {
             </h1>
 
             {/* Clear, Professional Copy (Zero AI Filler) */}
-            <p className="text-base sm:text-lg text-white/85 leading-relaxed font-normal max-w-xl drop-shadow-xs">
+            <p className="text-base sm:text-lg text-white/90 leading-relaxed font-normal max-w-xl drop-shadow-sm">
               Keystone Overseas supplies certified, trade-tested personnel from Bangladesh to European and GCC contractors. We provide full legal compliance, rigorous skill testing at our Dhaka facility, and a 45-day average deployment timeline.
             </p>
 
-            {/* Apple HIG Filled Pill & Glass CTAs */}
+            {/* Apple HIG Glassmorphic CTAs with Appropiate Colors */}
             <div className="flex flex-wrap items-center gap-4 pt-2">
               <button
                 onClick={() => openDemandModal('Romania')}
-                className="bg-[#EB2F33] hover:bg-[#d62226] text-white font-semibold text-sm px-8 py-3.5 rounded-full shadow-lg shadow-black/30 apple-spring flex items-center gap-2.5 cursor-pointer"
+                className="liquid-glass-red text-white font-semibold text-sm px-8 py-3.5 rounded-full apple-spring flex items-center gap-2.5 cursor-pointer"
               >
                 <Send className="w-4 h-4" />
                 <span>Request Manpower Sourcing</span>
@@ -250,7 +250,7 @@ export default function Home() {
 
               <Link
                 to="/worker-portal"
-                className="liquid-glass-dark hover:bg-white/25 text-white font-semibold text-sm px-7 py-3.5 rounded-full border border-white/25 apple-spring flex items-center gap-2.5 backdrop-blur-xl"
+                className="liquid-glass-frost text-white font-semibold text-sm px-7 py-3.5 rounded-full apple-spring flex items-center gap-2.5"
               >
                 <Play className="w-4 h-4 text-[#EB2F33] fill-[#EB2F33]" />
                 <span>Explore Worker Portfolios</span>

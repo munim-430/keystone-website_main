@@ -154,20 +154,20 @@ export default function BayScheduler() {
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-blue-50 border border-blue-200 text-[#03203D] text-xs font-mono font-semibold tracking-wide mb-3">
           <Calendar className="w-4 h-4 text-[#1E40AF]" />
           <span>
-            {lang === 'bn' ? 'ধানমন্ডি প্র্যাকটিক্যাল টেস্ট শিডিউলার' : 'Dhanmondi Practical Bay Scheduler'}
+            {lang === 'bn' ? 'ধানমন্ডি টেস্টের দিন নির্ধারণ' : 'Dhanmondi Practical Bay Scheduler'}
           </span>
         </div>
 
         <h1 className="text-2xl sm:text-3xl font-extrabold text-[#03203D] font-display">
           {lang === 'bn' 
-            ? 'ট্রেড টেস্টের জন্য আপনার সুবিধাজনক দিন ও শিফট বেছে নিন' 
+            ? 'পরীক্ষার জন্য সুবিধাজনক দিন ও সময় বেছে নিন' 
             : 'Select Your Preferred Trade Assessment Date & Shift'}
         </h1>
 
         <p className="text-xs sm:text-sm text-slate-600 mt-2 leading-relaxed">
           {lang === 'bn' ? (
             <>
-              ধানমন্ডি হেডকোয়ার্টারের প্রতিটি টেস্ট বে-তে প্রতিদিন সীমিত সংখ্যক দক্ষ কারিগরকে প্র্যাকটিক্যাল মূল্যায়নের সুযোগ দেওয়া হয়। আপনার পছন্দের দিনটি বেছে নিয়ে গেট পাস সংগ্রহ করুন।
+              আমাদের ধানমন্ডি সেন্টারে প্রতিদিন নির্দিষ্ট কয়েকজন কারিগরের পরীক্ষা নেওয়া হয়। যেদিন আপনি আসতে পারবেন, সেই দিনটি ঠিক করে গেট পাস নিয়ে নিন।
             </>
           ) : (
             <>
@@ -380,7 +380,7 @@ export default function BayScheduler() {
           >
             <ShieldCheck className="w-5 h-5" />
             <span>
-              {lang === 'bn' ? 'স্লট নিশ্চিত করুন ও ডিজিটাল পাস সংগ্রহ করুন' : 'Confirm Bay Slot & Generate Entry Pass'}
+              {lang === 'bn' ? 'দিন ঠিক করুন ও গেট পাস নিন' : 'Confirm Bay Slot & Generate Entry Pass'}
             </span>
           </button>
         </div>
