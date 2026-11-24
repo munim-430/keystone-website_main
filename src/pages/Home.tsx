@@ -265,7 +265,7 @@ export default function Home() {
                 {/* Authentic Industrial Photography: Real 6G Welder & Structural Fabrication */}
                 <div className="relative h-[440px] sm:h-[480px] w-full overflow-hidden">
                   <img 
-                    src="https://images.unsplash.com/photo-1504917599217-d4dc5ebe6122?auto=format&fit=crop&w=1200&q=85" 
+                    src="/hero-welder.jpg" 
                     alt="Certified 6G Welder testing at Dhanmondi Technical Bays for European deployment" 
                     className="w-full h-full object-cover object-center scale-105 hover:scale-100 transition-transform duration-700 ease-out"
                     loading="eager"
