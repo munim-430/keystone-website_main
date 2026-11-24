@@ -210,7 +210,7 @@ export default function Home() {
           Apple Keynote typography, zero artificial telemetry capsules.
       ========================================================================== */}
       <section className="relative -mt-18 min-h-screen flex items-center overflow-hidden border-b border-black/[0.08]">
-        {/* Full Hero Big Photographic Backdrop — Authentic Bangladeshi Workers in Europe */}
+        {/* Layer 0: Full Hero Big Photographic Backdrop — Highly Luminous & Visible */}
         <div className="absolute inset-0 z-0">
           <img 
             src="/hero-bangladeshi-workers-europe.jpg" 
@@ -218,31 +218,41 @@ export default function Home() {
             className="w-full h-full object-cover object-[center_35%]"
             loading="eager"
           />
-          {/* Luminous, highly visible hero image with gentle contrast scrim for text readability */}
-          <div className="absolute inset-0 bg-gradient-to-r from-black/75 via-black/40 via-45% to-transparent" />
-          <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-transparent to-black/20" />
+          {/* Subtle contrast gradient: worker faces, cranes, and European buildings remain bright and natural */}
+          <div className="absolute inset-0 bg-gradient-to-r from-black/55 via-black/25 via-45% to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent" />
         </div>
 
-        {/* Content Container with Proper Top Spacing */}
+        {/* Layer 1A: Giant Typographic Watermark (Flows directly behind the workers) */}
+        <div className="absolute inset-0 flex items-center overflow-hidden pointer-events-none select-none z-5">
+          <span className="text-[15vw] font-black uppercase tracking-tighter text-white/[0.07] font-display whitespace-nowrap -ml-4 leading-none">
+            KEYSTONE
+          </span>
+        </div>
+
+        {/* Layer 1B: Hero Content Container (Typography & Interactive Controls) */}
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full pt-32 sm:pt-36 lg:pt-40 pb-20 sm:pb-24 lg:pb-28">
           
-          <div className="max-w-2xl space-y-6">
-            {/* Display Headline */}
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.06] font-sans">
-              <span className="text-white block drop-shadow-md">Skilled Bangladeshi Tradespeople.</span>
-              <span className="text-white/90 block mt-1 drop-shadow-md">Deployed Across European Industry.</span>
+          <div className="max-w-md sm:max-w-lg space-y-6">
+            {/* Display Headline — Flowing dynamically behind the worker silhouette */}
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.05] font-sans">
+              <span className="text-white block drop-shadow-md">Skilled Bangladeshi</span>
+              <span className="text-white/95 block mt-1 drop-shadow-md">Tradespeople.</span>
+              <span className="text-white/90 block mt-2 drop-shadow-md text-2xl sm:text-3xl font-semibold">
+                Deployed Across European Industry.
+              </span>
             </h1>
 
-            {/* Clear, Professional Copy (Zero AI Filler) */}
-            <p className="text-base sm:text-lg text-white/90 leading-relaxed font-normal max-w-xl drop-shadow-sm">
+            {/* Clear, Professional Copy (Zero AI Filler) — Sits in clear reading pocket */}
+            <p className="text-sm sm:text-base text-white/90 leading-relaxed font-normal max-w-sm sm:max-w-md drop-shadow-sm">
               Keystone Overseas supplies certified, trade-tested personnel from Bangladesh to European and GCC contractors. We provide full legal compliance, rigorous skill testing at our Dhaka facility, and a 45-day average deployment timeline.
             </p>
 
-            {/* Apple HIG Glassmorphic CTAs with Appropiate Colors */}
-            <div className="flex flex-wrap items-center gap-4 pt-2">
+            {/* Apple HIG Glassmorphic CTAs — 100% Uncovered & Clickable */}
+            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-2 relative z-30 max-w-md">
               <button
                 onClick={() => openDemandModal('Romania')}
-                className="liquid-glass-red text-white font-semibold text-sm px-8 py-3.5 rounded-full apple-spring flex items-center gap-2.5 cursor-pointer"
+                className="liquid-glass-red text-white font-semibold text-xs sm:text-sm px-6 py-3.5 rounded-full apple-spring flex items-center justify-center gap-2 cursor-pointer whitespace-nowrap shadow-md"
               >
                 <Send className="w-4 h-4" />
                 <span>Request Manpower Sourcing</span>
@@ -250,14 +260,23 @@ export default function Home() {
 
               <Link
                 to="/worker-portal"
-                className="liquid-glass-frost text-white font-semibold text-sm px-7 py-3.5 rounded-full apple-spring flex items-center gap-2.5"
+                className="liquid-glass-frost text-white font-semibold text-xs sm:text-sm px-5 py-3.5 rounded-full apple-spring flex items-center justify-center gap-2 whitespace-nowrap"
               >
                 <Play className="w-4 h-4 text-[#EB2F33] fill-[#EB2F33]" />
-                <span>Explore Worker Portfolios</span>
+                <span>Explore Portfolios</span>
               </Link>
             </div>
           </div>
 
+        </div>
+
+        {/* Layer 2: Foreground Workers Cutout (Occludes text behind workers) */}
+        <div className="absolute inset-0 z-20 pointer-events-none">
+          <img 
+            src="/hero-workers-cutout.png" 
+            alt="" 
+            className="w-full h-full object-cover object-[center_35%]"
+          />
         </div>
       </section>
 

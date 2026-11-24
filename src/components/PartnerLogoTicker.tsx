@@ -132,33 +132,22 @@ export default function PartnerLogoTicker() {
         </div>
       </div>
 
-      {/* Infinite Pure-CSS Marquee Ticker */}
+      {/* Infinite Pure-CSS Marquee Ticker — Logos Only (Bigger & Clean) */}
       <div className="relative w-full overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_8%,black_92%,transparent)]">
         <div className="flex w-max gap-5 animate-marquee py-3 hover:[animation-play-state:paused]">
           {[...ACCREDITED_BRANDS, ...ACCREDITED_BRANDS].map((brand, idx) => (
             <div
               key={`${brand.name}-${idx}`}
-              className="flex items-center gap-4 bg-white hover:bg-slate-50 border border-slate-200 hover:border-[#03203D] px-6 py-3.5 rounded-2xl transition-all shadow-2xs hover:shadow-md group shrink-0 min-w-[240px]"
+              className="h-20 sm:h-24 px-8 sm:px-10 py-4 bg-white hover:bg-slate-50 border border-slate-200/80 hover:border-[#03203D] rounded-2xl transition-all shadow-2xs hover:shadow-md group shrink-0 min-w-[170px] sm:min-w-[210px] flex items-center justify-center cursor-pointer"
+              title={`${brand.name} · ${brand.category}`}
             >
-              {/* Brand Vector SVG Logo Container */}
-              <div className="h-10 w-24 flex items-center justify-center shrink-0 p-1">
-                <img
-                  src={brand.logo}
-                  alt={brand.alt}
-                  className="max-h-8 max-w-[90px] w-auto h-auto object-contain transition-transform group-hover:scale-105"
-                  loading="lazy"
-                />
-              </div>
-
-              {/* Brand & Accreditation Sector Info */}
-              <div className="border-l border-slate-200 pl-3">
-                <div className="font-extrabold text-xs text-[#03203D] group-hover:text-[#1E40AF] transition-colors whitespace-nowrap font-display">
-                  {brand.name}
-                </div>
-                <div className="text-[10px] text-slate-500 whitespace-nowrap font-mono mt-0.5">
-                  {brand.category}
-                </div>
-              </div>
+              {/* Only the Logo — Bigger & Prominent */}
+              <img
+                src={brand.logo}
+                alt={brand.alt}
+                className="max-h-10 sm:max-h-12 max-w-[130px] sm:max-w-[160px] w-auto h-auto object-contain transition-transform duration-300 group-hover:scale-110"
+                loading="lazy"
+              />
             </div>
           ))}
         </div>
