@@ -215,7 +215,7 @@ export default function Home() {
           <img 
             src="/hero-bangladeshi-workers-europe.jpg" 
             alt="Authentic Bangladeshi industrial tradespeople assembling structural steel on a European project" 
-            className="w-full h-full object-cover object-[center_35%]"
+            className="w-full h-full object-cover object-[68%_35%]"
             loading="eager"
           />
           {/* Subtle contrast gradient: worker faces, cranes, and European buildings remain bright and natural */}
@@ -231,25 +231,26 @@ export default function Home() {
         </div>
 
         {/* Layer 1B: Hero Content Container (Typography & Interactive Controls) */}
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 w-full pt-32 sm:pt-36 lg:pt-40 pb-20 sm:pb-24 lg:pb-28">
+        <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:pl-8 relative z-10 w-full pt-32 sm:pt-36 lg:pt-40 pb-20 sm:pb-24 lg:pb-28">
           
-          <div className="max-w-md sm:max-w-lg space-y-6">
-            {/* Display Headline — Flowing dynamically behind the worker silhouette */}
-            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight leading-[1.05] font-sans">
-              <span className="text-white block drop-shadow-md">Skilled Bangladeshi</span>
-              <span className="text-white/95 block mt-1 drop-shadow-md">Tradespeople.</span>
-              <span className="text-white/90 block mt-2 drop-shadow-md text-2xl sm:text-3xl font-semibold">
+          <div className="max-w-[420px] sm:max-w-[460px] lg:max-w-[480px] space-y-6">
+            {/* Display Headline — Flowing dynamically with right edge slipping behind worker silhouette */}
+            <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold tracking-tight leading-[1.02] font-sans">
+              <span className="text-white block drop-shadow-md">Skilled</span>
+              <span className="text-white block drop-shadow-md">Bangladeshi</span>
+              <span className="text-white/95 block drop-shadow-md">Tradespeople.</span>
+              <span className="text-white/90 block mt-3 drop-shadow-md text-xl sm:text-2xl lg:text-3xl font-semibold leading-snug">
                 Deployed Across European Industry.
               </span>
             </h1>
 
-            {/* Clear, Professional Copy (Zero AI Filler) — Sits in clear reading pocket */}
-            <p className="text-sm sm:text-base text-white/90 leading-relaxed font-normal max-w-sm sm:max-w-md drop-shadow-sm">
-              Keystone Overseas supplies certified, trade-tested personnel from Bangladesh to European and GCC contractors. We provide full legal compliance, rigorous skill testing at our Dhaka facility, and a 45-day average deployment timeline.
+            {/* Clear, Professional Copy (Zero AI Filler) — Cleanly unobstructed */}
+            <p className="text-sm sm:text-base text-white/90 leading-relaxed font-normal max-w-[310px] sm:max-w-[330px] drop-shadow-sm">
+              Keystone Overseas supplies certified, trade-tested personnel from Bangladesh to European and GCC contractors. Full legal compliance, testing at our Dhaka facility, and a 45-day deployment timeline.
             </p>
 
-            {/* Apple HIG Glassmorphic CTAs — 100% Uncovered & Clickable */}
-            <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-2 relative z-30 max-w-md">
+            {/* Apple HIG Glassmorphic CTAs — Clean vertical stack in clear reading pocket */}
+            <div className="flex flex-col items-start gap-3 pt-2 relative z-30">
               <button
                 onClick={() => openDemandModal('Romania')}
                 className="liquid-glass-red text-white font-semibold text-xs sm:text-sm px-6 py-3.5 rounded-full apple-spring flex items-center justify-center gap-2 cursor-pointer whitespace-nowrap shadow-md"
@@ -263,7 +264,7 @@ export default function Home() {
                 className="liquid-glass-frost text-white font-semibold text-xs sm:text-sm px-5 py-3.5 rounded-full apple-spring flex items-center justify-center gap-2 whitespace-nowrap"
               >
                 <Play className="w-4 h-4 text-[#EB2F33] fill-[#EB2F33]" />
-                <span>Explore Portfolios</span>
+                <span>Explore Worker Portfolios</span>
               </Link>
             </div>
           </div>
@@ -275,7 +276,7 @@ export default function Home() {
           <img 
             src="/hero-workers-cutout.png" 
             alt="" 
-            className="w-full h-full object-cover object-[center_35%]"
+            className="w-full h-full object-cover object-[68%_35%]"
           />
         </div>
       </section>
