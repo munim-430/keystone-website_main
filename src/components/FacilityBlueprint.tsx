@@ -39,7 +39,7 @@ const DHANMONDI_BAYS: BaySpec[] = [
     standards: 'EN ISO 9606-1 · AWS D1.1 · ASME Section IX',
     cameras: '3-Angle 1080p Macro & Arc Live Stream',
     icon: Flame,
-    zoneCoords: 'North Wing · Ground & 4th Floor'
+    zoneCoords: 'North Wing · Ground & Suite- 1, 4th Floor'
   },
   {
     id: 'bay-03',

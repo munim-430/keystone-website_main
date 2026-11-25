@@ -17,6 +17,6 @@ export const B2B_EMAIL = 'b2b@keystoneoverseasbd.com';
 export const COMPLIANCE_EMAIL = 'compliance@keystoneoverseasbd.com';
 export const OPERATIONS_EMAIL = 'munim@keystoneoverseasbd.com';
 
-export const OFFICE_ADDRESS = '4th Floor, House 5/4, Sobhanbag, Road No. 16, Dhanmondi, Dhaka 1207, Bangladesh';
+export const OFFICE_ADDRESS = 'Suite- 1, 4th Floor, House 5/4, Sobhanbag, Road No. 16, Dhanmondi, Dhaka 1207, Bangladesh';
 export const TRADE_FACILITY_ADDRESS = 'Dhanmondi Technical Screening Facility & Welding Testing Bays, Dhaka, Bangladesh';
 export const OFFICE_HOURS = 'Sun–Thu: 9:00 AM – 6:00 PM (GMT+6) | 24/7 B2B Emergency Consular Desk';

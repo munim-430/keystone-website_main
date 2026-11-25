@@ -229,7 +229,7 @@ export default function WorkerPortal() {
             <div className="lg:col-span-7 space-y-4">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-blue-50 border border-blue-200 text-[#03203D] text-xs font-mono font-semibold tracking-wide">
                 <Factory className="w-4 h-4 text-[#1E40AF]" />
-                <span>DHANMONDI TECHNICAL TESTING BAYS · 4TH FLOOR</span>
+                <span>DHANMONDI TECHNICAL TESTING BAYS · SUITE- 1, 4TH FLOOR</span>
               </div>
               <h2 className="text-2xl sm:text-3xl font-extrabold text-[#03203D] font-display">
                 Employer Trade Invigilation & Live Assessment Audits

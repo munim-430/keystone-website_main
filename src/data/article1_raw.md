@@ -3,7 +3,7 @@
 **Publication Entity:** Keystone Overseas Technical Placement & Workforce Division  
 **Canonical Domain:** [keystoneoverseasbd.com](https://www.keystoneoverseasbd.com)  
 **Corridor Focus:** Romania (IGI), Poland (Voivodeship), Italy (Decreto Flussi)  
-**Operational Headquarters:** 4th Floor, House 5/4, Sobhanbag, Sobhanbag Road No. 16, Dhaka 1207, Bangladesh  
+**Operational Headquarters:** Suite- 1, 4th Floor, House 5/4, Sobhanbag, Sobhanbag Road No. 16, Dhaka 1207, Bangladesh  
 **Corporate Slogan:** *Your Pathway Beyond Borders*  
 **Direct B2B Channels:** Phone/WhatsApp: `+880 1941 646278` | Email: `munim@keystoneoverseasbd.com` / `Fahim@keystoneoverseasbd.com`  
 
@@ -291,6 +291,6 @@ To initiate an audited workforce procurement corridor or inspect candidate techn
 * **Executive Placement Director:** Munim Rahman  
 * **Direct Phone / WhatsApp:** `+880 1941 646278` (E.164: `+8801941646278`)  
 * **Official Institutional Inboxes:** `munim@keystoneoverseasbd.com` | `Fahim@keystoneoverseasbd.com`  
-* **Physical Headquarters & Screening Bay:** 4th Floor, House 5/4, Sobhanbag, Sobhanbag Road No. 16, Dhaka 1207, Bangladesh  
+* **Physical Headquarters & Screening Bay:** Suite- 1, 4th Floor, House 5/4, Sobhanbag, Sobhanbag Road No. 16, Dhaka 1207, Bangladesh  
 * **Official Digital Surface:** [keystoneoverseasbd.com/romania](https://www.keystoneoverseasbd.com/romania)  
 * **Institutional Principles:** Strict Statutory Compliance Standards | 45–60 Day Deployment Velocity | 90-Day Replacement Guarantee

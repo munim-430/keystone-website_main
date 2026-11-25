@@ -2,7 +2,7 @@
 
 **Document Series:** European Workforce Compliance & Cross-Border Procurement Whitepaper  
 **Author:** Keystone Overseas — European Technical Placement & Workforce Infrastructure Division  
-**Corporate Headquarters:** 4th Floor, House 5/4, Sobhanbag, Road No. 16, Dhanmondi, Dhaka 1207, Bangladesh  
+**Corporate Headquarters:** Suite- 1, 4th Floor, House 5/4, Sobhanbag, Road No. 16, Dhanmondi, Dhaka 1207, Bangladesh  
 **Technical Verification Hub:** Dhanmondi Technical Screening Facility & Welding Testing Bays, Dhaka  
 **Canonical Desk:** `b2b@keystoneoverseasbd.com` | `compliance@keystoneoverseasbd.com` | WhatsApp/Phone: `+880 1941 646278`  
 **Compliance Standards:** Responsible Business Alliance (RBA 7.0/8.0), ILO Convention No. 181, EU CSDDD (Directive 2024/1760), German LkSG, French Duty of Vigilance
@@ -233,7 +233,7 @@ European General Contractors, EPC Joint Ventures, and Trade Consortia can engage
 - **Corporate Operations & Strategy**: Munim Chowdhury (`munim@keystoneoverseasbd.com`)
 - **B2B Demand Orders & Consortia Desk**: `b2b@keystoneoverseasbd.com`
 - **Global Compliance & Social Audit Division**: `compliance@keystoneoverseasbd.com`
-- **Corporate Headquarters**: 4th Floor, House 5/4, Sobhanbag, Road No. 16, Dhanmondi, Dhaka 1207, Bangladesh
+- **Corporate Headquarters**: Suite- 1, 4th Floor, House 5/4, Sobhanbag, Road No. 16, Dhanmondi, Dhaka 1207, Bangladesh
 - **Direct B2B Hotline & Verified WhatsApp**: `+880 1941 646278` (International: `+8801941646278`)
 
 ---

@@ -5,7 +5,7 @@
  * - Brand: Keystone Overseas
  * - Canonical Slogan: Your Pathway Beyond Borders
  * - Operating Division: Global Workforce Infrastructure & Cross-Border Staffing Division
- * - HQ: 4th Floor, House 5/4, Sobhanbag, Road No. 16, Dhanmondi, Dhaka 1207, Bangladesh
+ * - HQ: Suite- 1, 4th Floor, House 5/4, Sobhanbag, Road No. 16, Dhanmondi, Dhaka 1207, Bangladesh
  * - Recruitment Standard: RBA 7.0 & ILO Fair Recruitment (Statutory Compliance Framework)
  * - Licensing: RL-XXXX (Approved by Ministry of Expatriates' Welfare & Overseas Employment, Govt. of Bangladesh)
  * - Contact: +880 1941 646278 | b2b@keystoneoverseasbd.com | munim@keystoneoverseasbd.com
