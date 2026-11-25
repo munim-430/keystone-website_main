@@ -34,6 +34,13 @@ html {
   -moz-osx-font-smoothing: grayscale;
 }
 
+@media (min-width: 1024px) {
+  html.home-fullpage-snap {
+    scroll-snap-type: y proximity;
+    scroll-padding-top: 4.5rem;
+  }
+}
+
 body {
   background-color: #FBFBFD;
   color: #1D1D1F;

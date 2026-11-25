@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
 import { 
@@ -51,6 +51,87 @@ export default function Home() {
   const [selectedCorridor, setSelectedCorridor] = useState<string>('Romania');
   const [demandTrades, setDemandTrades] = useState<string>('');
   const [demandHeadcount, setDemandHeadcount] = useState<string>('25-50 workers');
+  const [activeSlide, setActiveSlide] = useState(0);
+  const [slideCount, setSlideCount] = useState(0);
+  const homeRootRef = useRef<HTMLDivElement>(null);
+  const wheelLockRef = useRef(0);
+
+  useEffect(() => {
+    document.documentElement.classList.add('home-fullpage-snap');
+    return () => document.documentElement.classList.remove('home-fullpage-snap');
+  }, []);
+
+  useEffect(() => {
+    const root = homeRootRef.current;
+    if (!root) return;
+    const slides = Array.from(root.querySelectorAll<HTMLElement>('[data-snap-section]'));
+    setSlideCount(slides.length);
+
+    const updateActiveSlide = () => {
+      const midY = window.scrollY + window.innerHeight * 0.4;
+      let current = 0;
+      slides.forEach((el, idx) => {
+        if (el.offsetTop <= midY) current = idx;
+      });
+      setActiveSlide(current);
+    };
+
+    const handleWheel = (e: WheelEvent) => {
+      if (window.innerWidth < 1024) return;
+      if (document.querySelector('[role="dialog"], .fixed.inset-0.z-50')) return;
+      if (Math.abs(e.deltaY) < 16) return;
+
+      const now = Date.now();
+      if (now - wheelLockRef.current < 620) {
+        e.preventDefault();
+        return;
+      }
+
+      const direction = e.deltaY > 0 ? 1 : -1;
+      const midY = window.scrollY + window.innerHeight * 0.45;
+      let idx = 0;
+      slides.forEach((el, i) => {
+        if (el.offsetTop <= midY) idx = i;
+      });
+
+      const currentEl = slides[idx];
+      if (!currentEl) return;
+      const rect = currentEl.getBoundingClientRect();
+      const headerOffset = idx === 0 ? 0 : 72;
+
+      // Allow scrolling inside slides taller than the viewport before advancing
+      if (direction > 0 && rect.bottom > window.innerHeight + 24) return;
+      if (direction < 0 && rect.top < headerOffset - 24) return;
+
+      const targetIdx = idx + direction;
+      if (targetIdx < 0 || targetIdx >= slides.length) return;
+
+      e.preventDefault();
+      wheelLockRef.current = now;
+      const targetTop = targetIdx === 0 ? 0 : Math.max(0, slides[targetIdx].offsetTop - 72);
+      window.scrollTo({ top: targetTop, behavior: 'smooth' });
+      setActiveSlide(targetIdx);
+    };
+
+    window.addEventListener('scroll', updateActiveSlide, { passive: true });
+    window.addEventListener('wheel', handleWheel, { passive: false });
+    updateActiveSlide();
+    return () => {
+      window.removeEventListener('scroll', updateActiveSlide);
+      window.removeEventListener('wheel', handleWheel);
+    };
+  }, []);
+
+  const scrollToSlide = (idx: number) => {
+    const root = homeRootRef.current;
+    if (!root) return;
+    const slides = Array.from(root.querySelectorAll<HTMLElement>('[data-snap-section]'));
+    const target = slides[idx];
+    if (!target) return;
+    const top = idx === 0 ? 0 : Math.max(0, target.offsetTop - 72);
+    window.scrollTo({ top, behavior: 'smooth' });
+    setActiveSlide(idx);
+  };
 
   const openDemandModal = (country = 'Romania', trades = '', headcount = '25-50 workers') => {
     setSelectedCorridor(country);
@@ -184,7 +265,28 @@ export default function Home() {
   ];
 
   return (
-    <div className="min-h-screen bg-white text-[#03203D] font-sans selection:bg-red-100 selection:text-[#EB2F33]">
+    <div ref={homeRootRef} className="min-h-screen bg-white text-[#03203D] font-sans selection:bg-red-100 selection:text-[#EB2F33] relative">
+      {/* Desktop Full-Page Section Turn Progress Rail */}
+      {slideCount > 1 && (
+        <aside
+          aria-label="Page section navigation"
+          className="hidden lg:flex fixed right-4 top-1/2 -translate-y-1/2 z-30 flex-col gap-2 bg-white/90 backdrop-blur-md border border-black/15 px-1.5 py-2.5 rounded-full shadow-lg"
+        >
+          {Array.from({ length: slideCount }).map((_, idx) => (
+            <button
+              key={idx}
+              type="button"
+              onClick={() => scrollToSlide(idx)}
+              aria-label={`Jump to page section ${idx + 1}`}
+              className={`w-2 transition-all rounded-full cursor-pointer ${
+                activeSlide === idx
+                  ? 'h-5 bg-[#EB2F33]'
+                  : 'h-2 bg-slate-400/75 hover:bg-[#03203D]'
+              }`}
+            />
+          ))}
+        </aside>
+      )}
       <Helmet>
         <title>Keystone Overseas — Cross-Border Workforce Recruitment from Bangladesh</title>
         <meta name="description" content="Premier licensed B2B manpower agency in Bangladesh. Sourcing trade-tested welders, construction crews, and logistics personnel for European and GCC employers with guaranteed 45-day SLA and 100% regulatory compliance." />
@@ -217,7 +319,7 @@ export default function Home() {
           Full-bleed authentic photography of Bangladeshi tradespeople in Europe.
           Apple Keynote typography, zero artificial telemetry capsules.
       ========================================================================== */}
-      <section className="relative -mt-18 min-h-screen flex items-center overflow-hidden border-b border-black/[0.08]">
+      <section data-snap-section className="relative -mt-18 min-h-screen flex items-center overflow-hidden border-b border-black/[0.08] lg:snap-start">
         {/* Layer 0: Full Hero Big Photographic Backdrop — Highly Luminous & Visible */}
         <div className="absolute inset-0 z-0">
           <img 
@@ -292,7 +394,8 @@ export default function Home() {
       {/* =========================================================================
           SECTION 02.5: RENOWNED PARTNER AGENCY LOGO SLIDESHOW (Infinite Marquee)
       ========================================================================== */}
-      <PartnerLogoTicker />
+      <div data-snap-section className="lg:snap-start bg-white">
+        <PartnerLogoTicker />
 
       {/* =========================================================================
           SECTION 03: KEY PERFORMANCE METRICS
@@ -326,21 +429,26 @@ export default function Home() {
           </div>
         </div>
       </section>
+      </div>
 
       {/* =========================================================================
           SECTION 03.2: ENTERPRISE QUOTA & MOBILIZATION VELOCITY CALCULATOR
       ========================================================================== */}
-      <QuotaCalculator onLockQuota={(country, trades, headcountRange) => openDemandModal(country, trades, headcountRange)} />
+      <div data-snap-section className="lg:snap-start lg:min-h-[calc(100vh-4.5rem)] lg:flex lg:flex-col lg:justify-center bg-[#FBFBFD]">
+        <QuotaCalculator onLockQuota={(country, trades, headcountRange) => openDemandModal(country, trades, headcountRange)} />
+      </div>
 
       {/* =========================================================================
           SECTION 03.5: WORKER VIDEO PORTFOLIOS CAROUSEL (Apple TV Style Cards)
       ========================================================================== */}
-      <WorkerCarousel showHeader={true} />
+      <div data-snap-section className="lg:snap-start">
+        <WorkerCarousel showHeader={true} />
+      </div>
 
       {/* =========================================================================
           SECTION 04: WHO WE SERVE (Apple Bento Grid)
       ========================================================================== */}
-      <section className="py-20 bg-[#FBFBFD] border-b border-black/[0.06]">
+      <section data-snap-section className="py-20 bg-[#FBFBFD] border-b border-black/[0.06] lg:snap-start lg:min-h-[calc(100vh-4.5rem)] lg:flex lg:flex-col lg:justify-center">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mb-12">
             <p className="text-xs font-semibold text-[#03203D] uppercase tracking-wider mb-2">Who We Serve</p>
@@ -410,7 +518,7 @@ export default function Home() {
       {/* =========================================================================
           SECTION 05: CERTIFIED TRADE COMPETENCY MATRIX (Apple Bento Grid)
       ========================================================================== */}
-      <section id="trades" className="py-20 bg-white border-b border-black/[0.06]">
+      <section id="trades" data-snap-section className="py-20 bg-white border-b border-black/[0.06] lg:snap-start">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
             <div>
@@ -470,12 +578,14 @@ export default function Home() {
       {/* =========================================================================
           SECTION 05.1: PARTNER BUSINESS TESTIMONIALS (European & GCC Case Studies)
       ========================================================================== */}
-      <PartnerTestimonials />
+      <div data-snap-section className="lg:snap-start">
+        <PartnerTestimonials />
+      </div>
 
       {/* =========================================================================
           SECTION 05.2: LATEST ARTICLES & CORRIDOR INTELLIGENCE (Apple Editorial Grid)
       ========================================================================== */}
-      <section className="py-20 bg-white border-b border-black/[0.06]">
+      <section data-snap-section className="py-20 bg-white border-b border-black/[0.06] lg:snap-start">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
             <div>
@@ -560,7 +670,7 @@ export default function Home() {
       {/* =========================================================================
           SECTION 06: ACTIVE CORRIDORS GRID (Apple Bento Cards)
       ========================================================================== */}
-      <section id="corridors" className="py-20 bg-[#FBFBFD] border-b border-black/[0.06]">
+      <section id="corridors" data-snap-section className="py-20 bg-[#FBFBFD] border-b border-black/[0.06] lg:snap-start">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mb-12">
             <p className="text-xs font-semibold text-[#03203D] uppercase tracking-wider mb-2">Active Corridors</p>
@@ -634,7 +744,7 @@ export default function Home() {
       {/* =========================================================================
           SECTION 07: 5-STEP B2B PROCUREMENT PROTOCOL (CLEAN SEQUENCE)
       ========================================================================== */}
-      <section id="protocol" className="py-20 bg-white border-b border-black/[0.06]">
+      <section id="protocol" data-snap-section className="py-20 bg-white border-b border-black/[0.06] lg:snap-start lg:min-h-[calc(100vh-4.5rem)] lg:flex lg:flex-col lg:justify-center">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mb-14">
             <p className="text-xs font-semibold text-[#03203D] uppercase tracking-wider mb-2">Recruitment Protocol</p>
@@ -674,13 +784,13 @@ export default function Home() {
       {/* =========================================================================
           SECTION 08: STATUTORY COMPLIANCE & LEGAL GOVERNANCE
       ========================================================================== */}
-      <section id="compliance" className="py-20 bg-[#FBFBFD] border-b border-black/[0.06]">
+      <section id="compliance" data-snap-section className="py-20 bg-[#FBFBFD] border-b border-black/[0.06] lg:snap-start lg:min-h-[calc(100vh-4.5rem)] lg:flex lg:flex-col lg:justify-center">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-5 space-y-4">
               <p className="text-xs font-semibold text-[#03203D] uppercase tracking-wider">Compliance & Ethics</p>
               <h2 className="text-3xl sm:text-4xl font-bold text-[#1D1D1F] tracking-tight">
-                statutory labor compliance. Total Legal Compliance.
+                Statutory labor compliance. Total Legal Compliance.
               </h2>
               <p className="text-sm text-slate-600 leading-relaxed font-sans">
                 Foreign enterprises are shielded from international compliance liabilities. Keystone Overseas operates under the Statutory Ethical Standards and full integration with the Ministry of Expatriates' Welfare & Overseas Employment.
@@ -736,7 +846,7 @@ export default function Home() {
       {/* =========================================================================
           SECTION 09: DHANMONDI TRADE TESTING FACILITY
       ========================================================================== */}
-      <section id="trade-testing" className="py-20 bg-white border-b border-black/[0.06]">
+      <section id="trade-testing" data-snap-section className="py-20 bg-white border-b border-black/[0.06] lg:snap-start">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-12 gap-10 items-center">
             <div className="lg:col-span-7 space-y-4">
@@ -804,7 +914,7 @@ export default function Home() {
       {/* =========================================================================
           SECTION 10: EXECUTIVE ACTION GATEWAY (CLEAN KEYNOTE FINISH)
       ========================================================================== */}
-      <section className="py-20 bg-[#FBFBFD] relative overflow-hidden">
+      <section data-snap-section className="py-20 bg-[#FBFBFD] relative overflow-hidden lg:snap-start lg:min-h-[calc(100vh-4.5rem)] lg:flex lg:flex-col lg:justify-center">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="bg-[#03203D] text-white rounded-3xl p-8 sm:p-14 text-center shadow-2xl relative overflow-hidden border border-white/10">
             {/* Ambient specular highlight */}

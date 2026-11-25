@@ -1,17 +1,16 @@
 import React from 'react';
-import { Outlet, Link } from 'react-router-dom';
+import { Outlet, Link, useLocation, useNavigate } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import { 
   Phone, 
   Globe, 
-  ShieldCheck, 
   MapPin, 
   AlertTriangle, 
   ExternalLink,
   UserPlus,
   CalendarCheck,
   SearchCheck,
-  Building2
+  BookOpen
 } from 'lucide-react';
 import { 
   CandidateProvider, 
@@ -28,6 +27,16 @@ import {
 
 function CandidateLayoutInner() {
   const { lang, toggleLang, activeTab, setActiveTab } = useCandidate();
+  const location = useLocation();
+  const navigate = useNavigate();
+  const isGuidesRoute = location.pathname.startsWith('/candidate/guides');
+
+  const handlePortalTabClick = (tab: 'register' | 'schedule' | 'status') => {
+    setActiveTab(tab);
+    if (isGuidesRoute) {
+      navigate('/candidate');
+    }
+  };
 
   return (
     <div className="min-h-screen bg-slate-50 text-[#03203D] font-sans flex flex-col justify-between selection:bg-[#639CC5]/20 selection:text-[#03203D]">
@@ -37,7 +46,7 @@ function CandidateLayoutInner() {
             ? 'দক্ষ কারিগর নিবন্ধন ও ধানমন্ডি ট্রেড টেস্ট পোর্টাল — কীস্টোন ওভারসিজ' 
             : 'Candidate Trade Testing & Deployment Portal — Keystone Overseas'}
         </title>
-        <meta name="robots" content="noindex, nofollow" />
+        <meta name="robots" content={isGuidesRoute ? 'index, follow' : 'noindex, nofollow'} />
         <meta 
           name="description" 
           content={
@@ -119,49 +128,63 @@ function CandidateLayoutInner() {
         </div>
 
         {/* Portal Horizontal Navigation Tabs */}
-        <div className="max-w-5xl mx-auto px-4 border-t border-slate-100 bg-slate-50/70">
-          <div className="grid grid-cols-3 text-center">
+        <div className="max-w-5xl mx-auto px-2 sm:px-4 border-t border-slate-100 bg-slate-50/70">
+          <div className="grid grid-cols-2 sm:grid-cols-4 text-center">
             <button
-              onClick={() => setActiveTab('register')}
-              className={`py-2.5 text-xs font-bold transition-all border-b-2 flex items-center justify-center gap-1.5 cursor-pointer ${
-                activeTab === 'register'
+              onClick={() => handlePortalTabClick('register')}
+              className={`py-2.5 px-2 text-xs font-bold transition-all border-b-2 flex items-center justify-center gap-1.5 cursor-pointer ${
+                !isGuidesRoute && activeTab === 'register'
                   ? 'border-[#EB2F33] text-[#EB2F33] bg-white'
                   : 'border-transparent text-slate-600 hover:text-[#03203D]'
               }`}
             >
-              <UserPlus className="w-3.5 h-3.5" />
+              <UserPlus className="w-3.5 h-3.5 shrink-0" />
               <span className="truncate">
                 {lang === 'bn' ? '১. নিজের নাম ও কাজ' : '1. Register'}
               </span>
             </button>
 
             <button
-              onClick={() => setActiveTab('schedule')}
-              className={`py-2.5 text-xs font-bold transition-all border-b-2 flex items-center justify-center gap-1.5 cursor-pointer ${
-                activeTab === 'schedule'
+              onClick={() => handlePortalTabClick('schedule')}
+              className={`py-2.5 px-2 text-xs font-bold transition-all border-b-2 flex items-center justify-center gap-1.5 cursor-pointer ${
+                !isGuidesRoute && activeTab === 'schedule'
                   ? 'border-[#EB2F33] text-[#EB2F33] bg-white'
                   : 'border-transparent text-slate-600 hover:text-[#03203D]'
               }`}
             >
-              <CalendarCheck className="w-3.5 h-3.5" />
+              <CalendarCheck className="w-3.5 h-3.5 shrink-0" />
               <span className="truncate">
                 {lang === 'bn' ? '২. পরীক্ষার দিন' : '2. Bay Booking'}
               </span>
             </button>
 
             <button
-              onClick={() => setActiveTab('status')}
-              className={`py-2.5 text-xs font-bold transition-all border-b-2 flex items-center justify-center gap-1.5 cursor-pointer ${
-                activeTab === 'status'
+              onClick={() => handlePortalTabClick('status')}
+              className={`py-2.5 px-2 text-xs font-bold transition-all border-b-2 flex items-center justify-center gap-1.5 cursor-pointer ${
+                !isGuidesRoute && activeTab === 'status'
                   ? 'border-[#EB2F33] text-[#EB2F33] bg-white'
                   : 'border-transparent text-slate-600 hover:text-[#03203D]'
               }`}
             >
-              <SearchCheck className="w-3.5 h-3.5" />
+              <SearchCheck className="w-3.5 h-3.5 shrink-0" />
               <span className="truncate">
                 {lang === 'bn' ? '৩. ফাইলের খবর' : '3. Tracker'}
               </span>
             </button>
+
+            <Link
+              to="/candidate/guides"
+              className={`py-2.5 px-2 text-xs font-bold transition-all border-b-2 flex items-center justify-center gap-1.5 ${
+                isGuidesRoute
+                  ? 'border-[#EB2F33] text-[#EB2F33] bg-white'
+                  : 'border-transparent text-slate-600 hover:text-[#03203D]'
+              }`}
+            >
+              <BookOpen className="w-3.5 h-3.5 shrink-0" />
+              <span className="truncate">
+                {lang === 'bn' ? '৪. জানার কথা' : '4. Guides'}
+              </span>
+            </Link>
           </div>
         </div>
       </header>

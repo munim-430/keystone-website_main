@@ -74,25 +74,25 @@ export default function Navbar() {
               alt="Keystone Overseas Official Logo" 
               className="h-9 sm:h-11 w-auto object-contain transition-transform group-hover:scale-102"
             />
-            <div className={`hidden sm:block pl-2.5 border-l transition-colors ${
-              isTransparent ? 'border-white/25' : 'border-black/[0.08]'
+            <div className={`hidden xl:block pl-2.5 border-l transition-colors ${
+              isTransparent ? 'border-white/40' : 'border-black/[0.08]'
             }`}>
-              <span className={`block text-[11px] font-bold tracking-tight font-sans leading-tight transition-colors ${
-                isTransparent ? 'text-white drop-shadow-xs' : 'text-[#03203D]'
+              <span className={`block text-[11px] font-bold tracking-tight font-sans leading-tight transition-colors whitespace-nowrap ${
+                isTransparent ? 'text-white [text-shadow:0_1px_3px_rgba(0,0,0,0.95)]' : 'text-[#03203D]'
               }`}>
                 KEYSTONE OVERSEAS
               </span>
-              <span className={`block text-[9px] font-mono uppercase tracking-wider font-semibold mt-0.5 transition-colors ${
-                isTransparent ? 'text-slate-300' : 'text-[#86868B]'
+              <span className={`block text-[9px] font-mono uppercase tracking-wider font-semibold mt-0.5 transition-colors whitespace-nowrap ${
+                isTransparent ? 'text-white/95 [text-shadow:0_1px_3px_rgba(0,0,0,0.95)]' : 'text-[#86868B]'
               }`}>
-                RL-1840 · Licensed Manpower Agency
+                RL-1840 · BMET Agency
               </span>
             </div>
           </Link>
 
           {/* Desktop Navigation: Apple System Typographic Hierarchy */}
-          <div className={`hidden lg:flex items-center gap-7 text-[13px] font-medium transition-colors ${
-            isTransparent ? 'text-white/90' : 'text-[#1D1D1F]'
+          <div className={`hidden lg:flex items-center transition-colors ${
+            isTransparent ? 'gap-2 xl:gap-3 text-xs font-semibold text-white' : 'gap-6 xl:gap-7 text-[13px] font-medium text-[#1D1D1F]'
           }`}>
             
             {/* 1. Corridors Dropdown */}
@@ -102,14 +102,16 @@ export default function Navbar() {
               onMouseLeave={() => setCorridorsOpen(false)}
             >
               <button 
-                className={`flex items-center gap-1 transition-colors cursor-pointer py-1 ${
-                  isTransparent ? 'hover:text-white' : 'hover:text-[#0071E3]'
+                className={`flex items-center gap-1 transition-all cursor-pointer ${
+                  isTransparent
+                    ? 'px-3 py-1.5 rounded-full bg-black/40 border border-black/70 backdrop-blur-md shadow-[0_2px_10px_rgba(0,0,0,0.45)] [text-shadow:0_1px_2px_rgba(0,0,0,0.95)] hover:bg-black/60 hover:border-white/60 text-white'
+                    : 'py-1 hover:text-[#0071E3]'
                 }`}
                 aria-expanded={corridorsOpen}
               >
                 <span>Active Corridors</span>
                 <ChevronDown className={`w-3.5 h-3.5 transition-colors ${
-                  isTransparent ? 'text-white/70' : 'text-[#86868B]'
+                  isTransparent ? 'text-white/90' : 'text-[#86868B]'
                 }`} />
               </button>
 
@@ -140,14 +142,16 @@ export default function Navbar() {
               onMouseLeave={() => setSectorsOpen(false)}
             >
               <button 
-                className={`flex items-center gap-1 transition-colors cursor-pointer py-1 ${
-                  isTransparent ? 'hover:text-white' : 'hover:text-[#0071E3]'
+                className={`flex items-center gap-1 transition-all cursor-pointer ${
+                  isTransparent
+                    ? 'px-3 py-1.5 rounded-full bg-black/40 border border-black/70 backdrop-blur-md shadow-[0_2px_10px_rgba(0,0,0,0.45)] [text-shadow:0_1px_2px_rgba(0,0,0,0.95)] hover:bg-black/60 hover:border-white/60 text-white'
+                    : 'py-1 hover:text-[#0071E3]'
                 }`}
                 aria-expanded={sectorsOpen}
               >
                 <span>Industry Sectors</span>
                 <ChevronDown className={`w-3.5 h-3.5 transition-colors ${
-                  isTransparent ? 'text-white/70' : 'text-[#86868B]'
+                  isTransparent ? 'text-white/90' : 'text-[#86868B]'
                 }`} />
               </button>
 
@@ -177,7 +181,11 @@ export default function Navbar() {
             {/* 3. Trade Testing Facility */}
             <a 
               href="/#trade-testing" 
-              className={`transition-colors ${isTransparent ? 'hover:text-white' : 'hover:text-[#0071E3]'}`}
+              className={`transition-all ${
+                isTransparent
+                  ? 'px-3 py-1.5 rounded-full bg-black/40 border border-black/70 backdrop-blur-md shadow-[0_2px_10px_rgba(0,0,0,0.45)] [text-shadow:0_1px_2px_rgba(0,0,0,0.95)] hover:bg-black/60 hover:border-white/60 text-white'
+                  : 'hover:text-[#0071E3]'
+              }`}
             >
               Trade Testing Bays
             </a>
@@ -185,7 +193,11 @@ export default function Navbar() {
             {/* 4. Worker Portal */}
             <Link 
               to="/worker-portal" 
-              className={`transition-colors ${isTransparent ? 'hover:text-white' : 'hover:text-[#0071E3]'}`}
+              className={`transition-all ${
+                isTransparent
+                  ? 'px-3 py-1.5 rounded-full bg-black/40 border border-black/70 backdrop-blur-md shadow-[0_2px_10px_rgba(0,0,0,0.45)] [text-shadow:0_1px_2px_rgba(0,0,0,0.95)] hover:bg-black/60 hover:border-white/60 text-white'
+                  : 'hover:text-[#0071E3]'
+              }`}
             >
               Worker Portfolios
             </Link>
@@ -193,7 +205,11 @@ export default function Navbar() {
             {/* 5. Articles & Intelligence */}
             <Link 
               to="/blog" 
-              className={`transition-colors ${isTransparent ? 'hover:text-white' : 'hover:text-[#0071E3]'}`}
+              className={`transition-all ${
+                isTransparent
+                  ? 'px-3 py-1.5 rounded-full bg-black/40 border border-black/70 backdrop-blur-md shadow-[0_2px_10px_rgba(0,0,0,0.45)] [text-shadow:0_1px_2px_rgba(0,0,0,0.95)] hover:bg-black/60 hover:border-white/60 text-white'
+                  : 'hover:text-[#0071E3]'
+              }`}
             >
               Intelligence Briefs
             </Link>
@@ -203,7 +219,9 @@ export default function Navbar() {
           <div className="hidden sm:flex items-center gap-3">
             <button
               onClick={() => setIsModalOpen(true)}
-              className="bg-[#EB2F33] hover:bg-[#D62226] text-white text-xs font-semibold px-4.5 py-2.5 rounded-full shadow-xs hover:shadow-red-500/20 transition-all flex items-center gap-1.5 cursor-pointer apple-spring"
+              className={`bg-[#EB2F33] hover:bg-[#D62226] text-white text-xs font-semibold px-4.5 py-2.5 rounded-full shadow-xs hover:shadow-red-500/20 transition-all flex items-center gap-1.5 cursor-pointer apple-spring ${
+                isTransparent ? 'ring-1 ring-black/60 shadow-[0_2px_12px_rgba(0,0,0,0.45)]' : ''
+              }`}
             >
               <ShieldCheck className="w-4 h-4" />
               <span>Submit Demand Order</span>
@@ -214,8 +232,10 @@ export default function Navbar() {
           <div className="lg:hidden flex items-center">
             <button 
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className={`p-2 cursor-pointer transition-colors ${
-                isTransparent ? 'text-white hover:text-slate-200' : 'text-[#1D1D1F] hover:text-[#0071E3]'
+              className={`p-2 cursor-pointer transition-all rounded-xl ${
+                isTransparent
+                  ? 'bg-black/45 border border-black/65 backdrop-blur-md text-white shadow-md hover:bg-black/60'
+                  : 'text-[#1D1D1F] hover:text-[#0071E3]'
               }`}
               aria-label="Toggle Navigation Menu"
             >

@@ -7,6 +7,8 @@ import ScrollToTop from './components/ScrollToTop';
 import B2BLayout from './layouts/B2BLayout';
 import CandidateLayout from './layouts/CandidateLayout';
 import CandidatePortal from './pages/CandidatePortal/CandidatePortal';
+import WorkerGuides from './pages/CandidatePortal/WorkerGuides';
+import WorkerGuidePost from './pages/CandidatePortal/WorkerGuidePost';
 
 import Home from './pages/Home';
 import WorkerPortal from './pages/WorkerPortal';
@@ -61,6 +63,8 @@ export default function App() {
             {/* Standalone Worker-Side Candidate Portal (Isolated Layout & Mobile-First UX) */}
             <Route path="/candidate" element={<CandidateLayout />}>
               <Route index element={<CandidatePortal />} />
+              <Route path="guides" element={<WorkerGuides />} />
+              <Route path="guides/:slug" element={<WorkerGuidePost />} />
               <Route path="*" element={<Navigate to="/candidate" replace />} />
             </Route>
             <Route path="/worker-apply" element={<Navigate to="/candidate" replace />} />
