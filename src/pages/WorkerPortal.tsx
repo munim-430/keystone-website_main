@@ -15,10 +15,12 @@ import {
   Phone,
   Mail,
   HelpCircle,
-  AlertCircle
+  AlertCircle,
+  Play
 } from 'lucide-react';
 import WorkerCarousel, { WORKER_PROFILES, WorkerProfile } from '../components/WorkerCarousel';
 import DemandOrderModal from '../components/DemandOrderModal';
+import VideoDossierModal from '../components/VideoDossierModal';
 import { 
   BRAND_NAME, 
   RECRUITING_LICENSE, 
@@ -35,6 +37,19 @@ export default function WorkerPortal() {
   const [selectedTrade, setSelectedTrade] = useState('all');
   const [isDemandModalOpen, setIsDemandModalOpen] = useState(false);
   const [selectedCountry, setSelectedCountry] = useState('Romania');
+  const [selectedTrades, setSelectedTrades] = useState('');
+  const [selectedWorker, setSelectedWorker] = useState<WorkerProfile | null>(null);
+
+  const reserveWorker = (worker: WorkerProfile) => {
+    let c = 'Romania';
+    if (worker.corridor.includes('Poland')) c = 'Poland';
+    if (worker.corridor.includes('Italy')) c = 'Italy';
+    if (worker.corridor.includes('Saudi')) c = 'Saudi Arabia';
+    if (worker.corridor.includes('Malaysia')) c = 'Malaysia';
+    setSelectedCountry(c);
+    setSelectedTrades(`${worker.trade} (#${worker.candidateCode})`);
+    setIsDemandModalOpen(true);
+  };
 
   const filteredGridProfiles = WORKER_PROFILES.filter((worker) => {
     const matchesSearch = worker.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
@@ -182,20 +197,18 @@ export default function WorkerPortal() {
                   </div>
                 </div>
 
-                <div className="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between">
-                  <span className="text-[11px] text-slate-500 font-mono">
-                    BMET Smart Card Enrolled
-                  </span>
+                <div className="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between gap-2">
                   <button
-                    onClick={() => {
-                      let c = 'Romania';
-                      if (worker.corridor.includes('Poland')) c = 'Poland';
-                      if (worker.corridor.includes('Italy')) c = 'Italy';
-                      if (worker.corridor.includes('Saudi')) c = 'Saudi Arabia';
-                      if (worker.corridor.includes('Malaysia')) c = 'Malaysia';
-                      setSelectedCountry(c);
-                      setIsDemandModalOpen(true);
-                    }}
+                    type="button"
+                    onClick={() => setSelectedWorker(worker)}
+                    className="inline-flex items-center gap-1.5 text-[11px] text-[#03203D] hover:text-[#EB2F33] font-semibold transition-colors cursor-pointer"
+                  >
+                    <Play className="w-3.5 h-3.5 fill-current" />
+                    <span>Inspect Video</span>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => reserveWorker(worker)}
                     className="bg-[#EB2F33] hover:bg-[#D62226] text-white text-[11px] font-bold uppercase tracking-wider px-3.5 py-1.5 rounded shadow-2xs transition-all cursor-pointer"
                   >
                     Select Candidate
@@ -274,11 +287,18 @@ export default function WorkerPortal() {
         </div>
       </section>
 
+      <VideoDossierModal
+        worker={selectedWorker}
+        onClose={() => setSelectedWorker(null)}
+        onReserve={reserveWorker}
+      />
+
       {/* Demand Order Modal */}
       <DemandOrderModal
         isOpen={isDemandModalOpen}
         onClose={() => setIsDemandModalOpen(false)}
         defaultCountry={selectedCountry}
+        defaultTrades={selectedTrades}
       />
     </div>
   );

@@ -1,13 +1,10 @@
 import React, { useState } from 'react';
 import { 
   Play, 
-  CheckCircle2, 
   ShieldCheck, 
   FileText, 
-  Award, 
   ChevronLeft, 
   ChevronRight, 
-  X, 
   Clock, 
   Eye, 
   SlidersHorizontal,
@@ -15,10 +12,10 @@ import {
   Wrench,
   Truck,
   Cpu,
-  Zap,
-  HardHat
+  Zap
 } from 'lucide-react';
 import DemandOrderModal from './DemandOrderModal';
+import VideoDossierModal from './VideoDossierModal';
 
 export interface WorkerProfile {
   id: string;
@@ -209,6 +206,7 @@ export default function WorkerCarousel({ showHeader = true }: { showHeader?: boo
   const [selectedWorker, setSelectedWorker] = useState<WorkerProfile | null>(null);
   const [isDemandModalOpen, setIsDemandModalOpen] = useState(false);
   const [demandCountry, setDemandCountry] = useState('Romania');
+  const [demandTrades, setDemandTrades] = useState('');
   const [carouselIndex, setCarouselIndex] = useState(0);
 
   const categories = [
@@ -240,6 +238,7 @@ export default function WorkerCarousel({ showHeader = true }: { showHeader?: boo
     if (worker.corridor.includes('Malaysia')) country = 'Malaysia';
 
     setDemandCountry(country);
+    setDemandTrades(`${worker.trade} (#${worker.candidateCode})`);
     setIsDemandModalOpen(true);
   };
 
@@ -436,188 +435,20 @@ export default function WorkerCarousel({ showHeader = true }: { showHeader?: boo
         </div>
       </div>
 
-      {/* =========================================================================
-          INTERACTIVE APPLE MODAL SHEET VIDEO DOSSIER
-      ========================================================================== */}
-      {selectedWorker && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-xl animate-fade-in">
-          <div 
-            className="bg-white rounded-3xl max-w-4xl w-full overflow-hidden shadow-2xl border border-black/[0.08] text-slate-800 flex flex-col max-h-[90vh]"
-            onClick={(e) => e.stopPropagation()}
-          >
-            {/* Modal Header */}
-            <div className="bg-[#03203D] text-white px-6 py-4 flex items-center justify-between border-b border-white/10">
-              <div className="flex items-center gap-3">
-                <div className="w-8 h-8 rounded-full bg-[#EB2F33] flex items-center justify-center">
-                  <Play className="w-4 h-4 fill-white text-white ml-0.5" />
-                </div>
-                <div>
-                  <h3 className="font-bold text-sm tracking-wide">
-                    TECHNICAL TRADE TEST RECORDING · {selectedWorker.name.toUpperCase()}
-                  </h3>
-                  <p className="text-[11px] text-slate-300 font-mono">
-                    Dhanmondi HQ Bay 03 · Verified Radiographic Portfolio #{selectedWorker.candidateCode}
-                  </p>
-                </div>
-              </div>
-
-              <button
-                onClick={() => setSelectedWorker(null)}
-                className="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition-colors cursor-pointer"
-                aria-label="Close Modal"
-              >
-                <X className="w-4 h-4" />
-              </button>
-            </div>
-
-            {/* Modal Body */}
-            <div className="overflow-y-auto p-6 sm:p-8 space-y-6">
-              
-              {/* Simulated 16:9 Video Player Screen */}
-              <div className="relative aspect-video w-full rounded-2xl overflow-hidden bg-black shadow-inner border border-slate-800 flex items-center justify-center group">
-                <img
-                  src={selectedWorker.thumbnailUrl}
-                  alt={selectedWorker.trade}
-                  className="w-full h-full object-cover opacity-80"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent" />
-
-                {/* Clean Location Tag */}
-                <div className="absolute top-4 left-4 z-10 text-xs">
-                  <span className="liquid-glass-dark text-white px-3 py-1 rounded-full border border-white/20 font-medium">
-                    Dhaka Trade Testing Bay
-                  </span>
-                </div>
-
-                {/* Big Center Play Ring */}
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <div className="w-16 h-16 rounded-full bg-[#EB2F33]/90 text-white flex items-center justify-center shadow-2xl ring-4 ring-white/20 apple-spring">
-                    <Play className="w-8 h-8 fill-white text-white ml-1" />
-                  </div>
-                </div>
-
-                {/* Scrubber Bar */}
-                <div className="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-black via-black/80 to-transparent">
-                  <div className="w-full h-1.5 bg-white/30 rounded-full overflow-hidden mb-2">
-                    <div className="w-2/3 h-full bg-[#EB2F33] rounded-full"></div>
-                  </div>
-                  <div className="flex items-center justify-between text-xs font-mono text-white">
-                    <div className="flex items-center gap-3">
-                      <span className="text-[#EB2F33] font-bold">02:44</span>
-                      <span className="text-slate-400">/</span>
-                      <span className="text-slate-300">{selectedWorker.videoDuration}</span>
-                      <span className="bg-white/20 px-2 py-0.5 rounded-full text-[10px]">HD 1080p</span>
-                    </div>
-                    <div className="text-emerald-400 font-medium">
-                      Verified Grade A
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              {/* Verified Technical Dossier Metrics */}
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <div className="bg-[#F5F5F7] rounded-2xl p-5 border border-black/[0.04]">
-                  <h4 className="text-xs font-bold text-[#03203D] uppercase tracking-wider font-mono mb-3 flex items-center gap-2">
-                    <Award className="w-4 h-4 text-[#03203D]" />
-                    <span>Technical Evaluation Scores</span>
-                  </h4>
-                  <ul className="space-y-2 text-xs font-mono">
-                    <li className="flex justify-between pb-1.5 border-b border-black/[0.04]">
-                      <span className="text-slate-500">Overall Trade Score:</span>
-                      <span className="font-bold text-emerald-600">{selectedWorker.tradeTestScore}% (Class 1)</span>
-                    </li>
-                    {selectedWorker.testDetails.weldQuality && (
-                      <li className="flex justify-between pb-1.5 border-b border-black/[0.04]">
-                        <span className="text-slate-500">Weld Inspection:</span>
-                        <span className="font-bold text-[#03203D]">{selectedWorker.testDetails.weldQuality}</span>
-                      </li>
-                    )}
-                    {selectedWorker.testDetails.tolerance && (
-                      <li className="flex justify-between pb-1.5 border-b border-black/[0.04]">
-                        <span className="text-slate-500">Machining Tolerance:</span>
-                        <span className="font-bold text-[#03203D]">{selectedWorker.testDetails.tolerance}</span>
-                      </li>
-                    )}
-                    <li className="flex justify-between pb-1.5 border-b border-black/[0.04]">
-                      <span className="text-slate-500">Safety Compliance:</span>
-                      <span className="font-bold text-slate-800">{selectedWorker.testDetails.safetyCompliance}</span>
-                    </li>
-                    <li className="flex justify-between">
-                      <span className="text-slate-500">Language Command:</span>
-                      <span className="font-bold text-blue-700">{selectedWorker.testDetails.englishLevel}</span>
-                    </li>
-                  </ul>
-                </div>
-
-                <div className="bg-[#F5F5F7] rounded-2xl p-5 border border-black/[0.04]">
-                  <h4 className="text-xs font-bold text-[#03203D] uppercase tracking-wider font-mono mb-3 flex items-center gap-2">
-                    <ShieldCheck className="w-4 h-4 text-[#EB2F33]" />
-                    <span>Regulatory & Immigration Readiness</span>
-                  </h4>
-                  <ul className="space-y-2 text-xs font-mono">
-                    <li className="flex justify-between pb-1.5 border-b border-black/[0.04]">
-                      <span className="text-slate-500">BMET Clearance:</span>
-                      <span className="font-bold text-emerald-700">{selectedWorker.testDetails.bmetStatus}</span>
-                    </li>
-                    <li className="flex justify-between pb-1.5 border-b border-black/[0.04]">
-                      <span className="text-slate-500">Medical Fitness:</span>
-                      <span className="font-bold text-[#03203D]">{selectedWorker.testDetails.gamcaMedical}</span>
-                    </li>
-                    <li className="flex justify-between pb-1.5 border-b border-black/[0.04]">
-                      <span className="text-slate-500">Passport Status:</span>
-                      <span className="font-bold text-slate-800">Valid to {selectedWorker.testDetails.passportValidity}</span>
-                    </li>
-                    <li className="flex justify-between">
-                      <span className="text-slate-500">Employer Principle:</span>
-                      <span className="font-bold text-emerald-700">100% Statutory Clearance</span>
-                    </li>
-                  </ul>
-                </div>
-              </div>
-
-              {/* Summary Description */}
-              <div className="p-4 rounded-2xl bg-blue-50/60 border border-blue-200 text-xs text-slate-700 leading-relaxed font-sans">
-                <span className="font-bold text-[#03203D]">Chief Technical Officer Assessment: </span>
-                {selectedWorker.summary}
-              </div>
-            </div>
-
-            {/* Modal Footer */}
-            <div className="px-6 sm:px-8 py-4 bg-[#F5F5F7] border-t border-black/[0.06] flex flex-wrap items-center justify-between gap-3">
-              <div className="text-xs font-mono text-slate-500">
-                <span>Dossier #{selectedWorker.candidateCode} · Available for immediate consular filing</span>
-              </div>
-              <div className="flex items-center gap-3">
-                <button
-                  type="button"
-                  onClick={() => setSelectedWorker(null)}
-                  className="px-5 py-2.5 rounded-full text-xs font-semibold text-slate-600 hover:bg-slate-200 transition-colors"
-                >
-                  Close Preview
-                </button>
-                <button
-                  type="button"
-                  onClick={() => {
-                    handleReserveWorker(selectedWorker);
-                    setSelectedWorker(null);
-                  }}
-                  className="bg-[#EB2F33] hover:bg-[#D62226] text-white text-xs font-semibold uppercase tracking-wider px-6 py-2.5 rounded-full shadow-md transition-all flex items-center gap-2 cursor-pointer apple-spring"
-                >
-                  <ShieldCheck className="w-4 h-4" />
-                  <span>Reserve Candidate for Demand Quota</span>
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
-      )}
+      {/* Interactive Multi-Tab Video & NDT Inspection Modal */}
+      <VideoDossierModal
+        worker={selectedWorker}
+        onClose={() => setSelectedWorker(null)}
+        onReserve={handleReserveWorker}
+      />
 
       {/* Demand Order Modal */}
       <DemandOrderModal
         isOpen={isDemandModalOpen}
         onClose={() => setIsDemandModalOpen(false)}
         defaultCountry={demandCountry}
+        defaultTrades={demandTrades}
+        defaultHeadcount="10-25 workers"
       />
     </section>
   );

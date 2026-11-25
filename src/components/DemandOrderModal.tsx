@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { X, Send, ShieldCheck, CheckCircle2 } from 'lucide-react';
 import { WHATSAPP_NUMBER } from '../constants';
 
@@ -6,17 +6,33 @@ interface DemandOrderModalProps {
   isOpen: boolean;
   onClose: () => void;
   defaultCountry?: string;
+  defaultTrades?: string;
+  defaultHeadcount?: string;
 }
 
-export default function DemandOrderModal({ isOpen, onClose, defaultCountry = 'Romania' }: DemandOrderModalProps) {
+export default function DemandOrderModal({
+  isOpen,
+  onClose,
+  defaultCountry = 'Romania',
+  defaultTrades = '',
+  defaultHeadcount = '25-50 workers'
+}: DemandOrderModalProps) {
   const [companyName, setCompanyName] = useState('');
   const [country, setCountry] = useState(defaultCountry);
-  const [trades, setTrades] = useState('');
-  const [headcount, setHeadcount] = useState('25-50 workers');
+  const [trades, setTrades] = useState(defaultTrades);
+  const [headcount, setHeadcount] = useState(defaultHeadcount);
   const [contactName, setContactName] = useState('');
   const [email, setEmail] = useState('');
   const [phone, setPhone] = useState('');
   const [submitted, setSubmitted] = useState(false);
+
+  useEffect(() => {
+    if (isOpen) {
+      setCountry(defaultCountry);
+      if (defaultTrades) setTrades(defaultTrades);
+      if (defaultHeadcount) setHeadcount(defaultHeadcount);
+    }
+  }, [isOpen, defaultCountry, defaultTrades, defaultHeadcount]);
 
   if (!isOpen) return null;
 

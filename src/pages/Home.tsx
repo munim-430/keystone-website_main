@@ -40,14 +40,22 @@ import DemandOrderModal from '../components/DemandOrderModal';
 import WorkerCarousel from '../components/WorkerCarousel';
 import PartnerLogoTicker from '../components/PartnerLogoTicker';
 import PartnerTestimonials from '../components/PartnerTestimonials';
+import QuotaCalculator from '../components/QuotaCalculator';
+import FacilityBlueprint from '../components/FacilityBlueprint';
+import DueDiligenceModal from '../components/DueDiligenceModal';
 import { ARTICLES } from '../data/articles';
 
 export default function Home() {
   const [modalOpen, setModalOpen] = useState(false);
+  const [dueDiligenceOpen, setDueDiligenceOpen] = useState(false);
   const [selectedCorridor, setSelectedCorridor] = useState<string>('Romania');
+  const [demandTrades, setDemandTrades] = useState<string>('');
+  const [demandHeadcount, setDemandHeadcount] = useState<string>('25-50 workers');
 
-  const openDemandModal = (country = 'Romania') => {
+  const openDemandModal = (country = 'Romania', trades = '', headcount = '25-50 workers') => {
     setSelectedCorridor(country);
+    setDemandTrades(trades);
+    setDemandHeadcount(headcount);
     setModalOpen(true);
   };
 
@@ -318,6 +326,11 @@ export default function Home() {
           </div>
         </div>
       </section>
+
+      {/* =========================================================================
+          SECTION 03.2: ENTERPRISE QUOTA & MOBILIZATION VELOCITY CALCULATOR
+      ========================================================================== */}
+      <QuotaCalculator onLockQuota={(country, trades, headcountRange) => openDemandModal(country, trades, headcountRange)} />
 
       {/* =========================================================================
           SECTION 03.5: WORKER VIDEO PORTFOLIOS CAROUSEL (Apple TV Style Cards)
@@ -674,11 +687,11 @@ export default function Home() {
               </p>
               <div className="pt-2">
                 <button
-                  onClick={() => openDemandModal('Romania')}
+                  onClick={() => setDueDiligenceOpen(true)}
                   className="bg-white hover:bg-slate-50 border border-black/[0.08] text-[#03203D] font-semibold text-xs px-6 py-3.5 rounded-full transition-all flex items-center gap-2 cursor-pointer shadow-xs apple-spring"
                 >
                   <Scale className="w-4 h-4 text-[#03203D]" />
-                  <span>Request Corporate Compliance Dossier</span>
+                  <span>Open Board Compliance Dossier (PDF)</span>
                 </button>
               </div>
             </div>
@@ -686,7 +699,7 @@ export default function Home() {
             <div className="lg:col-span-7 grid sm:grid-cols-2 gap-5">
               <div className="apple-card bg-white border border-black/[0.06] p-7 rounded-3xl shadow-xs">
                 <ShieldCheck className="w-7 h-7 text-[#03203D] mb-3" />
-                <h3 className="font-bold text-[#1D1D1F] text-base mb-2">BMET Recruiting License RL-XXXX</h3>
+                <h3 className="font-bold text-[#1D1D1F] text-base mb-2">BMET Recruiting License {RECRUITING_LICENSE}</h3>
                 <p className="text-xs text-slate-600 leading-relaxed">
                   Full government authorization under the Bangladesh Emigration Ordinance. Direct biometric clearance and BMET Smart Card verification.
                 </p>
@@ -696,13 +709,13 @@ export default function Home() {
                 <Scale className="w-7 h-7 text-emerald-600 mb-3" />
                 <h3 className="font-bold text-[#1D1D1F] text-base mb-2">Statutory Ethical Standards</h3>
                 <p className="text-xs text-slate-600 leading-relaxed">
-                  full compliance with statutory labor standards. Strict adherence to international fair labor standards preventing regulatory liability.
+                  Full compliance with statutory labor standards. Strict adherence to international fair labor standards preventing regulatory liability.
                 </p>
               </div>
 
               <div className="apple-card bg-white border border-black/[0.06] p-7 rounded-3xl shadow-xs">
                 <Award className="w-7 h-7 text-[#EB2F33] mb-3" />
-                <h3 className="font-bold text-[#1D1D1F] text-base mb-2">90-Day Free Replacement</h3>
+                <h3 className="font-bold text-[#1D1D1F] text-base mb-2">90-Day Replacement Warranty</h3>
                 <p className="text-xs text-slate-600 leading-relaxed">
                   Contractual replacement guarantee if any mobilized candidate fails trade competency or medical standards during probation.
                 </p>
@@ -779,6 +792,12 @@ export default function Home() {
               </div>
             </div>
           </div>
+
+          <FacilityBlueprint
+            onBookRemoteSession={() =>
+              openDemandModal('Romania', 'Live Remote Bay Invigilation Session', '25-50 workers')
+            }
+          />
         </div>
       </section>
 
@@ -834,6 +853,14 @@ export default function Home() {
         isOpen={modalOpen} 
         onClose={() => setModalOpen(false)} 
         defaultCountry={selectedCorridor} 
+        defaultTrades={demandTrades}
+        defaultHeadcount={demandHeadcount}
+      />
+
+      {/* Board Compliance Dossier Modal */}
+      <DueDiligenceModal
+        isOpen={dueDiligenceOpen}
+        onClose={() => setDueDiligenceOpen(false)}
       />
     </div>
   );

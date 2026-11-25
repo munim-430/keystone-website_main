@@ -1,18 +1,18 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Building2, ShieldCheck, Mail, Phone, MapPin, ExternalLink } from 'lucide-react';
+import { Mail, Phone, MapPin, FileCheck2 } from 'lucide-react';
 import { 
   BRAND_NAME, 
-  BRAND_TAGLINE, 
-  BRAND_DOMAIN, 
   B2B_EMAIL, 
   PHONE_DISPLAY, 
   OFFICE_ADDRESS, 
   RECRUITING_LICENSE, 
   BMET_CLEARANCE 
 } from '../constants';
+import DueDiligenceModal from './DueDiligenceModal';
 
 export default function Footer() {
+  const [dueDiligenceOpen, setDueDiligenceOpen] = useState(false);
   return (
     <footer className="bg-[#011427] text-slate-400 text-sm border-t border-[#639CC5]/20 pt-16 pb-12 px-4 font-sans">
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-10 pb-12 border-b border-[#639CC5]/15">
@@ -89,7 +89,14 @@ export default function Footer() {
             Candidate Portal (কারিগরি প্রার্থী পোর্টাল)
           </Link>
           <span>•</span>
-          <span className="text-slate-400">Statutory Compliance Framework</span>
+          <button
+            type="button"
+            onClick={() => setDueDiligenceOpen(true)}
+            className="inline-flex items-center gap-1.5 text-slate-300 hover:text-white transition-colors font-medium cursor-pointer"
+          >
+            <FileCheck2 className="w-3.5 h-3.5 text-[#639CC5]" />
+            <span>Board Compliance Dossier (PDF)</span>
+          </button>
           <span>•</span>
           <span className="text-slate-400">100% Auditable Dossiers</span>
         </div>
@@ -101,6 +108,11 @@ export default function Footer() {
         <a href="https://keystoneacademy.bd" target="_blank" rel="noreferrer" className="text-[#639CC5] hover:underline ml-1">Keystone Academy (Higher Education)</a> · 
         <a href="https://kstravels.bd" target="_blank" rel="noreferrer" className="text-[#639CC5] hover:underline ml-1">KS Travels (Logistics & Tours)</a>.
       </div>
+
+      <DueDiligenceModal
+        isOpen={dueDiligenceOpen}
+        onClose={() => setDueDiligenceOpen(false)}
+      />
     </footer>
   );
 }
