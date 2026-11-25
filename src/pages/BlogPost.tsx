@@ -40,7 +40,7 @@ export default function BlogPost() {
   return (
     <div className="min-h-screen bg-white text-[#03203D] font-sans selection:bg-red-100 selection:text-[#EB2F33]">
       <Helmet>
-        <title>{article.title} — Keystone Overseas Intelligence</title>
+        <title>{`${article.title} — Keystone Overseas Intelligence`}</title>
         <meta name="description" content={article.excerpt} />
         <link rel="canonical" href={`https://www.keystoneoverseasbd.com/blog/${article.slug}`} />
         <script type="application/ld+json">
@@ -65,7 +65,7 @@ export default function BlogPost() {
               "name": BRAND_NAME,
               "logo": {
                 "@type": "ImageObject",
-                "url": "https://www.keystoneoverseasbd.com/logo.png"
+                "url": "https://www.keystoneoverseasbd.com/logo.svg"
               }
             }
           })}

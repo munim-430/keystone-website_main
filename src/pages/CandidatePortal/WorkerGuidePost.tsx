@@ -59,7 +59,7 @@ export default function WorkerGuidePost() {
   return (
     <article className="max-w-3xl mx-auto space-y-6">
       <Helmet>
-        <title>{title} — Keystone Overseas (RL-1840)</title>
+        <title>{`${title} — Keystone Overseas (RL-1840)`}</title>
         <meta name="description" content={excerpt} />
         <meta name="robots" content="index, follow" />
         <link rel="canonical" href={canonicalUrl} />

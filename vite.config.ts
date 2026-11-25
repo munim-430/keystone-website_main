@@ -1,9 +1,9 @@
 import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
 import path from 'path';
-import { defineConfig, loadEnv } from 'vite';
+import {defineConfig, loadEnv} from 'vite';
 
-export default defineConfig(({ mode }) => {
+export default defineConfig(({mode, isSsrBuild}) => {
   const env = loadEnv(mode, '.', '');
   return {
     plugins: [react(), tailwindcss()],
@@ -15,17 +15,22 @@ export default defineConfig(({ mode }) => {
         '@': path.resolve(__dirname, '.'),
       },
     },
-    build: {
-      rollupOptions: {
-        output: {
-          manualChunks: {
-            'react-vendor': ['react', 'react-dom', 'react-router-dom', 'react-helmet-async'],
-            'motion-vendor': ['motion'],
-            'icons-vendor': ['lucide-react'],
+    ssr: {
+      noExternal: ['react-helmet-async', 'motion', 'lucide-react'],
+    },
+    build: isSsrBuild
+      ? {}
+      : {
+          rollupOptions: {
+            output: {
+              manualChunks: {
+                'react-vendor': ['react', 'react-dom', 'react-router-dom', 'react-helmet-async'],
+                'motion-vendor': ['motion'],
+                'icons-vendor': ['lucide-react'],
+              },
+            },
           },
         },
-      },
-    },
     server: {
       // HMR is disabled in AI Studio via DISABLE_HMR env var.
       // Do not modify—file watching is disabled to prevent flickering during agent edits.

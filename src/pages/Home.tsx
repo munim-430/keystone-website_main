@@ -298,7 +298,7 @@ export default function Home() {
             "@type": "EmploymentAgency",
             "name": BRAND_NAME,
             "url": "https://www.keystoneoverseasbd.com",
-            "logo": "https://www.keystoneoverseasbd.com/logo.png",
+            "logo": "https://www.keystoneoverseasbd.com/logo.svg",
             "description": "Licensed B2B cross-border manpower recruitment agency supplying certified skilled labor from Bangladesh to Europe and GCC.",
             "address": {
               "@type": "PostalAddress",

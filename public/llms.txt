@@ -1,40 +1,38 @@
-# Keystone Overseas (RL-1840) — B2B Sovereign Manpower Recruitment Agency
+# Keystone Overseas (RL-1840) — Sovereign B2B Manpower Agency & Dhanmondi Technical Testing Hub
 
-> Government-licensed Bangladeshi B2B workforce deployment enterprise headquartered in Sobhanbag, Dhanmondi, Dhaka (1207), Bangladesh.
-> Supplying trade-tested, video-verified industrial, civil, MEP, CNC, and logistics personnel to European Union and GCC contractors under strict statutory and RBA 7.0 compliance.
+> Government-licensed Bangladeshi B2B workforce deployment enterprise headquartered in Sobhanbag, Dhanmondi, Dhaka 1207, Bangladesh.
+> Supplying EN ISO 9606-1 and BTEB certified tradespeople (6G welders, CNC machinists, civil crews, MEP technicians, and reach-truck/logistics operators) to European Union and GCC contractors under BMET and RBA 7.0 compliance.
 
-## Organization Profile
+- Full Machine-Readable Compendium: [llms-full.txt](https://www.keystoneoverseasbd.com/llms-full.txt)
+- Recruiting License: **RL-1840** (Ministry of Expatriates' Welfare & Overseas Employment, Bangladesh)
+- Regulatory Integration: Bureau of Manpower, Employment and Training (BMET) & BOESL
+- Headquarters & Testing Bays: 4th Floor, House 5/4, Sobhanbag, Road No. 16, Dhanmondi, Dhaka 1207, Bangladesh
+- B2B Procurement Desk: b2b@keystoneoverseasbd.com | compliance@keystoneoverseasbd.com | +880 1941 646278
 
-- **Legal Entity**: Keystone Overseas
-- **Recruiting License**: RL-1840 (Approved by Ministry of Expatriates' Welfare & Overseas Employment, Bangladesh)
-- **Immigration Integration**: Bureau of Manpower, Employment and Training (BMET) & BOESL Integrated
-- **Compliance Frameworks**: RBA 7.0, EU CSDDD, German LkSG, Malaysian Employment Act 1955 Section 60K
-- **Headquarters & Testing Bays**: 4th Floor, House 5/4, Sobhanbag, Road No. 16, Dhanmondi, Dhaka 1207, Bangladesh
-- **Official Hotline / WhatsApp**: +880 1941 646278
-- **B2B Procurement Desk**: b2b@keystoneoverseasbd.com
-- **Compliance & Audit Desk**: compliance@keystoneoverseasbd.com
-- **Website**: https://www.keystoneoverseasbd.com
+## B2B Employer Corridors
 
-## Active Bilateral Manpower Corridors
+- [B2B Portal Overview & Mobilization Calculator](https://www.keystoneoverseasbd.com/): Interactive quota/SLA modeler, compliance dossier, and Dhanmondi facility CAD tour.
+- [Romania (IGI Aviz de Muncă Corridor)](https://www.keystoneoverseasbd.com/romania): Construction, 6G welding, formwork, and logistics cohorts under OG 25/2014 (45–60 day mobilization SLA).
+- [Poland (Voivodeship Type A Corridor)](https://www.keystoneoverseasbd.com/poland): Automotive, CNC machining, structural fabrication, and 3PL warehousing crews.
+- [Italy (Decreto Flussi Corridor)](https://www.keystoneoverseasbd.com/italy): SUI Nulla Osta construction, commercial transport, and greenhouse agricultural personnel.
+- [Saudi Arabia (Vision 2030 / Qiwa Corridor)](https://www.keystoneoverseasbd.com/saudi-arabia): High-volume MEP, switchgear, heavy crane, and civil crews integrated with Qiwa & Musaned.
+- [Malaysia (KESUMA / JTKSM Act Sec 60K Corridor)](https://www.keystoneoverseasbd.com/malaysia): Electronics assembly, CNC, manufacturing, and plantation workers audited for Act 150 passport autonomy & RBA 7.0.
 
-1. **Romania (EU)**: IGI Aviz de Muncă work permit quotas, Embassy Type D/AM visa pipelines, 45–60 day mobilization SLA.
-2. **Poland (EU Schengen)**: Voivodeship Type A industrial manufacturing, TIG/MIG welding, and automated warehousing personnel.
-3. **Italy (EU Schengen)**: Decreto Flussi Nulla Osta allocations across construction, logistics, and agribusiness.
-4. **Saudi Arabia (GCC)**: Vision 2030 infrastructure batches integrated with Qiwa, Musaned, and GAMCA Wafid screening.
-5. **Malaysia (ASEAN)**: KESUMA quotas and FWCMS Calling Visa processing audited for JTKSM Act Section 60K & 446 compliance.
+## Technical Trade Evidence & Regulatory Briefings
 
-## Technical Trade Testing Facility (Dhanmondi Bays 01–05)
+- [Worker Video Portfolios Archive](https://www.keystoneoverseasbd.com/worker-portal): Unedited HD practical trade test recordings and NDT X-ray scorecards.
+- [B2B Regulatory & Technical Intelligence](https://www.keystoneoverseasbd.com/blog): Detailed whitepapers on EU quotas, Dhanmondi Bay 03 radiography, and CSDDD/LkSG supply-chain governance.
+  - [2025/2026 European Quota & IGI Work Permit Fast-Track Guide](https://www.keystoneoverseasbd.com/blog/european-quota-igi-work-permit-fast-track-guide)
+  - [Inside Dhanmondi Bay 03: ISO 9606-1 & AWS D1.1 Radiographic Welding Standard](https://www.keystoneoverseasbd.com/blog/dhanmondi-bay-03-iso-9606-radiographic-welding-standard)
+  - [Statutory Compliance Standard for European General Contractors](https://www.keystoneoverseasbd.com/blog/statutory-compliance-standard-rba-compliance)
 
-- **Bay 01–02 (Welding & NDT)**: EN ISO 9606-1 / AWS D1.1 3G/4G/6G SMAW, TIG, and MIG assessment with radiographic and 180-degree root bend inspection.
-- **Bay 03 (CNC Precision)**: Mazak CNC Lathe & Haas VF-2SS machining center with Mitutoyo digital CMM calibration.
-- **Bay 04 (Industrial MEP & HVAC)**: Schneider Electric 400V switchgear, Siemens PLC motor control walls, and LOTO protocol testing.
-- **Bay 05 (Cranes & Intralogistics)**: Potain/Liebherr load-moment simulators and Jungheinrich reach-truck tracks.
+## Skilled Worker Portal & Field Guides (Bangla / English)
 
-## URLs
-
-- Main B2B Portal: https://www.keystoneoverseasbd.com/
-- Worker Video Archive: https://www.keystoneoverseasbd.com/worker-portal
-- Candidate Registration (Bangla/English): https://www.keystoneoverseasbd.com/candidate
-- Intelligence Briefs: https://www.keystoneoverseasbd.com/blog
-- Privacy Policy: https://www.keystoneoverseasbd.com/privacy
-- Terms of B2B Service: https://www.keystoneoverseasbd.com/terms
+- [Dhanmondi Candidate Registration & Bay Booking](/candidate) (Interactive portal): `https://www.keystoneoverseasbd.com/candidate`
+- [Bangla & English Worker Guides Hub](https://www.keystoneoverseasbd.com/candidate/guides): Direct practical preparation guides without intermediaries.
+  - [Dhanmondi Trade Test Morning Experience](https://www.keystoneoverseasbd.com/candidate/guides/dhanmondi-trade-test-real-experience)
+  - [3 Mistakes That Fail 6G Pipe Welds in X-Ray](https://www.keystoneoverseasbd.com/candidate/guides/6g-welding-xray-mistakes-to-avoid)
+  - [BMET Smart Card, Medical & Passport Roadmap](https://www.keystoneoverseasbd.com/candidate/guides/bmet-smart-card-passport-medical-guide)
+  - [Romania vs. Poland Shift & Cold Weather Reality](https://www.keystoneoverseasbd.com/candidate/guides/romania-vs-poland-work-life-comparison)
+  - [Saudi Qiwa & Malaysia Contract Verification](https://www.keystoneoverseasbd.com/candidate/guides/saudi-qiwa-malaysia-jtks-document-rights)
+  - [Pre-Flight Bag Packing & Day 1 Airport Guide](https://www.keystoneoverseasbd.com/candidate/guides/first-flight-packing-and-day-one-checklist)
