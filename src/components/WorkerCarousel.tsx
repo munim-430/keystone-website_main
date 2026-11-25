@@ -317,6 +317,8 @@ export default function WorkerCarousel({ showHeader = true }: { showHeader?: boo
                 <img
                   src={worker.thumbnailUrl}
                   alt={worker.trade}
+                  width="900"
+                  height="502"
                   className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 opacity-90 group-hover:opacity-100"
                   loading="lazy"
                 />

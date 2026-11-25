@@ -95,6 +95,8 @@ export default function PartnerTestimonials() {
                     <img 
                       src={t.logo} 
                       alt={t.company} 
+                      width="85"
+                      height="24"
                       className="h-6 w-auto max-w-[85px] object-contain opacity-85 group-hover:opacity-100 transition-opacity" 
                     />
                   ) : (

@@ -73,6 +73,8 @@ export default function Navbar() {
             <img 
               src="/logo.svg" 
               alt="Keystone Overseas Official Logo" 
+              width="1374"
+              height="588"
               className="h-9 sm:h-11 w-auto object-contain transition-transform group-hover:scale-102"
             />
             <div className={`hidden xl:block pl-2.5 border-l transition-colors ${

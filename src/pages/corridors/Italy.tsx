@@ -114,7 +114,7 @@ export default function Italy() {
   return (
     <div className="min-h-screen bg-white text-[#03203D] font-sans selection:bg-red-100 selection:text-[#EB2F33]">
       <Helmet>
-        <title>Hire Bangladeshi Workers for Italy | Licensed Manpower Recruitment Bangladesh</title>
+        <title>Italy Decreto Flussi Staffing — Keystone (RL-1840)</title>
         <meta 
           name="description" 
           content="Official Italian bilateral workforce partner in Bangladesh. Mobilizing agricultural, transport, and hospitality personnel under Decreto Flussi Nulla Osta government quotas." 

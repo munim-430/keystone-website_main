@@ -113,7 +113,7 @@ export default function Poland() {
   return (
     <div className="min-h-screen bg-white text-[#03203D] font-sans selection:bg-red-100 selection:text-[#EB2F33]">
       <Helmet>
-        <title>Hire Bangladeshi Workers for Poland | Licensed Manpower Supply Bangladesh</title>
+        <title>Poland Skilled Workforce Supply — Keystone (RL-1840)</title>
         <meta 
           name="description" 
           content="Authorized Polish workforce recruitment agency in Bangladesh. Sourcing skilled factory operators, warehouse staff, and CNC technicians with Voivodeship Type A work permits." 

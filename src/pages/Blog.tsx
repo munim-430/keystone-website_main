@@ -41,7 +41,7 @@ export default function Blog() {
   return (
     <div className="min-h-screen bg-white text-[#03203D] font-sans selection:bg-red-100 selection:text-[#EB2F33]">
       <Helmet>
-        <title>Corridor Intelligence & Workforce Compliance Articles — Keystone Overseas</title>
+        <title>Corridor & Compliance Briefs | Keystone (RL-1840)</title>
         <meta 
           name="description" 
           content="Authoritative legal guides, technical trade-testing protocols, and European cross-border labor compliance whitepapers from Keystone Overseas." 
@@ -52,7 +52,7 @@ export default function Blog() {
       {/* Hero Header */}
       <section className="bg-[#03203D] text-white py-16 md:py-20 border-b border-white/10 relative overflow-hidden">
         <div className="absolute inset-0 opacity-15 mix-blend-overlay">
-          <img src="/hero-bangladeshi-workers-europe.jpg" alt="European project site" className="w-full h-full object-cover" />
+          <img src="/hero-bangladeshi-workers-europe.webp" alt="European project site" width="1376" height="768" className="w-full h-full object-cover" />
         </div>
         <div className="absolute inset-0 bg-gradient-to-r from-[#03203D] via-[#03203D]/95 to-[#03203D]/80" />
 
@@ -134,6 +134,8 @@ export default function Blog() {
                       <img
                         src={article.coverImage}
                         alt={article.title}
+                        width="900"
+                        height="506"
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                         loading="lazy"
                       />

@@ -115,7 +115,7 @@ export default function Romania() {
   return (
     <div className="min-h-screen bg-white text-[#03203D] font-sans selection:bg-red-100 selection:text-[#EB2F33]">
       <Helmet>
-        <title>Hire Bangladeshi Workers for Romania | Licensed Manpower Agency Bangladesh</title>
+        <title>Romania Manpower Recruitment — Keystone (RL-1840)</title>
         <meta 
           name="description" 
           content="Institutional B2B manpower agency in Bangladesh for Romanian employers. Recruit certified construction workers, welders, and logistics staff with IGI work permit clearance in 45 days." 

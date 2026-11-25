@@ -40,7 +40,11 @@ export default function BlogPost() {
   return (
     <div className="min-h-screen bg-white text-[#03203D] font-sans selection:bg-red-100 selection:text-[#EB2F33]">
       <Helmet>
-        <title>{`${article.title} — Keystone Overseas Intelligence`}</title>
+        <title>
+          {article.title.length > 46
+            ? `${article.title.slice(0, 45).trimEnd()} | Keystone`
+            : `${article.title} | Keystone`}
+        </title>
         <meta name="description" content={article.excerpt} />
         <link rel="canonical" href={`https://www.keystoneoverseasbd.com/blog/${article.slug}`} />
         <script type="application/ld+json">
@@ -136,6 +140,8 @@ export default function BlogPost() {
           <img
             src={article.coverImage}
             alt={article.title}
+            width="1200"
+            height="675"
             className="w-full h-full object-cover"
           />
         </div>

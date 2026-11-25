@@ -23,6 +23,8 @@ export default function Footer() {
             <img 
               src="/logo.svg" 
               alt="Keystone Overseas" 
+              width="1374"
+              height="588"
               className="h-11 w-auto object-contain transition-transform group-hover:scale-102"
             />
           </Link>
@@ -37,7 +39,7 @@ export default function Footer() {
 
         {/* Dedicated European & GCC Corridors */}
         <div>
-          <h4 className="text-xs font-bold text-white uppercase tracking-wider font-mono mb-4">European & GCC Corridors</h4>
+          <p className="text-xs font-bold text-white uppercase tracking-wider font-mono mb-4">European & GCC Corridors</p>
           <ul className="space-y-2.5 text-xs">
             <li><Link to="/romania" className="hover:text-white transition-colors">🇷🇴 Romania (IGI Aviz de Muncă)</Link></li>
             <li><Link to="/poland" className="hover:text-white transition-colors">🇵🇱 Poland (Voivodeship Type A)</Link></li>
@@ -49,7 +51,7 @@ export default function Footer() {
 
         {/* Industrial Trade Matrices */}
         <div>
-          <h4 className="text-xs font-bold text-white uppercase tracking-wider font-mono mb-4">Certified Trade Sectors</h4>
+          <p className="text-xs font-bold text-white uppercase tracking-wider font-mono mb-4">Certified Trade Sectors</p>
           <ul className="space-y-2.5 text-xs">
             <li><a href="/#trades" className="hover:text-white transition-colors">3G/4G/6G Certified Welders</a></li>
             <li><a href="/#trades" className="hover:text-white transition-colors">CNC Machinists & Lathe Techs</a></li>
@@ -62,7 +64,7 @@ export default function Footer() {
 
         {/* Headquarters & Procurement Desk */}
         <div>
-          <h4 className="text-xs font-bold text-white uppercase tracking-wider font-mono mb-4">Dhaka Headquarters</h4>
+          <p className="text-xs font-bold text-white uppercase tracking-wider font-mono mb-4">Dhaka Headquarters</p>
           <div className="space-y-3 text-xs">
             <div className="flex items-start gap-2">
               <MapPin className="w-4 h-4 text-[#639CC5] shrink-0 mt-0.5" />
@@ -88,6 +90,10 @@ export default function Footer() {
         <div className="flex items-center gap-4 sm:gap-6 flex-wrap">
           <Link to="/candidate" className="text-[#639CC5] hover:text-white transition-colors font-medium">
             Candidate Portal (কারিগরি প্রার্থী পোর্টাল)
+          </Link>
+          <span>•</span>
+          <Link to="/success-stories" className="text-slate-400 hover:text-white transition-colors">
+            Success Stories
           </Link>
           <span>•</span>
           <Link to="/privacy" className="text-slate-400 hover:text-white transition-colors">

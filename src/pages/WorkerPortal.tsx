@@ -63,7 +63,7 @@ export default function WorkerPortal() {
   return (
     <div className="min-h-screen bg-white text-[#03203D] font-sans selection:bg-red-100 selection:text-[#EB2F33]">
       <Helmet>
-        <title>Worker Portal & Trade Test Video Archive — Keystone Overseas</title>
+        <title>Trade Test Video Portfolios | Keystone (RL-1840)</title>
         <meta 
           name="description" 
           content="Explore verified YouTube-style trade testing video portfolios of certified Bangladeshi welders, CNC machinists, heavy equipment operators, and logistics crews for European and GCC employers." 
@@ -75,8 +75,10 @@ export default function WorkerPortal() {
       <section className="relative bg-[#03203D] text-white py-16 md:py-24 overflow-hidden border-b border-[#03203D]">
         <div className="absolute inset-0 opacity-20 mix-blend-overlay">
           <img 
-            src="/hero-bangladeshi-workers-europe.jpg" 
+            src="/hero-bangladeshi-workers-europe.webp" 
             alt="Bangladeshi skilled workforce deployed across European infrastructure" 
+            width="1376"
+            height="768"
             className="w-full h-full object-cover"
           />
         </div>
@@ -237,17 +239,17 @@ export default function WorkerPortal() {
               </p>
               <div className="grid sm:grid-cols-2 gap-4 pt-2">
                 <div className="p-4 bg-white rounded-xl border border-slate-200 shadow-2xs">
-                  <h4 className="text-xs font-bold text-[#03203D] uppercase font-mono mb-1">
+                  <h3 className="text-xs font-bold text-[#03203D] uppercase font-mono mb-1">
                     ISO & EN 9606-1 Welding Bays
-                  </h4>
+                  </h3>
                   <p className="text-xs text-slate-600">
                     Equipped with Lincoln Electric and Miller stations for 3G/4G/6G SMAW, GTAW (TIG), and GMAW (MIG) radiographic testing.
                   </p>
                 </div>
                 <div className="p-4 bg-white rounded-xl border border-slate-200 shadow-2xs">
-                  <h4 className="text-xs font-bold text-[#03203D] uppercase font-mono mb-1">
+                  <h3 className="text-xs font-bold text-[#03203D] uppercase font-mono mb-1">
                     CNC & Heavy Machinery Rigs
-                  </h4>
+                  </h3>
                   <p className="text-xs text-slate-600">
                     Standardized test beds for Mazak/Haas CNC lathe, MEP high-voltage setups, and mobile heavy equipment simulators.
                   </p>

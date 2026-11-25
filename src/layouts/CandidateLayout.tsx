@@ -43,10 +43,13 @@ function CandidateLayoutInner() {
       <Helmet>
         <title>
           {lang === 'bn' 
-            ? 'দক্ষ কারিগর নিবন্ধন ও ধানমন্ডি ট্রেড টেস্ট পোর্টাল — কীস্টোন ওভারসিজ' 
-            : 'Candidate Trade Testing & Deployment Portal — Keystone Overseas'}
+            ? 'দক্ষ কারিগর নিবন্ধন ও ট্রেড টেস্ট | কীস্টোন (RL-1840)' 
+            : 'Candidate Trade Testing Portal | Keystone (RL-1840)'}
         </title>
-        <meta name="robots" content={isGuidesRoute ? 'index, follow' : 'noindex, nofollow'} />
+        <meta name="robots" content="index, follow" />
+        {!isGuidesRoute && (
+          <link rel="canonical" href="https://www.keystoneoverseasbd.com/candidate" />
+        )}
         <meta 
           name="description" 
           content={
@@ -93,6 +96,8 @@ function CandidateLayoutInner() {
               <img 
                 src="/logo.svg" 
                 alt="Keystone Overseas" 
+                width="1374"
+                height="588"
                 className="h-9 w-auto object-contain transition-transform group-hover:scale-102"
               />
             </Link>
@@ -222,9 +227,9 @@ function CandidateLayoutInner() {
           {/* Operational Details Grid */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 pt-2 text-xs border-b border-slate-800 pb-6">
             <div className="space-y-1.5">
-              <h5 className="text-[11px] font-mono font-bold uppercase tracking-wider text-slate-300">
+              <p className="text-[11px] font-mono font-bold uppercase tracking-wider text-slate-300">
                 {lang === 'bn' ? 'টেস্ট সেন্টার ও অফিস' : 'Assessment Hub & HQ'}
-              </h5>
+              </p>
               <div className="flex items-start gap-2 text-slate-400">
                 <MapPin className="w-4 h-4 text-[#639CC5] shrink-0 mt-0.5" />
                 <p className="leading-snug">{TRADE_FACILITY_ADDRESS}</p>
@@ -232,9 +237,9 @@ function CandidateLayoutInner() {
             </div>
 
             <div className="space-y-1.5">
-              <h5 className="text-[11px] font-mono font-bold uppercase tracking-wider text-slate-300">
+              <p className="text-[11px] font-mono font-bold uppercase tracking-wider text-slate-300">
                 {lang === 'bn' ? 'সরকারি অনুমোদন ও লাইসেন্স' : 'Government Licensing'}
-              </h5>
+              </p>
               <div className="space-y-1 font-mono text-[11px] text-[#639CC5]">
                 <p>• {RECRUITING_LICENSE}</p>
                 <p>• {BMET_CLEARANCE}</p>
@@ -242,9 +247,9 @@ function CandidateLayoutInner() {
             </div>
 
             <div className="space-y-1.5">
-              <h5 className="text-[11px] font-mono font-bold uppercase tracking-wider text-slate-300">
+              <p className="text-[11px] font-mono font-bold uppercase tracking-wider text-slate-300">
                 {lang === 'bn' ? 'প্রয়োজনে সরাসরি ফোন' : 'Direct Assistance'}
-              </h5>
+              </p>
               <p className="text-slate-400">
                 {lang === 'bn' ? 'পরীক্ষা ও ফাইল সংক্রান্ত তথ্য:' : 'Trade test inquiries:'}
               </p>

@@ -59,7 +59,11 @@ export default function WorkerGuidePost() {
   return (
     <article className="max-w-3xl mx-auto space-y-6">
       <Helmet>
-        <title>{`${title} — Keystone Overseas (RL-1840)`}</title>
+        <title>
+          {title.length > 46
+            ? `${title.slice(0, 45).trimEnd()} | Keystone`
+            : `${title} | Keystone`}
+        </title>
         <meta name="description" content={excerpt} />
         <meta name="robots" content="index, follow" />
         <link rel="canonical" href={canonicalUrl} />
@@ -92,6 +96,8 @@ export default function WorkerGuidePost() {
           <img
             src={article.coverImage}
             alt={title}
+            width="1200"
+            height="675"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/20 to-transparent" />

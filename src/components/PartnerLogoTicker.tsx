@@ -145,6 +145,8 @@ export default function PartnerLogoTicker() {
               <img
                 src={brand.logo}
                 alt={brand.alt}
+                width="160"
+                height="64"
                 className="max-h-10 sm:max-h-12 max-w-[130px] sm:max-w-[160px] w-auto h-auto object-contain transition-transform duration-300 group-hover:scale-110"
                 loading="lazy"
               />

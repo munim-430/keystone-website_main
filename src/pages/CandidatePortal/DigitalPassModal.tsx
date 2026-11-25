@@ -55,6 +55,8 @@ export default function DigitalPassModal({
             <img 
               src="/logo.svg" 
               alt="Keystone Overseas" 
+              width="1374"
+              height="588"
               className="h-8 w-auto object-contain brightness-105"
             />
             <div>

@@ -144,6 +144,8 @@ export default function VideoDossierModal({ worker, onClose, onReserve }: VideoD
                 <img
                   src={worker.thumbnailUrl}
                   alt={worker.trade}
+                  width="900"
+                  height="502"
                   className={`w-full h-full object-cover transition-all duration-700 ${
                     isPlaying ? 'scale-103 opacity-85' : 'scale-100 opacity-70'
                   }`}

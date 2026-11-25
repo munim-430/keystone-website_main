@@ -120,7 +120,7 @@ export default function SaudiArabia() {
   return (
     <div className="min-h-screen bg-[#03203D] text-slate-100 font-sans selection:bg-[#639CC5]/30 selection:text-white">
       <Helmet>
-        <title>Manpower Supply to Saudi Arabia from Bangladesh | Licensed RL Agency KSA</title>
+        <title>Saudi Vision 2030 Manpower — Keystone (RL-1840)</title>
         <meta 
           name="description" 
           content="High-capacity manpower supply from Bangladesh to Saudi Arabia for Vision 2030 giga-projects. Mobilizing MEP, heavy civil, and facility crews via Qiwa & Musaned." 

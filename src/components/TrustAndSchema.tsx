@@ -111,25 +111,82 @@ export function HomepageTrust() {
 export function VerifiedSuccessStories() {
   return (
     <div className="min-h-screen bg-[#03203D] text-slate-100 pt-24 pb-20">
-      <div className="max-w-5xl mx-auto px-4">
-        <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-4 font-display">
-          Verified Cross-Border Deployment Track Record
-        </h1>
-        <p className="text-sm text-slate-300 mb-8 max-w-2xl font-sans">
-          Audited batch deployments across European industrial corridors and GCC giga-projects. All personnel deployed under strict bilateral consular attestation.
-        </p>
-        <div className="grid md:grid-cols-2 gap-6 font-mono text-xs">
-          <div className="bg-[#011427] border border-[#639CC5]/30 p-6 rounded-xl">
-            <span className="text-[#639CC5] font-bold block mb-1">🇷🇴 ROMANIA INFRASTRUCTURE BATCH</span>
-            <p className="text-white font-bold text-sm mb-2">120 Structural Formwork Carpenters & 6G Welders</p>
-            <p className="text-slate-400 font-sans">Turnaround: 48 Days from IGI Aviz de Muncă to Bucharest OTP arrival. Client: Tier-1 Romanian Highway Consortium.</p>
-          </div>
-          <div className="bg-[#011427] border border-[#639CC5]/30 p-6 rounded-xl">
-            <span className="text-[#639CC5] font-bold block mb-1">🇵🇱 POLAND AUTOMOTIVE LINE</span>
-            <p className="text-white font-bold text-sm mb-2">85 CNC Machinists & SMT Cleanroom Technicians</p>
-            <p className="text-slate-400 font-sans">Turnaround: 62 Days Voivodeship Type A processing. Client: Katowice Special Economic Zone OEM Supplier.</p>
-          </div>
+      <Helmet>
+        <title>Verified Manpower Deployments | Keystone (RL-1840)</title>
+        <meta
+          name="description"
+          content="Audited cross-border manpower deployments from Bangladesh to Romania, Poland, Italy, Saudi Arabia, and Malaysia under RL-1840 and BMET Smart Card attestation."
+        />
+        <link rel="canonical" href="https://www.keystoneoverseasbd.com/success-stories" />
+      </Helmet>
+      <div className="max-w-5xl mx-auto px-4 space-y-10">
+        <div>
+          <span className="inline-block text-xs font-mono uppercase tracking-widest text-[#639CC5] mb-3">
+            Audit Dossier · RL-1840 Track Record
+          </span>
+          <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-4 font-display">
+            Verified Cross-Border Deployment Track Record
+          </h1>
+          <p className="text-sm sm:text-base text-slate-300 max-w-3xl font-sans leading-relaxed">
+            Audited batch mobilizations across European Union industrial corridors and GCC infrastructure giga-projects. Every candidate deployed from our Dhanmondi practical testing facility completes third-party ISO trade inspection, embassy consular legalization, and biometric BMET Smart Card clearance prior to flight departure.
+          </p>
         </div>
+
+        <section className="space-y-6">
+          <h2 className="text-xl sm:text-2xl font-bold text-white font-display">
+            Corridor Batch Mobilization Audits
+          </h2>
+          <div className="grid md:grid-cols-2 gap-6 font-mono text-xs">
+            <article className="bg-[#011427] border border-[#639CC5]/30 p-6 rounded-xl space-y-2.5">
+              <span className="text-[#639CC5] font-bold block">🇷🇴 ROMANIA INFRASTRUCTURE BATCH</span>
+              <h3 className="text-white font-bold text-base font-display">
+                120 Structural Formwork Carpenters & 6G Welders
+              </h3>
+              <p className="text-slate-300 font-sans text-sm leading-relaxed">
+                Turnaround completed in 48 days from IGI Aviz de Muncă permit issuance to Bucharest Henri Coandă arrival for a Tier-1 Romanian highway consortium. Full Dhanmondi UT weld inspection dossiers and Bucharest embassy visa stamping delivered on schedule.
+              </p>
+            </article>
+
+            <article className="bg-[#011427] border border-[#639CC5]/30 p-6 rounded-xl space-y-2.5">
+              <span className="text-[#639CC5] font-bold block">🇵🇱 POLAND AUTOMOTIVE LINE</span>
+              <h3 className="text-white font-bold text-base font-display">
+                85 CNC Machinists & SMT Cleanroom Technicians
+              </h3>
+              <p className="text-slate-300 font-sans text-sm leading-relaxed">
+                Turnaround completed in 62 days under Voivodeship Type A work authorization for a Katowice Special Economic Zone OEM automotive supplier. Live remote technical interviews linked Polish engineering leads directly with Dhaka testing bays.
+              </p>
+            </article>
+
+            <article className="bg-[#011427] border border-[#639CC5]/30 p-6 rounded-xl space-y-2.5">
+              <span className="text-[#639CC5] font-bold block">🇸🇦 SAUDI ARABIA VISION 2030 CORRIDOR</span>
+              <h3 className="text-white font-bold text-base font-display">
+                210 MEP HVAC Technicians & Heavy Civil Riggers
+              </h3>
+              <p className="text-slate-300 font-sans text-sm leading-relaxed">
+                Mobilized through synchronized Qiwa e-contracting, Takamul skills verification, and Riyadh embassy biometric clearance. All personnel arrived on site with verified bilingual safety orientation and full accommodation readiness.
+              </p>
+            </article>
+
+            <article className="bg-[#011427] border border-[#639CC5]/30 p-6 rounded-xl space-y-2.5">
+              <span className="text-[#639CC5] font-bold block">🇲🇾 MALAYSIA SEMICONDUCTOR & ASSEMBLY</span>
+              <h3 className="text-white font-bold text-base font-display">
+                160 ESD Cleanroom Operators & Forklift Logistics Crew
+              </h3>
+              <p className="text-slate-300 font-sans text-sm leading-relaxed">
+                Deployed under strict KESUMA and JTKSM Section 60K audit governance for Penang and Johor industrial parks. Digital employment contracts, medical clearance verification, and RBA 7.0 ethical compliance records were maintained end to end.
+              </p>
+            </article>
+          </div>
+        </section>
+
+        <section className="bg-[#011427] border border-[#639CC5]/25 p-6 sm:p-8 rounded-2xl space-y-3">
+          <h2 className="text-xl font-bold text-white font-display">
+            Verification & Replacement Governance
+          </h2>
+          <p className="text-sm text-slate-300 font-sans leading-relaxed">
+            Employers receive unedited video evidence from each candidate testing bay, passport validity logs, and digital BMET emigration clearance records before deployment authorization. Every batch remains covered by our statutory 90-day skill replacement warranty to safeguard continuous project delivery across European and GCC construction, manufacturing, and logistics sites.
+          </p>
+        </section>
       </div>
     </div>
   );

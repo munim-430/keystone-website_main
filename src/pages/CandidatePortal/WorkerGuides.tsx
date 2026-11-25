@@ -47,8 +47,8 @@ export default function WorkerGuides() {
       <Helmet>
         <title>
           {lang === 'bn'
-            ? 'কারিগরদের জানার কথা ও বিদেশ যাত্রার গাইড — কীস্টোন ওভারসিজ (RL-1840)'
-            : 'Skilled Worker Guides & Trade Test Tips — Keystone Overseas (RL-1840)'}
+            ? 'কারিগরদের বিদেশ যাত্রার গাইড | কীস্টোন (RL-1840)'
+            : 'Skilled Worker Guides & Tips | Keystone (RL-1840)'}
         </title>
         <meta
           name="description"
@@ -98,6 +98,8 @@ export default function WorkerGuides() {
               <img
                 src={featuredArticle.coverImage}
                 alt={lang === 'bn' ? featuredArticle.titleBn : featuredArticle.titleEn}
+                width="900"
+                height="506"
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />
               <div className="absolute top-3 left-3 bg-[#EB2F33] text-white text-[10px] font-mono font-bold uppercase px-2.5 py-1 rounded-full">
@@ -195,6 +197,8 @@ export default function WorkerGuides() {
                   <img
                     src={article.coverImage}
                     alt={lang === 'bn' ? article.titleBn : article.titleEn}
+                    width="900"
+                    height="506"
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-90"
                     loading="lazy"
                   />

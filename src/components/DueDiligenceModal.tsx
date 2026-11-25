@@ -53,7 +53,7 @@ export default function DueDiligenceModal({ isOpen, onClose }: DueDiligenceModal
         {/* Modal Header */}
         <div className="bg-[#03203D] text-white px-6 py-4 flex items-center justify-between border-b-4 border-[#EB2F33] shrink-0">
           <div className="flex items-center gap-3">
-            <img src="/logo.svg" alt={BRAND_NAME} className="h-8 w-auto object-contain" />
+            <img src="/logo.svg" alt={BRAND_NAME} width="1374" height="588" className="h-8 w-auto object-contain" />
             <div>
               <span className="text-[10px] font-mono tracking-widest text-blue-200 uppercase block">
                 INSTITUTIONAL COMPLIANCE PACKET · EU CSDDD / GERMAN LkSG AUDIT

@@ -289,7 +289,7 @@ export default function Home() {
         </aside>
       )}
       <Helmet>
-        <title>Keystone Overseas — Cross-Border Workforce Recruitment from Bangladesh</title>
+        <title>Keystone Overseas — B2B Manpower Bangladesh (RL-1840)</title>
         <meta name="description" content="Premier licensed B2B manpower agency in Bangladesh. Sourcing trade-tested welders, construction crews, and logistics personnel for European and GCC employers with guaranteed 45-day SLA and 100% regulatory compliance." />
         <link rel="canonical" href="https://www.keystoneoverseasbd.com/" />
         <script type="application/ld+json">
@@ -326,6 +326,8 @@ export default function Home() {
           <img 
             src="/hero-bangladeshi-workers-europe.webp" 
             alt="Authentic Bangladeshi industrial tradespeople assembling structural steel on a European project" 
+            width="1376"
+            height="768"
             className="w-full h-full object-cover object-[68%_35%]"
             loading="eager"
             fetchPriority="high"
@@ -388,6 +390,8 @@ export default function Home() {
           <img 
             src="/hero-workers-cutout.webp" 
             alt="" 
+            width="1376"
+            height="768"
             className="w-full h-full object-cover object-[68%_35%]"
             loading="eager"
             fetchPriority="high"
@@ -623,6 +627,8 @@ export default function Home() {
                     <img
                       src={art.coverImage}
                       alt={art.title}
+                      width="900"
+                      height="506"
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                       loading="lazy"
                     />
