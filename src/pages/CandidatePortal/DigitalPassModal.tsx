@@ -249,7 +249,7 @@ export default function DigitalPassModal({
         {/* Footer Action Buttons */}
         <div className="bg-slate-50 p-4 border-t border-slate-200 flex items-center justify-between gap-3">
           <span className="text-[11px] font-mono text-slate-500">
-            RL-2023 · {RECRUITING_LICENSE}
+            {RECRUITING_LICENSE}
           </span>
 
           <div className="flex items-center gap-2">

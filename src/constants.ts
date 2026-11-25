@@ -3,7 +3,7 @@ export const BRAND_TAGLINE = 'Global Workforce Infrastructure & Cross-Border Sta
 export const BRAND_DOMAIN = 'keystoneoverseasbd.com';
 export const BRAND_URL = 'https://www.keystoneoverseasbd.com';
 
-export const RECRUITING_LICENSE = 'RL-XXXX (Approved by Ministry of Expatriates\' Welfare & Overseas Employment)';
+export const RECRUITING_LICENSE = 'RL-1840 (Approved by Ministry of Expatriates\' Welfare & Overseas Employment)';
 export const BMET_CLEARANCE = 'Bureau of Manpower, Employment and Training (BMET) & BOESL Integrated';
 export const ETHICAL_STANDARD = 'RBA 7.0 & JTKSM Act 1955 Section 60K (Statutory Compliance Framework)';
 

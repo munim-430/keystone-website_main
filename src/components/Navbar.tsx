@@ -44,7 +44,7 @@ export default function Navbar() {
     { name: 'Poland (EU Schengen)', path: '/poland', flag: '🇵🇱', desc: 'Voivodeship Type A · Industrial & Warehouse Automation' },
     { name: 'Italy (EU Schengen)', path: '/italy', flag: '🇮🇹', desc: 'Decreto Flussi Quotas · Agriculture & Transport' },
     { name: 'Saudi Arabia (GCC)', path: '/saudi-arabia', flag: '🇸🇦', desc: 'Vision 2030 Mega Projects · Qiwa & Musaned Integrated' },
-    { name: 'Malaysia (ASEAN)', path: '/malaysia', flag: '🇲🇾', desc: 'KESUMA Quotas · JTKSM Act Sec 60K & Employer-Pay Model' },
+    { name: 'Malaysia (ASEAN)', path: '/malaysia', flag: '🇲🇾', desc: 'KESUMA Quotas · JTKSM Act Sec 60K Statutory Compliance' },
   ];
 
   const sectors = [
@@ -85,7 +85,7 @@ export default function Navbar() {
               <span className={`block text-[9px] font-mono uppercase tracking-wider font-semibold mt-0.5 transition-colors ${
                 isTransparent ? 'text-slate-300' : 'text-[#86868B]'
               }`}>
-                RL-1939 · Licensed Manpower Agency
+                RL-1840 · Licensed Manpower Agency
               </span>
             </div>
           </Link>

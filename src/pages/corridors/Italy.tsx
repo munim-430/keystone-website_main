@@ -190,7 +190,7 @@ export default function Italy() {
               </div>
               <div>
                 <span className="text-slate-300 block text-[10px] uppercase">Candidate Replacement:</span>
-                <span className="text-white font-bold">90-Day Free Replacement Warranty</span>
+                <span className="text-white font-bold">90-Day Replacement Warranty</span>
               </div>
             </div>
           </div>

@@ -196,7 +196,7 @@ export default function SaudiArabia() {
               </div>
               <div>
                 <span className="text-slate-400 block text-[10px] uppercase">Replacement Warranty:</span>
-                <span className="text-white font-bold">90-Day Free Replacement Guarantee</span>
+                <span className="text-white font-bold">90-Day Replacement Warranty</span>
               </div>
             </div>
           </div>

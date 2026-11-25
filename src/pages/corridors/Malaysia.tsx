@@ -199,11 +199,11 @@ export default function Malaysia() {
               </div>
               <div>
                 <span className="text-slate-400 block text-[10px] uppercase">Ethical Guarantee:</span>
-                <span className="text-white font-bold">statutory clearance / US-CBP WRO Indemnity</span>
+                <span className="text-white font-bold">Statutory Clearance / US-CBP WRO Indemnity</span>
               </div>
               <div>
                 <span className="text-slate-400 block text-[10px] uppercase">Warranty:</span>
-                <span className="text-white font-bold">90-Day Free Replacement Guarantee</span>
+                <span className="text-white font-bold">90-Day Replacement Warranty</span>
               </div>
             </div>
           </div>
@@ -321,7 +321,7 @@ export default function Malaysia() {
               Mobilize Compliant Malaysian Workforce Quotas.
             </h2>
             <p className="text-sm text-slate-300 max-w-xl mx-auto mb-8 font-sans">
-              Partner with an agency that safeguards your supply chain against US-CBP forced labor violations. 100% employer-pay and JTKSM compliance.
+              Partner with an agency that safeguards your supply chain against US-CBP forced labor violations. 100% statutory compliance and JTKSM adherence.
             </p>
             <button
               onClick={() => setModalOpen(true)}

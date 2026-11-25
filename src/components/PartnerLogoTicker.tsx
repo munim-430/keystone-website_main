@@ -127,7 +127,7 @@ export default function PartnerLogoTicker() {
           </div>
           <div className="flex items-center gap-1.5 text-[11px] font-mono text-slate-500 bg-slate-50 border border-slate-200 px-3 py-1 rounded-full shrink-0">
             <Award className="w-3.5 h-3.5 text-[#1E40AF]" />
-            <span>EN ISO 9606-1 · RBA 7.0 · BMET RL-2023</span>
+            <span>EN ISO 9606-1 · RBA 7.0 · BMET RL-1840</span>
           </div>
         </div>
       </div>

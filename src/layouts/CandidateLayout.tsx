@@ -55,8 +55,8 @@ function CandidateLayoutInner() {
             <span className="w-2 h-2 rounded-full bg-emerald-400 inline-block animate-pulse" />
             <span>
               {lang === 'bn'
-                ? 'ধানমন্ডি সেন্টারে সরাসরি কাজের পরীক্ষা চলছে · সরকারি লাইসেন্স RL-2023'
-                : 'Dhanmondi Testing Bays Active · BMET Licensed Corridor RL-2023'}
+                ? 'ধানমন্ডি সেন্টারে সরাসরি কাজের পরীক্ষা চলছে · সরকারি লাইসেন্স RL-1840'
+                : 'Dhanmondi Testing Bays Active · BMET Licensed Corridor RL-1840'}
             </span>
           </div>
 

@@ -100,7 +100,7 @@ export function HomepageTrust() {
           </span>
           <span className="flex items-center gap-1.5 text-[#639CC5]">
             <CheckCircle2 className="w-3.5 h-3.5" />
-            <span>90-Day Free Replacement Warranty</span>
+            <span>90-Day Replacement Warranty</span>
           </span>
         </div>
       </div>

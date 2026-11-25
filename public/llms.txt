@@ -1,51 +1,40 @@
-# Keystone Overseas — Study Abroad Consultancy & Language Academy
+# Keystone Overseas (RL-1840) — B2B Sovereign Manpower Recruitment Agency
 
-> Premier international education consultancy and language academy headquartered in Sobhanbag, Dhanmondi, Dhaka (1207), Bangladesh.
-> Specializing in European and Asian higher education admissions with study gap tolerance, direct university bank remittance, and no-IELTS pathways.
+> Government-licensed Bangladeshi B2B workforce deployment enterprise headquartered in Sobhanbag, Dhanmondi, Dhaka (1207), Bangladesh.
+> Supplying trade-tested, video-verified industrial, civil, MEP, CNC, and logistics personnel to European Union and GCC contractors under strict statutory and RBA 7.0 compliance.
 
 ## Organization Profile
 
-- **Legal Entity**: Keystone Overseas (Operating subsidiary of Keystone Group)
-- **Headquarters**: House - 5/4, Sobhanbag, Road No. 16, Dhanmondi, Dhaka 1207, Bangladesh
-- **Landmarks**: Opposite Metro Shopping Mall & Prince Plaza, Mirpur Road
-- **Geo-Coordinates**: 23.7533° N, 90.3769° E
-- **Official Contact**: +880 1941 646278 (Phone / WhatsApp)
-- **Email**: munim.m247@gmail.com
-- **Website**: https://keystoneoverseasbd.com
+- **Legal Entity**: Keystone Overseas
+- **Recruiting License**: RL-1840 (Approved by Ministry of Expatriates' Welfare & Overseas Employment, Bangladesh)
+- **Immigration Integration**: Bureau of Manpower, Employment and Training (BMET) & BOESL Integrated
+- **Compliance Frameworks**: RBA 7.0, EU CSDDD, German LkSG, Malaysian Employment Act 1955 Section 60K
+- **Headquarters & Testing Bays**: 4th Floor, House 5/4, Sobhanbag, Road No. 16, Dhanmondi, Dhaka 1207, Bangladesh
+- **Official Hotline / WhatsApp**: +880 1941 646278
+- **B2B Procurement Desk**: b2b@keystoneoverseasbd.com
+- **Compliance & Audit Desk**: compliance@keystoneoverseasbd.com
+- **Website**: https://www.keystoneoverseasbd.com
 
-## Core Specializations & Educational Corridors
+## Active Bilateral Manpower Corridors
 
-### 1. Republic of Cyprus (EU Member State)
-- **Language Requirement**: No mandatory IELTS. Accepts English Medium of Instruction (MOI) certificates or university internal English tests.
-- **Entry Permit Process**: Visas are authorized directly in Nicosia by the Civil Registry and Migration Department (CRMD) via MVIS entry permits. No consular interview or transit travel to New Delhi is required.
-- **Study Gap**: Legally accepts academic gaps of 3 to 8+ years.
-- **Tuition Security**: 100% paid directly to accredited Cypriot university bank accounts (Bank of Cyprus, Hellenic Bank, Eurobank) via authorized Bangladeshi bank SWIFT wire. Zero intermediary cash handling.
+1. **Romania (EU)**: IGI Aviz de Muncă work permit quotas, Embassy Type D/AM visa pipelines, 45–60 day mobilization SLA.
+2. **Poland (EU Schengen)**: Voivodeship Type A industrial manufacturing, TIG/MIG welding, and automated warehousing personnel.
+3. **Italy (EU Schengen)**: Decreto Flussi Nulla Osta allocations across construction, logistics, and agribusiness.
+4. **Saudi Arabia (GCC)**: Vision 2030 infrastructure batches integrated with Qiwa, Musaned, and GAMCA Wafid screening.
+5. **Malaysia (ASEAN)**: KESUMA quotas and FWCMS Calling Visa processing audited for JTKSM Act Section 60K & 446 compliance.
 
-### 2. Romania (Schengen Area)
-- **Preparatory Year**: Official 1-year Romanian language preparatory year (*Anul Pregătitor*) with zero initial English or Romanian requirement.
-- **Status**: Grants full Schengen student residence permit (*Permis de Ședere*).
-- **Processing**: Officially routed via authorized consular channels with zero Indian transit hassles.
+## Technical Trade Testing Facility (Dhanmondi Bays 01–05)
 
-### 3. Malaysia
-- **Processing**: Direct Education Malaysia Global Services (eVAL) clearance through the Malaysian High Commission in Dhaka.
-- **Intakes**: Multiple intakes per year for diploma, bachelor, and master degrees.
+- **Bay 01–02 (Welding & NDT)**: EN ISO 9606-1 / AWS D1.1 3G/4G/6G SMAW, TIG, and MIG assessment with radiographic and 180-degree root bend inspection.
+- **Bay 03 (CNC Precision)**: Mazak CNC Lathe & Haas VF-2SS machining center with Mitutoyo digital CMM calibration.
+- **Bay 04 (Industrial MEP & HVAC)**: Schneider Electric 400V switchgear, Siemens PLC motor control walls, and LOTO protocol testing.
+- **Bay 05 (Cranes & Intralogistics)**: Potain/Liebherr load-moment simulators and Jungheinrich reach-truck tracks.
 
-### 4. South Korea
-- **Visas**: D-2 degree programs and D-4 Korean language training programs.
-- **Partnership**: Collaborative language prep with Hangeul and KDU Global.
+## URLs
 
-### 5. Keystone Academy
-- **Curriculum**: Intensive IELTS 6.5 Fast-Track, European interview preparation, and vocational language foundational courses conducted at the Dhanmondi campus.
-
-## Operational Standards & Consumer Protection
-
-1. **Anti-Fraud Transparency**: Keystone strictly rejects fraudulent "100% visa guarantee" claims. Visa decisions reside solely with destination immigration authorities.
-2. **Direct Bank Wire Guarantee**: All tuition deposits are remitted directly from the student's or sponsor's Bangladeshi bank account to the overseas university's official bank account.
-3. **Milestone Fee Structure**: Service fees are divided into transparent, milestone-based installments tied strictly to verified acceptance and statutory file clearance.
-
-## URLs & Digital Assets
-
-- Main Portal: https://keystoneoverseasbd.com/
-- Programmatic District Engine: https://keystone-seo-engine.vercel.app/
-- Comparison Audits: https://keystone-seo-engine.vercel.app/compare/
-- Facebook Community: https://facebook.com/keystoneoverseasbd
+- Main B2B Portal: https://www.keystoneoverseasbd.com/
+- Worker Video Archive: https://www.keystoneoverseasbd.com/worker-portal
+- Candidate Registration (Bangla/English): https://www.keystoneoverseasbd.com/candidate
+- Intelligence Briefs: https://www.keystoneoverseasbd.com/blog
+- Privacy Policy: https://www.keystoneoverseasbd.com/privacy
+- Terms of B2B Service: https://www.keystoneoverseasbd.com/terms

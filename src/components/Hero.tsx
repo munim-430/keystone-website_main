@@ -174,7 +174,7 @@ const AUDIENCE_HOOKS = {
     bullets: [
       'BTEB welders, electricians & pickers tested on unedited video.',
       'Pre-departure language & OHS training at Keystone Academy.',
-      '90-Day Free Replacement Guarantee if any worker fails probation.',
+      '90-Day Replacement Warranty if any worker fails probation.',
     ],
     ctaText: 'Request B2B Candidate Dossiers',
     ctaMsg: 'Hi, I represent a European staffing agency inquiring about technical recruitment.',

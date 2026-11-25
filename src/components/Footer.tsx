@@ -89,6 +89,14 @@ export default function Footer() {
             Candidate Portal (কারিগরি প্রার্থী পোর্টাল)
           </Link>
           <span>•</span>
+          <Link to="/privacy" className="text-slate-400 hover:text-white transition-colors">
+            Privacy Policy
+          </Link>
+          <span>•</span>
+          <Link to="/terms" className="text-slate-400 hover:text-white transition-colors">
+            Terms of Service
+          </Link>
+          <span>•</span>
           <button
             type="button"
             onClick={() => setDueDiligenceOpen(true)}

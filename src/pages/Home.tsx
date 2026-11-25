@@ -842,7 +842,7 @@ export default function Home() {
               <span>•</span>
               <span>Email: {B2B_EMAIL}</span>
               <span>•</span>
-              <span>RL-XXXX (Approved by BMET)</span>
+              <span>RL-1840 (Approved by BMET)</span>
             </div>
           </div>
         </div>

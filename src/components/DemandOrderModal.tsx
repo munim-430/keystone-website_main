@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { X, Send, ShieldCheck, CheckCircle2 } from 'lucide-react';
 import { WHATSAPP_NUMBER } from '../constants';
+import { captureLead } from '../lib/leadCapture';
 
 interface DemandOrderModalProps {
   isOpen: boolean;
@@ -38,6 +39,23 @@ export default function DemandOrderModal({
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
+    void captureLead({
+      kind: 'contact',
+      name: contactName,
+      email,
+      phone,
+      lead_type: 'manpower',
+      country_interest: country,
+      inquiry_type: 'b2b_demand_order',
+      preferred_destination: country,
+      message: `Company: ${companyName} | Trades: ${trades} | Headcount: ${headcount}`,
+      consent: true,
+      metadata: {
+        companyName,
+        trades,
+        headcount,
+      },
+    });
     const text = encodeURIComponent(
       `🏛️ NEW B2B MANPOWER DEMAND INQUIRY:\n` +
       `• Company: ${companyName}\n` +
