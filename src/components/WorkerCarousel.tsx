@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, lazy, Suspense } from 'react';
 import { 
   Play, 
   ShieldCheck, 
@@ -14,8 +14,9 @@ import {
   Cpu,
   Zap
 } from 'lucide-react';
-import DemandOrderModal from './DemandOrderModal';
-import VideoDossierModal from './VideoDossierModal';
+
+const DemandOrderModal = lazy(() => import('./DemandOrderModal'));
+const VideoDossierModal = lazy(() => import('./VideoDossierModal'));
 
 export interface WorkerProfile {
   id: string;
@@ -58,7 +59,7 @@ export const WORKER_PROFILES: WorkerProfile[] = [
     videoDuration: '04:18',
     views: '18.4K',
     testedDate: '3 days ago',
-    thumbnailUrl: '/worker-thumb-welder.jpg',
+    thumbnailUrl: '/worker-thumb-welder.webp',
     badgeOverlay: '6G TIG / MIG · 100% X-RAY PASS',
     subTradeTitle: 'High-Pressure Steam & Cryogenic Pipe Welding',
     certifications: ['ISO 9606-1 Certified', 'AWS D1.1 Structural', 'BTEB National Grade A'],
@@ -84,7 +85,7 @@ export const WORKER_PROFILES: WorkerProfile[] = [
     videoDuration: '05:32',
     views: '12.1K',
     testedDate: '5 days ago',
-    thumbnailUrl: '/worker-thumb-cnc.jpg',
+    thumbnailUrl: '/worker-thumb-cnc.webp',
     badgeOverlay: 'CNC 5-AXIS · 0.01MM TOLERANCE',
     subTradeTitle: 'Siemens & Fanuc G-Code Programmer',
     certifications: ['Fanuc CNC Master Certificate', 'ISO 9001 Quality QA', 'BTEB Diploma in Mechanical'],
@@ -110,7 +111,7 @@ export const WORKER_PROFILES: WorkerProfile[] = [
     videoDuration: '03:45',
     views: '9.8K',
     testedDate: '1 week ago',
-    thumbnailUrl: '/hero-welder.jpg',
+    thumbnailUrl: '/hero-welder.webp',
     badgeOverlay: 'STRUCTURAL STEEL · EN 1090-2 COMPLIANT',
     subTradeTitle: 'Bridge Girder & Industrial Roof Framing',
     certifications: ['EN 1090-2 Execution Class 3', 'SMAW Overhead 4G', 'OSHA 30 Construction'],
@@ -136,7 +137,7 @@ export const WORKER_PROFILES: WorkerProfile[] = [
     videoDuration: '06:10',
     views: '24.5K',
     testedDate: '2 weeks ago',
-    thumbnailUrl: '/worker-thumb-welder.jpg',
+    thumbnailUrl: '/worker-thumb-welder.webp',
     badgeOverlay: '50T CRAWLER CRANE · LOAD CHART MASTER',
     subTradeTitle: 'Hydraulic Excavator & Tower Crane Pilot',
     certifications: ['Saudi Heavy Equipment License', 'Liebherr Certified Operator', 'BTEB Heavy Machinery'],
@@ -161,7 +162,7 @@ export const WORKER_PROFILES: WorkerProfile[] = [
     videoDuration: '04:50',
     views: '8.3K',
     testedDate: '3 days ago',
-    thumbnailUrl: '/worker-thumb-cnc.jpg',
+    thumbnailUrl: '/worker-thumb-cnc.webp',
     badgeOverlay: '400V INDUSTRIAL THREE-PHASE · PLC CABLING',
     subTradeTitle: 'Switchgear, Busbar & Conduit Specialist',
     certifications: ['IEC 60364 Wiring Standards', 'BTEB Electrical Supervisor License', 'Schneider Electric Certified'],
@@ -186,7 +187,7 @@ export const WORKER_PROFILES: WorkerProfile[] = [
     videoDuration: '03:55',
     views: '14.2K',
     testedDate: '4 days ago',
-    thumbnailUrl: '/hero-welder.jpg',
+    thumbnailUrl: '/hero-welder.webp',
     badgeOverlay: '12M HIGH-BAY VNA · 85 PALLETS/HR',
     subTradeTitle: 'Linde / Jungheinrich Reach Truck Certified',
     certifications: ['European Forklift License Class 2', 'WMS RF Barcode Scanning', 'Cold-Storage Protocol'],
@@ -436,20 +437,26 @@ export default function WorkerCarousel({ showHeader = true }: { showHeader?: boo
       </div>
 
       {/* Interactive Multi-Tab Video & NDT Inspection Modal */}
-      <VideoDossierModal
-        worker={selectedWorker}
-        onClose={() => setSelectedWorker(null)}
-        onReserve={handleReserveWorker}
-      />
+      <Suspense fallback={null}>
+        {selectedWorker && (
+          <VideoDossierModal
+            worker={selectedWorker}
+            onClose={() => setSelectedWorker(null)}
+            onReserve={handleReserveWorker}
+          />
+        )}
 
-      {/* Demand Order Modal */}
-      <DemandOrderModal
-        isOpen={isDemandModalOpen}
-        onClose={() => setIsDemandModalOpen(false)}
-        defaultCountry={demandCountry}
-        defaultTrades={demandTrades}
-        defaultHeadcount="10-25 workers"
-      />
+        {/* Demand Order Modal */}
+        {isDemandModalOpen && (
+          <DemandOrderModal
+            isOpen={isDemandModalOpen}
+            onClose={() => setIsDemandModalOpen(false)}
+            defaultCountry={demandCountry}
+            defaultTrades={demandTrades}
+            defaultHeadcount="10-25 workers"
+          />
+        )}
+      </Suspense>
     </section>
   );
 }

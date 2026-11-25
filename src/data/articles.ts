@@ -42,7 +42,7 @@ export const ARTICLES: Article[] = [
       "BMET Clearance",
       "45-Day SLA"
     ],
-    "coverImage": "/hero-bangladeshi-workers-europe.jpg",
+    "coverImage": "/hero-bangladeshi-workers-europe.webp",
     "keyTakeaways": [
       "How European general contractors bypass consular bottleneck delays through direct sovereign BOESL & BMET pipelines.",
       "Step-by-step breakdown of Romanian IGI Aviz de Munc\u0103 45-day SLA vs. Polish Voivodeship Type A processing.",
@@ -71,7 +71,7 @@ export const ARTICLES: Article[] = [
       "Radiographic X-Ray",
       "Dhanmondi HQ"
     ],
-    "coverImage": "/hero-welder.jpg",
+    "coverImage": "/hero-welder.webp",
     "keyTakeaways": [
       "Physical architecture of Dhanmondi Bay 03: 12 live SMAW/GTAW welding booths and multi-position pipe turntables.",
       "100% radiographic X-ray inspection protocol to guarantee zero root porosity, slag inclusions, or incomplete penetration.",
@@ -100,7 +100,7 @@ export const ARTICLES: Article[] = [
       "Statutory Compliance",
       "Zero regulatory liability"
     ],
-    "coverImage": "/hero-industrial.jpg",
+    "coverImage": "/hero-bangladeshi-workers-europe.webp",
     "keyTakeaways": [
       "Legal implications of EU Directive 2024/1760 (CSDDD) for Tier-1 contractors using cross-border third-country manpower.",
       "Eliminating 4-tier retail sub-agent networks (dalals) to protect general contractors from civil supply-chain lawsuits.",

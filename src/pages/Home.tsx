@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef } from 'react';
+import React, { useState, useEffect, useRef, lazy, Suspense } from 'react';
 import { Helmet } from 'react-helmet-async';
 import { Link } from 'react-router-dom';
 import { 
@@ -36,14 +36,15 @@ import {
   TRADE_FACILITY_ADDRESS, 
   WHATSAPP_B2B 
 } from '../constants';
-import DemandOrderModal from '../components/DemandOrderModal';
 import WorkerCarousel from '../components/WorkerCarousel';
 import PartnerLogoTicker from '../components/PartnerLogoTicker';
 import PartnerTestimonials from '../components/PartnerTestimonials';
 import QuotaCalculator from '../components/QuotaCalculator';
 import FacilityBlueprint from '../components/FacilityBlueprint';
-import DueDiligenceModal from '../components/DueDiligenceModal';
-import { ARTICLES } from '../data/articles';
+import { ARTICLE_SUMMARIES } from '../data/articleSummaries';
+
+const DemandOrderModal = lazy(() => import('../components/DemandOrderModal'));
+const DueDiligenceModal = lazy(() => import('../components/DueDiligenceModal'));
 
 export default function Home() {
   const [modalOpen, setModalOpen] = useState(false);
@@ -323,10 +324,11 @@ export default function Home() {
         {/* Layer 0: Full Hero Big Photographic Backdrop — Highly Luminous & Visible */}
         <div className="absolute inset-0 z-0">
           <img 
-            src="/hero-bangladeshi-workers-europe.jpg" 
+            src="/hero-bangladeshi-workers-europe.webp" 
             alt="Authentic Bangladeshi industrial tradespeople assembling structural steel on a European project" 
             className="w-full h-full object-cover object-[68%_35%]"
             loading="eager"
+            fetchPriority="high"
           />
           {/* Subtle contrast gradient: worker faces, cranes, and European buildings remain bright and natural */}
           <div className="absolute inset-0 bg-gradient-to-r from-black/55 via-black/25 via-45% to-transparent" />
@@ -384,9 +386,12 @@ export default function Home() {
         {/* Layer 2: Foreground Workers Cutout (Occludes text behind workers) */}
         <div className="absolute inset-0 z-20 pointer-events-none">
           <img 
-            src="/hero-workers-cutout.png" 
+            src="/hero-workers-cutout.webp" 
             alt="" 
             className="w-full h-full object-cover object-[68%_35%]"
+            loading="eager"
+            fetchPriority="high"
+            decoding="async"
           />
         </div>
       </section>
@@ -608,7 +613,7 @@ export default function Home() {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {ARTICLES.slice(0, 3).map((art) => (
+            {ARTICLE_SUMMARIES.map((art) => (
               <article
                 key={art.id}
                 className="apple-card bg-[#FBFBFD] rounded-3xl border border-black/[0.06] overflow-hidden hover:bg-white hover:shadow-xl transition-all duration-300 flex flex-col justify-between group"
@@ -958,20 +963,24 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Demand Order Modal */}
-      <DemandOrderModal 
-        isOpen={modalOpen} 
-        onClose={() => setModalOpen(false)} 
-        defaultCountry={selectedCorridor} 
-        defaultTrades={demandTrades}
-        defaultHeadcount={demandHeadcount}
-      />
+      <Suspense fallback={null}>
+        {modalOpen && (
+          <DemandOrderModal 
+            isOpen={modalOpen} 
+            onClose={() => setModalOpen(false)} 
+            defaultCountry={selectedCorridor} 
+            defaultTrades={demandTrades}
+            defaultHeadcount={demandHeadcount}
+          />
+        )}
 
-      {/* Board Compliance Dossier Modal */}
-      <DueDiligenceModal
-        isOpen={dueDiligenceOpen}
-        onClose={() => setDueDiligenceOpen(false)}
-      />
+        {dueDiligenceOpen && (
+          <DueDiligenceModal
+            isOpen={dueDiligenceOpen}
+            onClose={() => setDueDiligenceOpen(false)}
+          />
+        )}
+      </Suspense>
     </div>
   );
 }

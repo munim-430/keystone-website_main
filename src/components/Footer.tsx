@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, lazy, Suspense } from 'react';
 import { Link } from 'react-router-dom';
 import { Mail, Phone, MapPin, FileCheck2 } from 'lucide-react';
 import { 
@@ -9,7 +9,8 @@ import {
   RECRUITING_LICENSE, 
   BMET_CLEARANCE 
 } from '../constants';
-import DueDiligenceModal from './DueDiligenceModal';
+
+const DueDiligenceModal = lazy(() => import('./DueDiligenceModal'));
 
 export default function Footer() {
   const [dueDiligenceOpen, setDueDiligenceOpen] = useState(false);
@@ -117,10 +118,14 @@ export default function Footer() {
         <a href="https://kstravels.bd" target="_blank" rel="noreferrer" className="text-[#639CC5] hover:underline ml-1">KS Travels (Logistics & Tours)</a>.
       </div>
 
-      <DueDiligenceModal
-        isOpen={dueDiligenceOpen}
-        onClose={() => setDueDiligenceOpen(false)}
-      />
+      {dueDiligenceOpen && (
+        <Suspense fallback={null}>
+          <DueDiligenceModal
+            isOpen={dueDiligenceOpen}
+            onClose={() => setDueDiligenceOpen(false)}
+          />
+        </Suspense>
+      )}
     </footer>
   );
 }

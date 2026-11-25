@@ -1,7 +1,8 @@
-import React, { useState } from 'react';
+import React, { useState, lazy, Suspense } from 'react';
 import { motion } from 'motion/react';
 import { trackLeadEvent } from '../lib/leadCapture';
-import CorridorDeskModal from './CorridorDeskModal';
+
+const CorridorDeskModal = lazy(() => import('./CorridorDeskModal'));
 
 export default function WhatsAppButton() {
   const [deskOpen, setDeskOpen] = useState(false);
@@ -33,7 +34,11 @@ export default function WhatsAppButton() {
         </motion.button>
       </div>
 
-      <CorridorDeskModal isOpen={deskOpen} onClose={() => setDeskOpen(false)} />
+      {deskOpen && (
+        <Suspense fallback={null}>
+          <CorridorDeskModal isOpen={deskOpen} onClose={() => setDeskOpen(false)} />
+        </Suspense>
+      )}
     </>
   );
 }

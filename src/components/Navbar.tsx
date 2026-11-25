@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, lazy, Suspense } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { 
   ShieldCheck, 
@@ -17,7 +17,8 @@ import {
   PHONE_DISPLAY, 
   RECRUITING_LICENSE 
 } from '../constants';
-import DemandOrderModal from './DemandOrderModal';
+
+const DemandOrderModal = lazy(() => import('./DemandOrderModal'));
 
 export default function Navbar() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -297,7 +298,11 @@ export default function Navbar() {
       </nav>
 
       {/* Demand Order Modal */}
-      <DemandOrderModal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} />
+      {isModalOpen && (
+        <Suspense fallback={null}>
+          <DemandOrderModal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} />
+        </Suspense>
+      )}
     </>
   );
 }
