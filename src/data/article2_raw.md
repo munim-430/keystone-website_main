@@ -2,7 +2,7 @@
 
 **Author:** Technical Operations & Quality Assurance Desk  
 **Entity:** Keystone Overseas — European Technical Placement & Workforce Division  
-**Location:** Dhanmondi Testing Facility, Sobhanbag Road No. 16, Dhaka 1207, Bangladesh  
+**Location:** Suite- 1, 4th Floor, 5/4, Tollabag (Sobhanbag), Shahbag, Dhaka-1000, Bangladesh  
 **Target Sector:** European Marine Construction, Offshore Fabrication, and High-Pressure Pipeline Infrastructure  
 **Inspection Protocols:** ISO 9606-1 Level B, AWS D1.1/D1.1M, ISO 17636-1 Class B (RT), ISO 17640 (UT)  
 
@@ -190,6 +190,6 @@ In strict adherence to the Statutory Compliance Standards (EPP) and internationa
 ---
 
 *Keystone Overseas — European Technical Placement & Workforce Division*  
-*Sobhanbag Road No. 16, Dhanmondi, Dhaka 1207, Bangladesh*  
+*Suite- 1, 4th Floor, 5/4, Tollabag (Sobhanbag), Shahbag, Dhaka-1000, Bangladesh*  
 *Technical Inquiries:* `munim@keystoneoverseasbd.com` | `Fahim@keystoneoverseasbd.com` | `+880 1941 646278`  
 *Official Motto:* **Your Pathway Beyond Borders**
