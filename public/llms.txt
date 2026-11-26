@@ -1,12 +1,12 @@
-# Keystone Overseas (RL-1840) — Sovereign B2B Manpower Agency & Dhanmondi Technical Testing Hub
+# Keystone Overseas — B2B Workforce Consultancy & Authorized BMET RL-1840 Sub-Agent
 
-> Government-licensed Bangladeshi B2B workforce deployment enterprise headquartered in Sobhanbag, Dhanmondi, Dhaka 1207, Bangladesh.
-> Supplying EN ISO 9606-1 and BTEB certified tradespeople (6G welders, CNC machinists, civil crews, MEP technicians, and reach-truck/logistics operators) to European Union and GCC contractors under BMET and RBA 7.0 compliance.
+> Dhaka-registered consultancy (DSCC Trade License: TRAD/DSCC/020645/2026, Category: Consultant) and authorized sub-agent operating under BMET Recruiting License RL-1840 at 5/4, Tollabag (Sobhanbag), Suite- 1, 4th Floor, Shahbag, Dhaka-1000, Bangladesh.
+> Supplying EN ISO 9606-1 and BTEB certified tradespeople (6G welders, CNC machinists, civil crews, MEP technicians, and reach-truck/logistics operators) to European Union and GCC contractors under RBA 7.0 compliance.
 
 - Full Machine-Readable Compendium: [llms-full.txt](https://www.keystoneoverseasbd.com/llms-full.txt)
-- Recruiting License: **RL-1840** (Ministry of Expatriates' Welfare & Overseas Employment, Bangladesh)
-- Regulatory Integration: Bureau of Manpower, Employment and Training (BMET) & BOESL
-- Headquarters & Testing Bays: Suite- 1, 4th Floor, House 5/4, Sobhanbag, Road No. 16, Dhanmondi, Dhaka 1207, Bangladesh
+- Trade License: **TRAD/DSCC/020645/2026** (Dhaka South City Corporation, Category: Consultant)
+- Recruiting Authorization: **Authorized Sub-Agent under BMET Recruiting License RL-1840**
+- Headquarters & Testing Bays: Suite- 1, 4th Floor, 5/4, Tollabag (Sobhanbag), Shahbag, Dhaka-1000, Bangladesh
 - B2B Procurement Desk: b2b@keystoneoverseasbd.com | compliance@keystoneoverseasbd.com | +880 1941 646278
 
 ## B2B Employer Corridors

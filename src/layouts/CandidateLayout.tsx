@@ -43,8 +43,8 @@ function CandidateLayoutInner() {
       <Helmet>
         <title>
           {lang === 'bn' 
-            ? 'দক্ষ কারিগর নিবন্ধন ও ট্রেড টেস্ট | কীস্টোন (RL-1840)' 
-            : 'Candidate Trade Testing Portal | Keystone (RL-1840)'}
+            ? 'দক্ষ কারিগর নিবন্ধন ও ট্রেড টেস্ট | কীস্টোন' 
+            : 'Candidate Trade Testing Portal | Keystone Overseas'}
         </title>
         <meta name="robots" content="index, follow" />
         {!isGuidesRoute && (
@@ -67,8 +67,8 @@ function CandidateLayoutInner() {
             <span className="w-2 h-2 rounded-full bg-emerald-400 inline-block animate-pulse" />
             <span>
               {lang === 'bn'
-                ? 'ধানমন্ডি সেন্টারে সরাসরি কাজের পরীক্ষা চলছে · সরকারি লাইসেন্স RL-1840'
-                : 'Dhanmondi Testing Bays Active · BMET Licensed Corridor RL-1840'}
+                ? 'সোবাহানবাগ সেন্টারে সরাসরি কাজের পরীক্ষা চলছে · RL-1840 অনুমোদিত সাব-এজেন্ট'
+                : 'Sobhanbag Testing Bays Active · Authorized RL-1840 Sub-Agent'}
             </span>
           </div>
 
@@ -214,11 +214,11 @@ function CandidateLayoutInner() {
             <p className="text-xs sm:text-sm leading-relaxed text-amber-100/90">
               {lang === 'bn' ? (
                 <>
-                  বিদেশে কাজের সুযোগ পাওয়ার মূল কথা হলো আপনার নিজের হাতের কাজ। কীস্টোন ওভারসিজের যাবতীয় কাজকর্ম চলে ঢাকার ধানমন্ডি অফিস থেকে। দেশের কোনো জেলায় বা মহল্লায় আমাদের কোনো দালাল বা মধ্যস্বত্বভোগী নেই। কারো সঙ্গে কোনো প্রকার টাকা-পয়সার লেনদেন করবেন না। পরীক্ষায় পাস করলে বাকি কাজ নিয়মমাফিক সরকারিভাবে হবে।
+                  বিদেশে কাজের সুযোগ পাওয়ার মূল কথা হলো আপনার নিজের হাতের কাজ। কীস্টোন ওভারসিজ (DSCC TRAD/020645/2026, অনুমোদিত RL-1840 সাব-এজেন্ট) সব ট্রেড টেস্ট ও কাগজপত্র যাচাই সরাসরি আমাদের তল্লাবাগ, সোবাহানবাগ অফিস থেকেই পরিচালনা করে। বাইরের কোনো অপরিচিত দালালের সঙ্গে লেনদেন করবেন না। পরীক্ষায় টিকলে বাকি সব প্রক্রিয়া নিয়মমাফিক সরকারি পথেই সম্পন্ন হবে।
                 </>
               ) : (
                 <>
-                  Technical competency and practical trade performance are the sole criteria for overseas mobilization. All Keystone Overseas screening operations are conducted exclusively at our Dhanmondi Headquarters in Dhaka. We have no district sub-agents, local brokers, or field middlemen. Never engage in unauthorized transactions with third parties.
+                  Technical competency and practical trade performance are the sole criteria for overseas mobilization. Keystone Overseas operates as a Dhaka-registered consultancy (DSCC TRAD/DSCC/020645/2026) and authorized sub-agent under BMET Recruiting License RL-1840 from 5/4, Tollabag (Sobhanbag), Shahbag, Dhaka-1000. Never engage in unauthorized transactions with unverified third parties.
                 </>
               )}
             </p>

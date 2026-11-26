@@ -2,7 +2,7 @@
 
 **Document Series:** European Workforce Compliance & Cross-Border Procurement Whitepaper  
 **Author:** Keystone Overseas — European Technical Placement & Workforce Infrastructure Division  
-**Corporate Headquarters:** Suite- 1, 4th Floor, House 5/4, Sobhanbag, Road No. 16, Dhanmondi, Dhaka 1207, Bangladesh  
+**Corporate Headquarters:** Suite- 1, 4th Floor, 5/4, Tollabag (Sobhanbag), Shahbag, Dhaka-1000, Bangladesh  
 **Technical Verification Hub:** Dhanmondi Technical Screening Facility & Welding Testing Bays, Dhaka  
 **Canonical Desk:** `b2b@keystoneoverseasbd.com` | `compliance@keystoneoverseasbd.com` | WhatsApp/Phone: `+880 1941 646278`  
 **Compliance Standards:** Responsible Business Alliance (RBA 7.0/8.0), ILO Convention No. 181, EU CSDDD (Directive 2024/1760), German LkSG, French Duty of Vigilance
@@ -180,7 +180,7 @@ The table below contrasts the legal, compliance, and operational divergence betw
 | Performance & Compliance Dimension | Traditional Retail Recruitment Agencies | Keystone Overseas Sovereign Channel |
 | :--- | :--- | :--- |
 | **Worker Fee Model** | **Worker-Pays**: $3,000–$7,000 collected from candidate via debt. | **100% Statutory Compliance**: $0.00 charged to candidate. Full RBA 7.0 compliance. |
-| **Recruitment Intermediaries** | 4–6 tiers of unregulated rural sub-agents (*dalals*). | **Zero Sub-Agents**: 100% direct sourcing via technical institutes & BTEB. |
+| **Recruitment Intermediaries** | 4–6 tiers of unregulated rural sub-agents (*dalals*). | **Direct Office Screening**: 100% direct sourcing via technical institutes & BTEB. |
 | **Regulatory Audit Exposure** | High risk of CSDDD, LkSG, and modern slavery civil liability. | **Audit-Proof**: Full chain-of-custody documentation & transparent B2B SLA. |
 | **Trade Competence Screening** | Paper-based CV claims; unverified trade certificates. | **Physical Verification**: Hands-on testing at Dhanmondi technical facility. |
 | **Worker Psychology on Site** | Severe anxiety, debt distress, 3.4x higher accident risk. | **Focused, Motivated, Debt-Free**: Full productivity from Day 1. |
@@ -233,7 +233,7 @@ European General Contractors, EPC Joint Ventures, and Trade Consortia can engage
 - **Corporate Operations & Strategy**: Munim Chowdhury (`munim@keystoneoverseasbd.com`)
 - **B2B Demand Orders & Consortia Desk**: `b2b@keystoneoverseasbd.com`
 - **Global Compliance & Social Audit Division**: `compliance@keystoneoverseasbd.com`
-- **Corporate Headquarters**: Suite- 1, 4th Floor, House 5/4, Sobhanbag, Road No. 16, Dhanmondi, Dhaka 1207, Bangladesh
+- **Corporate Headquarters**: Suite- 1, 4th Floor, 5/4, Tollabag (Sobhanbag), Shahbag, Dhaka-1000, Bangladesh
 - **Direct B2B Hotline & Verified WhatsApp**: `+880 1941 646278` (International: `+8801941646278`)
 
 ---

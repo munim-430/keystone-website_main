@@ -79,7 +79,7 @@ export default function Romania() {
   const faqs = [
     {
       q: 'Why should Romanian employers hire Bangladeshi workers through Keystone Overseas?',
-      a: 'Keystone Overseas is a licensed manpower agency in Bangladesh for Romania operating with complete IGI regulatory compliance. We provide pre-tested, certified construction workers, welders, and warehouse staff with guaranteed trade competencies, zero worker recruitment fees, and a 90-day replacement warranty.'
+      a: 'Keystone Overseas is a Dhaka-registered consultancy (DSCC TRAD/DSCC/020645/2026) operating as an authorized sub-agent under accredited BMET Recruiting License RL-1840 with full IGI compliance. We coordinate pre-tested construction workers, welders, and warehouse staff alongside a 90-day replacement warranty.'
     },
     {
       q: 'How long does the Romania work permit recruitment process take from Bangladesh?',
@@ -115,7 +115,7 @@ export default function Romania() {
   return (
     <div className="min-h-screen bg-white text-[#03203D] font-sans selection:bg-red-100 selection:text-[#EB2F33]">
       <Helmet>
-        <title>Romania Manpower Recruitment — Keystone (RL-1840)</title>
+        <title>Romania Manpower Recruitment — Keystone Overseas</title>
         <meta 
           name="description" 
           content="Institutional B2B manpower agency in Bangladesh for Romanian employers. Recruit certified construction workers, welders, and logistics staff with IGI work permit clearance in 45 days." 
@@ -142,12 +142,12 @@ export default function Romania() {
             <div className="lg:col-span-8 space-y-6">
               <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-[#03203D] tracking-tight leading-[1.1] font-display">
                 Hire Bangladeshi Workers for Romania. <br />
-                <span className="text-[#1E40AF]">Premier Licensed Manpower Agency in Bangladesh.</span>
+                <span className="text-[#1E40AF]">Authorized BMET Sub-Agent &amp; Workforce Consultancy.</span>
               </h1>
 
               {/* Exact First 100 Words Grounding */}
               <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-sans max-w-3xl">
-                Romanian general contractors, industrial manufacturers, and logistics aggregators face an acute domestic labor shortage across Bucharest, Cluj-Napoca, and Timișoara. Keystone Overseas is Bangladesh's licensed manpower recruitment agency supplying certified, trade-tested Bangladeshi workers for Romanian enterprises under statutory General Inspectorate for Immigration (IGI) work permit guidelines. From bilateral quota attestation to final Type D/AM consular visa issuance at the Embassy of Romania in Dhaka, we guarantee auditable recruitment, transparent deployment timelines, and full regulatory compliance.
+                Romanian general contractors, industrial manufacturers, and logistics aggregators face an acute domestic labor shortage across Bucharest, Cluj-Napoca, and Timișoara. Keystone Overseas operates from Dhaka (DSCC TRAD/DSCC/020645/2026) as an authorized sub-agent and technical testing consultancy under accredited BMET Recruiting License RL-1840, coordinating pre-tested Bangladeshi tradespeople for Romanian employers under General Inspectorate for Immigration (IGI) rules. From quota verification to Type D/AM visa stamping and BMET clearance, we ensure auditable mobilization timelines.
               </p>
 
               <div className="flex flex-wrap gap-4 pt-2">

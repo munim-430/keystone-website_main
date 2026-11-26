@@ -49,8 +49,8 @@ export const WORKER_ARTICLES: WorkerArticle[] = [
     corridorTag: 'Dhanmondi Bays 01–05',
     coverImage: '/hero-bangladeshi-workers-europe.webp',
     recommendedTradeId: '6g-welder',
-    authorBn: 'কীস্টোন ওভারসিজ কারিগরি টিম · RL-1840',
-    authorEn: 'Keystone Overseas Technical Directorship · RL-1840',
+    authorBn: 'কীস্টোন ওভারসিজ কারিগরি টিম · RL-1840 সাব-এজেন্ট',
+    authorEn: 'Keystone Overseas Technical Desk · RL-1840 Sub-Agent',
     sections: [
       {
         headingBn: 'দরজার বাইরে দাঁড়ানো জড়তাটুকু',
@@ -188,11 +188,11 @@ export const WORKER_ARTICLES: WorkerArticle[] = [
     readTimeBn: '৪ মিনিট পড়া',
     readTimeEn: '4 min read',
     datePublished: '2026-11-26',
-    corridorTag: 'BMET · RL-1840',
+    corridorTag: 'BMET · RL-1840 Sub-Agent',
     coverImage: '/worker-thumb-cnc.webp',
     recommendedTradeId: 'cnc-operator',
-    authorBn: 'কনস্যুলার ও বিএমইটি ডেস্ক · RL-1840',
-    authorEn: 'Consular & BMET Desk · RL-1840',
+    authorBn: 'কনস্যুলার ও বিএমইটি ডেস্ক · RL-1840 সাব-এজেন্ট',
+    authorEn: 'Consular & BMET Desk · RL-1840 Sub-Agent',
     sections: [
       {
         headingBn: 'অজানা থাকলে ভয় বেশি লাগে',
@@ -313,8 +313,8 @@ export const WORKER_ARTICLES: WorkerArticle[] = [
     corridorTag: 'Qiwa · FWCMS · Sec 60K',
     coverImage: '/worker-thumb-welder.webp',
     recommendedTradeId: 'forklift-driver',
-    authorBn: 'কমপ্লায়েন্স ও সুরক্ষা ডেস্ক · RL-1840',
-    authorEn: 'Compliance & Welfare Desk · RL-1840',
+    authorBn: 'কমপ্লায়েন্স ও সুরক্ষা ডেস্ক · RL-1840 সাব-এজেন্ট',
+    authorEn: 'Compliance & Welfare Desk · RL-1840 Sub-Agent',
     sections: [
       {
         headingBn: 'অন্ধকারে সই নয়, নিজের কাগজ বুঝে নেওয়া',
@@ -332,10 +332,10 @@ export const WORKER_ARTICLES: WorkerArticle[] = [
         headingBn: 'নিজের পাসপোর্ট নিজের হেফাজতে',
         headingEn: 'Your passport belongs in your own hands',
         paragraphsBn: [
-          'মালয়েশিয়ার অ্যাক্ট ১৫০ এবং আন্তর্জাতিক RBA 7.0 শ্রম নীতিমালা অনুযায়ী কোনো কর্মীর পাসপোর্ট কেউ জোর করে আটকে রাখতে পারে না। কীস্টোন ওভারসিজ (RL-1840) কেবল সেই সব বিদেশি কোম্পানির কাজেই লোক পাঠায়, যারা কর্মীদের সম্মান আর বৈধ অধিকার মেনে চলে।'
+          'মালয়েশিয়ার অ্যাক্ট ১৫০ এবং আন্তর্জাতিক RBA 7.0 শ্রম নীতিমালা অনুযায়ী কোনো কর্মীর পাসপোর্ট কেউ জোর করে আটকে রাখতে পারে না। কীস্টোন ওভারসিজ (RL-1840 অনুমোদিত সাব-এজেন্ট) কেবল সেই সব বিদেশি কোম্পানির কাজেই সমন্বয় করে, যারা কর্মীদের সম্মান আর বৈধ অধিকার মেনে চলে।'
         ],
         paragraphsEn: [
-          'Under Malaysian Passports Act 150 and RBA 7.0 standards, workers retain possession of their personal identity documents. Keystone Overseas (RL-1840) partners strictly with compliant employers.'
+          'Under Malaysian Passports Act 150 and RBA 7.0 standards, workers retain possession of their personal identity documents. Keystone Overseas (authorized sub-agent under RL-1840) coordinates strictly with compliant employers.'
         ],
         calloutBn: 'যেকোনো সন্দেহে: অচেনা কারো কথায় বিশ্বাস না করে ফ্লাইটের আগে ধানমন্ডি অফিসের সরাসরি নম্বরে (+৮৮০ ১৯৪১ ৬৪৬২৭৮) কথা বলে কাগজ যাচাই করে নিন।',
         calloutEn: 'Verification Line: Always cross-check any travel or contract update directly with our Dhanmondi desk at +880 1941 646278.'

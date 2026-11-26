@@ -13,20 +13,20 @@ import {
 export function StructuredData() {
   const graph = {
     '@context': 'https://schema.org',
-    '@type': 'EmploymentAgency',
-    '@id': 'https://keystoneoverseasbd.com/#employmentagency',
+    '@type': ['ProfessionalService', 'Organization'],
+    '@id': 'https://www.keystoneoverseasbd.com/#organization',
     name: BRAND_NAME,
-    url: 'https://keystoneoverseasbd.com/',
-    logo: 'https://keystoneoverseasbd.com/logo.png',
-    image: 'https://keystoneoverseasbd.com/logo.png',
+    url: 'https://www.keystoneoverseasbd.com/',
+    logo: 'https://www.keystoneoverseasbd.com/logo.svg',
+    image: 'https://www.keystoneoverseasbd.com/hero-bangladeshi-workers-europe.webp',
     telephone: PHONE_DISPLAY,
     email: B2B_EMAIL,
     address: {
       '@type': 'PostalAddress',
       streetAddress: OFFICE_ADDRESS,
-      addressLocality: 'Dhanmondi',
+      addressLocality: 'Shahbag',
       addressRegion: 'Dhaka',
-      postalCode: '1207',
+      postalCode: '1000',
       addressCountry: 'BD',
     },
     areaServed: [
@@ -37,11 +37,11 @@ export function StructuredData() {
       { '@type': 'Country', name: 'Malaysia' }
     ],
     knowsAbout: [
-      'Licensed cross-border recruitment from Bangladesh',
+      'Authorized BMET RL-1840 sub-agent workforce coordination',
       'European IGI and Voivodeship work permit facilitation',
       'Decreto Flussi bilateral Italian quotas',
       'Certified 3G/6G welders and heavy construction crews',
-      'statutory clearance recruitment compliance (RBA 7.0)'
+      'Statutory clearance recruitment compliance (RBA 7.0)'
     ]
   };
 
@@ -89,8 +89,8 @@ export function HomepageTrust() {
         <div className="flex items-center gap-3">
           <Building2 className="w-6 h-6 text-[#639CC5]" />
           <div>
-            <p className="font-bold text-white font-display">Keystone Overseas Sovereign B2B Desk</p>
-            <p className="text-slate-400">Dhanmondi Technical Screening Facility & Welding Testing Bays, Dhaka</p>
+            <p className="font-bold text-white font-display">Keystone Overseas Consultancy & B2B Desk</p>
+            <p className="text-slate-400">Suite- 1, 4th Floor, 5/4, Tollabag (Sobhanbag), Shahbag, Dhaka-1000</p>
           </div>
         </div>
         <div className="flex items-center gap-6 font-mono text-[11px]">
@@ -112,17 +112,17 @@ export function VerifiedSuccessStories() {
   return (
     <div className="min-h-screen bg-[#03203D] text-slate-100 pt-24 pb-20">
       <Helmet>
-        <title>Verified Manpower Deployments | Keystone (RL-1840)</title>
+        <title>Verified Manpower Deployments | Keystone Overseas</title>
         <meta
           name="description"
-          content="Audited cross-border manpower deployments from Bangladesh to Romania, Poland, Italy, Saudi Arabia, and Malaysia under RL-1840 and BMET Smart Card attestation."
+          content="Audited cross-border manpower deployments from Bangladesh to Romania, Poland, Italy, Saudi Arabia, and Malaysia coordinated under BMET RL-1840 sub-agent channel."
         />
         <link rel="canonical" href="https://www.keystoneoverseasbd.com/success-stories" />
       </Helmet>
       <div className="max-w-5xl mx-auto px-4 space-y-10">
         <div>
           <span className="inline-block text-xs font-mono uppercase tracking-widest text-[#639CC5] mb-3">
-            Audit Dossier · RL-1840 Track Record
+            Audit Dossier · RL-1840 Sub-Agent Track Record
           </span>
           <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-4 font-display">
             Verified Cross-Border Deployment Track Record

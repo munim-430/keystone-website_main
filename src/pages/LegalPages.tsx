@@ -13,8 +13,8 @@ export function PrivacyPolicy() {
   return (
     <div className="pt-24 pb-24 bg-[#03203D] min-h-screen text-slate-100">
       <Helmet>
-        <title>Privacy & Data Protection | Keystone (RL-1840)</title>
-        <meta name="description" content="Corporate privacy, GDPR safeguards, and BMET biometric data governance policy for Keystone Overseas RL-1840 operations." />
+        <title>Privacy & Data Protection | Keystone Overseas</title>
+        <meta name="description" content="Corporate privacy, GDPR safeguards, and BMET dossier governance policy for Keystone Overseas (DSCC TRAD/DSCC/020645/2026) operating under BMET RL-1840." />
         <link rel="canonical" href="https://www.keystoneoverseasbd.com/privacy" />
       </Helmet>
       <main className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16 bg-[#011427] border border-[#639CC5]/25 rounded-2xl">
@@ -22,7 +22,7 @@ export function PrivacyPolicy() {
         <p className="text-[#639CC5] text-xs font-mono mb-8">Corporate Governance Standard · Last Updated: November 2026</p>
         
         <Section title="1. Enterprise Demand & Candidate Data Ingestion">
-          <p>{BRAND_NAME} (RL-1840) collects corporate employer demand specifications, technical trade benchmarks, passport identifiers, and candidate assessment dossiers solely to execute authorized cross-border manpower recruitment mandates under Bangladesh Ministry of Expatriates&apos; Welfare and Overseas Employment oversight.</p>
+          <p>{BRAND_NAME} (DSCC Trade License TRAD/DSCC/020645/2026, Category: Consultant), operating as an authorized sub-agent under accredited BMET Recruiting License RL-1840, collects corporate employer demand specifications, technical trade benchmarks, passport identifiers, and candidate assessment dossiers solely to execute authorized cross-border manpower coordination mandates.</p>
           <p>Personal data submitted by corporate procurement officers or skilled Bangladeshi tradespeople through our Dhanmondi assessment registry is processed strictly on lawful contractual necessity and explicit applicant consent.</p>
         </Section>
         
@@ -50,16 +50,16 @@ export function TermsOfService() {
   return (
     <div className="pt-24 pb-24 bg-[#03203D] min-h-screen text-slate-100">
       <Helmet>
-        <title>Terms of B2B Service & SLA | Keystone (RL-1840)</title>
-        <meta name="description" content="Commercial recruitment terms, RBA 7.0 governance, and regulatory service level agreement for Keystone Overseas B2B manpower operations." />
+        <title>Terms of B2B Service & SLA | Keystone Overseas</title>
+        <meta name="description" content="Commercial workforce consultancy terms, RBA 7.0 governance, and RL-1840 sub-agent service level agreement for Keystone Overseas." />
         <link rel="canonical" href="https://www.keystoneoverseasbd.com/terms" />
       </Helmet>
       <main className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-16 bg-[#011427] border border-[#639CC5]/25 rounded-2xl">
         <h1 className="text-3xl sm:text-4xl font-extrabold text-white mb-3 font-display">Terms of B2B Service & Recruitment SLA</h1>
         <p className="text-[#639CC5] text-xs font-mono mb-8">B2B Master Terms · Last Updated: November 2026</p>
         
-        <Section title="1. Sovereign Regulatory Compliance & Licensing">
-          <p>All cross-border recruitment mandates executed by {BRAND_NAME} operate under Bangladesh Recruiting License RL-1840 in strict accordance with the Overseas Employment and Migrants Act, BMET emigration clearance regulations, and applicable destination-country labor statutes including Romanian Law 53/2003, Poland Labor Code, Italian Decreto Flussi CCNL, Saudi Qiwa regulations, and Malaysian JTKSM Section 60K.</p>
+        <Section title="1. Regulatory Registration & RL-1840 Sub-Agent Mandate">
+          <p>All cross-border workforce consultancy and screening services executed by {BRAND_NAME} operate under Dhaka South City Corporation Trade License TRAD/DSCC/020645/2026 (Consultant) and an authorized sub-agent mandate under accredited BMET Recruiting License RL-1840, complying with the Overseas Employment and Migrants Act, BMET emigration clearance regulations, Romanian Law 53/2003, Poland Labor Code, Italian Decreto Flussi CCNL, Saudi Qiwa regulations, and Malaysian JTKSM Section 60K.</p>
         </Section>
         
         <Section title="2. Ethical RBA 7.0 Governance & Workplace Welfare">

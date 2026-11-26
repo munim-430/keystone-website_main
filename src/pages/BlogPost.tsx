@@ -130,7 +130,7 @@ export default function BlogPost() {
             </div>
 
             <div className="text-[11px] font-mono text-slate-400 hidden sm:block">
-              RL-1840 Regulatory Clearance
+              RL-1840 Sub-Agent Desk
             </div>
           </div>
         </header>

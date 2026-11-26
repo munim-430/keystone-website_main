@@ -49,12 +49,22 @@
     {
       "source": "/:path*",
       "has": [
+        { "type": "host", "value": "keystoneoverseasbd.com" }
+      ],
+      "destination": "https://www.keystoneoverseasbd.com/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/:path*",
+      "has": [
         { "type": "host", "value": "keystoneeducations.com" }
       ],
       "destination": "https://www.keystoneeducations.com/:path*",
       "statusCode": 301
     },
 
+    { "source": "/about", "destination": "/", "statusCode": 301 },
+    { "source": "/services", "destination": "/", "statusCode": 301 },
     { "source": "/workforce", "destination": "/", "statusCode": 301 },
     { "source": "/manpower", "destination": "/", "statusCode": 301 },
     { "source": "/recruitment", "destination": "/", "statusCode": 301 },

@@ -6,6 +6,7 @@ import {
   B2B_EMAIL, 
   PHONE_DISPLAY, 
   OFFICE_ADDRESS, 
+  TRADE_LICENSE,
   RECRUITING_LICENSE, 
   BMET_CLEARANCE 
 } from '../constants';
@@ -29,9 +30,10 @@ export default function Footer() {
             />
           </Link>
           <p className="text-xs text-slate-300 leading-relaxed max-w-sm">
-            Institutional B2B manpower recruitment enterprise based in Dhaka, Bangladesh. Licensed to mobilize trade-tested industrial, construction, and logistics personnel for European and GCC contractors under strict international ethical standards.
+            Government-registered technical workforce consultancy in Dhaka operating as an authorized sub-agent and screening partner under BMET Recruiting License RL-1840 for European and GCC contractors.
           </p>
           <div className="space-y-1 font-mono text-[11px] text-[#639CC5]">
+            <p>• {TRADE_LICENSE}</p>
             <p>• {RECRUITING_LICENSE}</p>
             <p>• {BMET_CLEARANCE}</p>
           </div>
@@ -119,7 +121,7 @@ export default function Footer() {
 
       {/* Subtle Sister Concern Statement (Strictly isolated from main navigation) */}
       <div className="max-w-7xl mx-auto mt-4 pt-4 border-t border-[#639CC5]/10 text-center text-[11px] text-slate-500">
-        Keystone Overseas operates exclusively as a licensed cross-border manpower recruitment entity. Sister concern divisions within the Keystone Group ecosystem: 
+        Keystone Overseas is a Dhaka-registered consultancy (DSCC TRAD/DSCC/020645/2026) and authorized sub-agent operating under BMET Recruiting License RL-1840. Sister concern divisions within the Keystone Group ecosystem: 
         <a href="https://keystoneacademy.bd" target="_blank" rel="noreferrer" className="text-[#639CC5] hover:underline ml-1">Keystone Academy (Higher Education)</a> · 
         <a href="https://kstravels.bd" target="_blank" rel="noreferrer" className="text-[#639CC5] hover:underline ml-1">KS Travels (Logistics & Tours)</a>.
       </div>

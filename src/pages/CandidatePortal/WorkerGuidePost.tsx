@@ -51,7 +51,7 @@ export default function WorkerGuidePost() {
     datePublished: article.datePublished,
     author: {
       '@type': 'Organization',
-      name: 'Keystone Overseas (RL-1840)',
+      name: 'Keystone Overseas (RL-1840 Sub-Agent)',
     },
     mainEntityOfPage: canonicalUrl,
   };

@@ -41,7 +41,7 @@ export default function Blog() {
   return (
     <div className="min-h-screen bg-white text-[#03203D] font-sans selection:bg-red-100 selection:text-[#EB2F33]">
       <Helmet>
-        <title>Corridor & Compliance Briefs | Keystone (RL-1840)</title>
+        <title>Corridor & Compliance Briefs | Keystone Overseas</title>
         <meta 
           name="description" 
           content="Authoritative legal guides, technical trade-testing protocols, and European cross-border labor compliance whitepapers from Keystone Overseas." 

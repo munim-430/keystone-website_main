@@ -47,8 +47,8 @@ export default function WorkerGuides() {
       <Helmet>
         <title>
           {lang === 'bn'
-            ? 'কারিগরদের বিদেশ যাত্রার গাইড | কীস্টোন (RL-1840)'
-            : 'Skilled Worker Guides & Tips | Keystone (RL-1840)'}
+            ? 'কারিগরদের বিদেশ যাত্রার গাইড | কীস্টোন ওভারসিজ'
+            : 'Skilled Worker Guides & Tips | Keystone Overseas'}
         </title>
         <meta
           name="description"
@@ -65,8 +65,8 @@ export default function WorkerGuides() {
             <BookOpen className="w-4 h-4 text-[#EB2F33]" />
             <span>
               {lang === 'bn'
-                ? 'কারিগরদের জন্য সহজ গাইড · সরকারি লাইসেন্স RL-1840'
-                : 'SKILLED WORKER HANDBOOK · BMET RL-1840'}
+                ? 'কারিগরদের জন্য সহজ গাইড · RL-1840 অনুমোদিত সাব-এজেন্ট'
+                : 'SKILLED WORKER HANDBOOK · RL-1840 SUB-AGENT'}
             </span>
           </div>
 

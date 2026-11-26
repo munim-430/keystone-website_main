@@ -77,7 +77,7 @@ export default function Poland() {
   const faqs = [
     {
       q: 'How does Keystone Overseas support Polish employers in hiring Bangladeshi workers?',
-      a: 'Keystone Overseas provides licensed manpower supply from Bangladesh to Poland under regional Voivodeship Type A Work Permit regulations. We provide pre-screened factory operators, warehouse staff, and CNC technicians with verified trade competencies and zero employer recruitment liability.'
+      a: 'Keystone Overseas coordinates skilled manpower supply from Bangladesh to Poland as a Dhaka-registered consultancy (DSCC TRAD/DSCC/020645/2026) and authorized sub-agent under BMET Recruiting License RL-1840, mobilizing pre-screened factory operators, warehouse staff, and CNC technicians for Voivodeship Type A work permits.'
     },
     {
       q: 'What is the processing timeline for a Polish Voivodeship Type A work permit?',
@@ -113,7 +113,7 @@ export default function Poland() {
   return (
     <div className="min-h-screen bg-white text-[#03203D] font-sans selection:bg-red-100 selection:text-[#EB2F33]">
       <Helmet>
-        <title>Poland Skilled Workforce Supply — Keystone (RL-1840)</title>
+        <title>Poland Skilled Workforce Supply — Keystone Overseas</title>
         <meta 
           name="description" 
           content="Authorized Polish workforce recruitment agency in Bangladesh. Sourcing skilled factory operators, warehouse staff, and CNC technicians with Voivodeship Type A work permits." 

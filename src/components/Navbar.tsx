@@ -88,7 +88,7 @@ export default function Navbar() {
               <span className={`block text-[9px] font-mono uppercase tracking-wider font-semibold mt-0.5 transition-colors whitespace-nowrap ${
                 isTransparent ? 'text-white/95 [text-shadow:0_1px_3px_rgba(0,0,0,0.95)]' : 'text-[#86868B]'
               }`}>
-                RL-1840 · BMET Agency
+                Consultancy · RL-1840 Sub-Agent
               </span>
             </div>
           </Link>

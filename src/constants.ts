@@ -3,8 +3,9 @@ export const BRAND_TAGLINE = 'Global Workforce Infrastructure & Cross-Border Sta
 export const BRAND_DOMAIN = 'keystoneoverseasbd.com';
 export const BRAND_URL = 'https://www.keystoneoverseasbd.com';
 
-export const RECRUITING_LICENSE = 'RL-1840 (Approved by Ministry of Expatriates\' Welfare & Overseas Employment)';
-export const BMET_CLEARANCE = 'Bureau of Manpower, Employment and Training (BMET) & BOESL Integrated';
+export const TRADE_LICENSE = 'DSCC TRAD/DSCC/020645/2026 (Category: Consultant)';
+export const RECRUITING_LICENSE = 'Authorized Sub-Agent under BMET RL-1840';
+export const BMET_CLEARANCE = 'BMET Emigration Clearance via Accredited RL-1840 Partner';
 export const ETHICAL_STANDARD = 'RBA 7.0 & JTKSM Act 1955 Section 60K (Statutory Compliance Framework)';
 
 export const WHATSAPP_NUMBER = '8801941646278';
@@ -17,6 +18,6 @@ export const B2B_EMAIL = 'b2b@keystoneoverseasbd.com';
 export const COMPLIANCE_EMAIL = 'compliance@keystoneoverseasbd.com';
 export const OPERATIONS_EMAIL = 'munim@keystoneoverseasbd.com';
 
-export const OFFICE_ADDRESS = 'Suite- 1, 4th Floor, House 5/4, Sobhanbag, Road No. 16, Dhanmondi, Dhaka 1207, Bangladesh';
-export const TRADE_FACILITY_ADDRESS = 'Dhanmondi Technical Screening Facility & Welding Testing Bays, Dhaka, Bangladesh';
+export const OFFICE_ADDRESS = 'Suite- 1, 4th Floor, 5/4, Tollabag (Sobhanbag), Shahbag, Dhaka-1000, Bangladesh';
+export const TRADE_FACILITY_ADDRESS = 'Technical Screening & Trade Testing Bays — 5/4, Tollabag (Sobhanbag), Dhaka-1000';
 export const OFFICE_HOURS = 'Sun–Thu: 9:00 AM – 6:00 PM (GMT+6) | 24/7 B2B Emergency Consular Desk';

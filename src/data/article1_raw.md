@@ -3,7 +3,7 @@
 **Publication Entity:** Keystone Overseas Technical Placement & Workforce Division  
 **Canonical Domain:** [keystoneoverseasbd.com](https://www.keystoneoverseasbd.com)  
 **Corridor Focus:** Romania (IGI), Poland (Voivodeship), Italy (Decreto Flussi)  
-**Operational Headquarters:** Suite- 1, 4th Floor, House 5/4, Sobhanbag, Sobhanbag Road No. 16, Dhaka 1207, Bangladesh  
+**Operational Headquarters:** Suite- 1, 4th Floor, 5/4, Tollabag (Sobhanbag), Shahbag, Dhaka-1000, Bangladesh  
 **Corporate Slogan:** *Your Pathway Beyond Borders*  
 **Direct B2B Channels:** Phone/WhatsApp: `+880 1941 646278` | Email: `munim@keystoneoverseasbd.com` / `Fahim@keystoneoverseasbd.com`  
 
@@ -17,7 +17,7 @@ In Romania, the acceleration of the National Recovery and Resilience Plan (**PNR
 
 In Poland, automotive electrification, precision metal fabrication, and automated e-commerce distribution centers across Katowice, Wrocław, and Poznań face sustained operational vacancies. In Italy, agricultural consortia across Emilia-Romagna and Veneto, combined with industrial roadworks and intermodal freight yards in Lombardy, require disciplined, contract-bound field crews.
 
-To bridge these deficits without violating European Union regulatory frameworks, European enterprises increasingly turn to bilateral labor corridors with Bangladesh. As an institutional, licensed manpower agency operating out of Dhaka, **Keystone Overseas** bridges European corporate human resource departments with pre-tested, certified technical personnel. Navigating this pipeline requires a working command of statutory national quotas, administrative immigration milestones, consular execution protocols, and Bangladesh government clearance standards.
+To bridge these deficits without violating European Union regulatory frameworks, European enterprises increasingly turn to bilateral labor corridors with Bangladesh. As an authorized RL-1840 sub-agent and registered Dhaka technical consultancy, **Keystone Overseas** bridges European corporate human resource departments with pre-tested, certified technical personnel. Navigating this pipeline requires a working command of statutory national quotas, administrative immigration milestones, consular execution protocols, and Bangladesh government clearance standards.
 
 ```
 ┌──────────────────────────────────────────────────────────────────────────────────────────────────┐
@@ -291,6 +291,6 @@ To initiate an audited workforce procurement corridor or inspect candidate techn
 * **Executive Placement Director:** Munim Rahman  
 * **Direct Phone / WhatsApp:** `+880 1941 646278` (E.164: `+8801941646278`)  
 * **Official Institutional Inboxes:** `munim@keystoneoverseasbd.com` | `Fahim@keystoneoverseasbd.com`  
-* **Physical Headquarters & Screening Bay:** Suite- 1, 4th Floor, House 5/4, Sobhanbag, Sobhanbag Road No. 16, Dhaka 1207, Bangladesh  
+* **Physical Headquarters & Screening Bay:** Suite- 1, 4th Floor, 5/4, Tollabag (Sobhanbag), Shahbag, Dhaka-1000, Bangladesh  
 * **Official Digital Surface:** [keystoneoverseasbd.com/romania](https://www.keystoneoverseasbd.com/romania)  
 * **Institutional Principles:** Strict Statutory Compliance Standards | 45–60 Day Deployment Velocity | 90-Day Replacement Guarantee

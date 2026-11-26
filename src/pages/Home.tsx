@@ -289,23 +289,23 @@ export default function Home() {
         </aside>
       )}
       <Helmet>
-        <title>Keystone Overseas — B2B Manpower Bangladesh (RL-1840)</title>
-        <meta name="description" content="Premier licensed B2B manpower agency in Bangladesh. Sourcing trade-tested welders, construction crews, and logistics personnel for European and GCC employers with guaranteed 45-day SLA and 100% regulatory compliance." />
+        <title>Keystone Overseas — Workforce Consultancy Dhaka</title>
+        <meta name="description" content="Dhaka-registered workforce consultancy (DSCC TRAD/DSCC/020645/2026) and authorized BMET RL-1840 sub-agent. Trade-tested welders, construction crews, and logistics personnel for European and GCC employers." />
         <link rel="canonical" href="https://www.keystoneoverseasbd.com/" />
         <script type="application/ld+json">
           {JSON.stringify({
             "@context": "https://schema.org",
-            "@type": "EmploymentAgency",
+            "@type": "ProfessionalService",
             "name": BRAND_NAME,
             "url": "https://www.keystoneoverseasbd.com",
             "logo": "https://www.keystoneoverseasbd.com/logo.svg",
-            "description": "Licensed B2B cross-border manpower recruitment agency supplying certified skilled labor from Bangladesh to Europe and GCC.",
+            "description": "Dhaka-registered cross-border workforce consultancy (DSCC TRAD/DSCC/020645/2026) and authorized BMET RL-1840 sub-agent supplying trade-tested skilled talent to Europe and GCC.",
             "address": {
               "@type": "PostalAddress",
               "streetAddress": OFFICE_ADDRESS,
-              "addressLocality": "Dhanmondi",
+              "addressLocality": "Shahbag",
               "addressRegion": "Dhaka",
-              "postalCode": "1207",
+              "postalCode": "1000",
               "addressCountry": "BD"
             },
             "telephone": PHONE_DISPLAY,
@@ -820,9 +820,9 @@ export default function Home() {
             <div className="lg:col-span-7 grid sm:grid-cols-2 gap-5">
               <div className="apple-card bg-white border border-black/[0.06] p-7 rounded-3xl shadow-xs">
                 <ShieldCheck className="w-7 h-7 text-[#03203D] mb-3" />
-                <h3 className="font-bold text-[#1D1D1F] text-base mb-2">BMET Recruiting License {RECRUITING_LICENSE}</h3>
+                <h3 className="font-bold text-[#1D1D1F] text-base mb-2">DSCC Consultancy & {RECRUITING_LICENSE}</h3>
                 <p className="text-xs text-slate-600 leading-relaxed">
-                  Full government authorization under the Bangladesh Emigration Ordinance. Direct biometric clearance and BMET Smart Card verification.
+                  Registered under DSCC TRAD/DSCC/020645/2026 (Consultant) and operating as an authorized sub-agent facilitating BMET biometric clearance through accredited RL-1840 channels.
                 </p>
               </div>
 
@@ -963,7 +963,7 @@ export default function Home() {
               <span>•</span>
               <span>Email: {B2B_EMAIL}</span>
               <span>•</span>
-              <span>RL-1840 (Approved by BMET)</span>
+              <span>DSCC TRAD/DSCC/020645/2026 · RL-1840 Sub-Agent</span>
             </div>
           </div>
         </div>

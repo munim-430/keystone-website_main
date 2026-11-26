@@ -104,16 +104,20 @@ export default function DueDiligenceModal({ isOpen, onClose }: DueDiligenceModal
             <div className="bg-white rounded-2xl border border-slate-200 p-6 space-y-3">
               <h5 className="text-xs font-bold text-[#03203D] uppercase tracking-wider font-mono flex items-center gap-2">
                 <Building2 className="w-4 h-4 text-[#1E40AF]" />
-                <span>1. Government Licensing & Sovereign Credentials</span>
+                <span>1. Consultancy Trade License & RL-1840 Channel</span>
               </h5>
               <ul className="space-y-2.5 text-xs text-slate-700">
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                  <span><strong>Recruiting License:</strong> {RECRUITING_LICENSE}</span>
+                  <span><strong>Trade Registration:</strong> DSCC TRAD/DSCC/020645/2026 (Category: Consultant)</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                  <span><strong>Immigration Authority:</strong> {BMET_CLEARANCE}</span>
+                  <span><strong>BMET Sub-Agent Channel:</strong> {RECRUITING_LICENSE}</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                  <span><strong>Immigration Processing:</strong> {BMET_CLEARANCE}</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
@@ -134,7 +138,7 @@ export default function DueDiligenceModal({ isOpen, onClose }: DueDiligenceModal
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                  <span><strong>Zero Sub-Agent Corridor:</strong> Direct intake via Dhanmondi HQ eliminating informal district intermediaries</span>
+                  <span><strong>Direct Office Intake:</strong> Practical screening at 5/4 Tollabag (Sobhanbag), Suite- 1 avoiding unauthorized field brokers</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />

@@ -120,7 +120,7 @@ export default function Malaysia() {
   return (
     <div className="min-h-screen bg-[#03203D] text-slate-100 font-sans selection:bg-[#639CC5]/30 selection:text-white">
       <Helmet>
-        <title>Malaysia JTKSM Sec 60K Staffing — Keystone (RL-1840)</title>
+        <title>Malaysia JTKSM Sec 60K Staffing — Keystone Overseas</title>
         <meta 
           name="description" 
           content="Audited Malaysian workforce recruitment agency in Bangladesh. Sourcing electronics manufacturing, plantation, and construction personnel under KESUMA and JTKSM Section 60K standards." 
