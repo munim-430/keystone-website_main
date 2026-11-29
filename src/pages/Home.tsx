@@ -320,7 +320,7 @@ export default function Home() {
           Full-bleed authentic photography of Bangladeshi tradespeople in Europe.
           Apple Keynote typography, zero artificial telemetry capsules.
       ========================================================================== */}
-      <section data-snap-section className="relative -mt-18 min-h-screen flex items-center overflow-hidden border-b border-black/[0.08] lg:snap-start">
+      <section data-snap-section className="relative -mt-18 min-h-[100svh] flex items-center overflow-hidden border-b border-black/[0.08] lg:snap-start">
         {/* Layer 0: Full Hero Big Photographic Backdrop — Highly Luminous & Visible */}
         <div className="absolute inset-0 z-0">
           <img 
@@ -328,56 +328,58 @@ export default function Home() {
             alt="Authentic Bangladeshi industrial tradespeople assembling structural steel on a European project" 
             width="1376"
             height="768"
-            className="w-full h-full object-cover object-[68%_35%]"
+            className="w-full h-full object-cover object-[72%_35%] lg:object-[68%_35%]"
             loading="eager"
             fetchPriority="high"
           />
-          {/* Subtle contrast gradient: worker faces, cranes, and European buildings remain bright and natural */}
-          <div className="absolute inset-0 bg-gradient-to-r from-black/55 via-black/25 via-45% to-transparent" />
-          <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent" />
+          {/* Mobile high-contrast ambient scrim: ensures text is 100% crisp and readable over construction background */}
+          <div className="absolute inset-0 bg-gradient-to-b from-black/90 via-black/80 to-[#03203D] lg:hidden" />
+          {/* Subtle contrast gradient on desktop: worker faces, cranes, and European buildings remain bright and natural */}
+          <div className="hidden lg:block absolute inset-0 bg-gradient-to-r from-black/55 via-black/25 via-45% to-transparent" />
+          <div className="hidden lg:block absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent" />
         </div>
 
         {/* Layer 1A: Giant Typographic Watermark (Flows directly behind the workers) */}
-        <div className="absolute inset-0 flex items-center overflow-hidden pointer-events-none select-none z-5">
+        <div className="hidden sm:flex absolute inset-0 items-center overflow-hidden pointer-events-none select-none z-5">
           <span className="text-[15vw] font-black uppercase tracking-tighter text-white/[0.07] font-display whitespace-nowrap -ml-4 leading-none">
             KEYSTONE
           </span>
         </div>
 
         {/* Layer 1B: Hero Content Container (Typography & Interactive Controls) */}
-        <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:pl-8 relative z-10 w-full pt-32 sm:pt-36 lg:pt-40 pb-20 sm:pb-24 lg:pb-28">
+        <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:pl-8 relative z-10 w-full pt-28 sm:pt-36 lg:pt-40 pb-20 sm:pb-24 lg:pb-28">
           
-          <div className="max-w-[420px] sm:max-w-[460px] lg:max-w-[480px] space-y-6">
-            {/* Display Headline — Flowing dynamically with right edge slipping behind worker silhouette */}
-            <h1 className="text-5xl sm:text-6xl lg:text-7xl font-bold tracking-tight leading-[1.02] font-sans">
+          <div className="max-w-xl lg:max-w-[440px] space-y-4 sm:space-y-6">
+            {/* Display Headline — Scaled cleanly so it flows naturally and remains fully legible */}
+            <h1 className="text-3xl sm:text-5xl lg:text-[60px] font-bold tracking-tight leading-[1.08] sm:leading-[1.04] font-sans">
               <span className="text-white block drop-shadow-md">Skilled</span>
               <span className="text-white block drop-shadow-md">Bangladeshi</span>
               <span className="text-white/95 block drop-shadow-md">Tradespeople.</span>
-              <span className="text-white/90 block mt-3 drop-shadow-md text-xl sm:text-2xl lg:text-3xl font-semibold leading-snug">
+              <span className="text-white/90 block mt-2 sm:mt-3 drop-shadow-md text-base sm:text-xl lg:text-2xl font-semibold leading-snug max-w-sm lg:max-w-[360px]">
                 Deployed Across European Industry.
               </span>
             </h1>
 
             {/* Clear, Professional Copy (Zero AI Filler) — Cleanly unobstructed */}
-            <p className="text-sm sm:text-base text-white/90 leading-relaxed font-normal max-w-[310px] sm:max-w-[330px] drop-shadow-sm">
+            <p className="text-xs sm:text-sm lg:text-sm text-slate-200 lg:text-white/90 leading-relaxed font-normal max-w-sm sm:max-w-[350px] drop-shadow-sm">
               Keystone Overseas supplies certified, trade-tested personnel from Bangladesh to European and GCC contractors. Full legal compliance, testing at our Dhaka facility, and a 45-day deployment timeline.
             </p>
 
-            {/* Apple HIG Glassmorphic CTAs — Clean vertical stack in clear reading pocket */}
-            <div className="flex flex-col items-start gap-3 pt-2 relative z-30">
+            {/* Apple HIG Glassmorphic CTAs — Full-width on mobile for thumb reach, vertical stack on desktop to avoid worker cutout */}
+            <div className="flex flex-col items-stretch sm:items-start gap-3 pt-2 relative z-30 w-full sm:w-auto">
               <button
                 onClick={() => openDemandModal('Romania')}
-                className="liquid-glass-red text-white font-semibold text-xs sm:text-sm px-6 py-3.5 rounded-full apple-spring flex items-center justify-center gap-2 cursor-pointer whitespace-nowrap shadow-md"
+                className="liquid-glass-red text-white font-semibold text-xs sm:text-sm px-6 py-3.5 rounded-full apple-spring flex items-center justify-center gap-2 cursor-pointer shadow-md text-center"
               >
-                <Send className="w-4 h-4" />
+                <Send className="w-4 h-4 shrink-0" />
                 <span>Request Manpower Sourcing</span>
               </button>
 
               <Link
                 to="/worker-portal"
-                className="liquid-glass-frost text-white font-semibold text-xs sm:text-sm px-5 py-3.5 rounded-full apple-spring flex items-center justify-center gap-2 whitespace-nowrap"
+                className="liquid-glass-frost text-white font-semibold text-xs sm:text-sm px-5 py-3.5 rounded-full apple-spring flex items-center justify-center gap-2 text-center"
               >
-                <Play className="w-4 h-4 text-[#EB2F33] fill-[#EB2F33]" />
+                <Play className="w-4 h-4 text-[#EB2F33] fill-[#EB2F33] shrink-0" />
                 <span>Explore Worker Portfolios</span>
               </Link>
             </div>
@@ -385,8 +387,8 @@ export default function Home() {
 
         </div>
 
-        {/* Layer 2: Foreground Workers Cutout (Occludes text behind workers) */}
-        <div className="absolute inset-0 z-20 pointer-events-none">
+        {/* Layer 2: Foreground Workers Cutout — Hidden on mobile to prevent occlusion, active on desktop for 3D depth */}
+        <div className="hidden lg:block absolute inset-0 z-20 pointer-events-none">
           <img 
             src="/hero-workers-cutout.webp" 
             alt="" 
