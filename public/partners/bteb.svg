@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 70" fill="none">
+  <g transform="translate(10, 8)">
+    <circle cx="27" cy="27" r="25" fill="#006A4E" />
+    <circle cx="27" cy="27" r="22" fill="#FFFFFF" />
+    <circle cx="27" cy="27" r="18" fill="#F8FAFC" stroke="#006A4E" stroke-width="2" />
+    <path d="M26 6h2v4h-2zM26 44h2v4h-2zM7 26h4v2H7zM43 26h4v2h-4z" fill="#006A4E" />
+    <path d="M19 36c3-1 6-2 8 0 2-2 5-1 8 0v-8c-3-1-6-2-8 0-2-2-5-1-8 0z" fill="#0D47A1" />
+    <path d="M25 25h4l-1 7h-2z" fill="#FFB300" />
+    <path d="M27 16c2 2 3 5 0 7-3-2-2-5 0-7z" fill="#D32F2F" />
+  </g>
+  <text x="74" y="25" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="18" fill="#006A4E" letter-spacing="1">BTEB</text>
+  <text x="74" y="40" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="10" fill="#0B2545">Technical Education Board</text>
+  <text x="74" y="53" font-family="system-ui, -apple-system, sans-serif" font-weight="600" font-size="9" fill="#0D47A1">বাংলাদেশ কারিগরি শিক্ষা বোর্ড · National Trade Skills</text>
+</svg>

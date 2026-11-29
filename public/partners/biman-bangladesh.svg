@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 70" fill="none">
+  <g transform="translate(10, 8)">
+    <circle cx="27" cy="27" r="25" fill="#D32F2F" />
+    <path d="M12 36c4-1 9-5 13-10 4-5 8-11 15-13-3 4-7 8-11 11-4 3-7 5-10 6-3 1-5 2-7 6z" fill="#FFFFFF" />
+    <path d="M21 28c3-4 7-8 13-11-2 3-5 7-8 9-2 2-4 3-5 2z" fill="#FFFFFF" opacity="0.9" />
+    <circle cx="39" cy="13" r="1.5" fill="#FFFFFF" />
+    <path d="M28 20l11-6-4 8 5-3-12 11z" fill="#FFFFFF" />
+  </g>
+  <text x="74" y="27" font-family="'Times New Roman', serif" font-weight="900" font-style="italic" font-size="20" fill="#006A4E">Biman</text>
+  <text x="74" y="41" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="10.5" fill="#D32F2F" letter-spacing="1">BANGLADESH AIRLINES</text>
+  <text x="74" y="53" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="8.5" fill="#03203D">বিমান বাংলাদেশ এয়ারলাইন্স · National Flag Carrier</text>
+</svg>

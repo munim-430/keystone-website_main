@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 70" fill="none">
+  <g transform="translate(10, 8)">
+    <circle cx="27" cy="27" r="25" fill="#004D40" />
+    <circle cx="27" cy="27" r="22" fill="#FFFFFF" />
+    <circle cx="27" cy="27" r="20" fill="#E0F2F1" />
+    <circle cx="27" cy="27" r="16" stroke="#004D40" stroke-width="1.2" fill="none" />
+    <ellipse cx="27" cy="27" rx="8" ry="16" stroke="#004D40" stroke-width="1" fill="none" opacity="0.6" />
+    <line x1="11" y1="27" x2="43" y2="27" stroke="#004D40" stroke-width="1" opacity="0.6" />
+    <circle cx="27" cy="27" r="6" fill="#C62828" />
+    <path d="M15 22c5-3 12-3 18 0l-4 4-5-1-9-3z" fill="#FFB300" />
+    <path d="M15 32c5 3 12 3 18 0l-4-4-5 1-9 3z" fill="#00796B" />
+  </g>
+  <text x="74" y="25" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="18" fill="#004D40" letter-spacing="1.5">BOESL</text>
+  <text x="74" y="40" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="10" fill="#00251A">Overseas Employment Services</text>
+  <text x="74" y="53" font-family="system-ui, -apple-system, sans-serif" font-weight="600" font-size="9" fill="#C62828">বোয়েসেল · Govt. of Bangladesh Enterprise</text>
+</svg>

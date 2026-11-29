@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 70" fill="none">
+  <g transform="translate(10, 8)">
+    <circle cx="27" cy="27" r="25" fill="#006A4E" />
+    <circle cx="27" cy="27" r="22" fill="#FFFFFF" />
+    <circle cx="27" cy="27" r="15" fill="#F42A41" />
+    <path d="M27 18c1 3 4 5 5 7-2 0-4-1-5-2-1 1-3 2-5 2 1-2 4-4 5-7z" fill="#FFD700" />
+    <path d="M27 21c2 3 5 4 7 5-2 1-5 0-7-1-2 1-5 2-7 1 2-1 5-2 7-5z" fill="#FFFFFF" />
+    <circle cx="20" cy="16" r="1.2" fill="#FFD700" />
+    <circle cx="23" cy="14" r="1.2" fill="#FFD700" />
+    <circle cx="31" cy="14" r="1.2" fill="#FFD700" />
+    <circle cx="34" cy="16" r="1.2" fill="#FFD700" />
+    <path d="M15 28c1 6 6 10 12 10s11-4 12-10" stroke="#FFD700" stroke-width="1.6" fill="none" stroke-linecap="round" />
+  </g>
+  <text x="74" y="24" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="11" fill="#006A4E" letter-spacing="0.2">MINISTRY OF EXPATRIATES' WELFARE</text>
+  <text x="74" y="38" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="10" fill="#F42A41">&amp; Overseas Employment · প্রবাসী কল্যাণ</text>
+  <text x="74" y="51" font-family="system-ui, -apple-system, sans-serif" font-weight="600" font-size="8.5" fill="#64748B">Government of the People's Republic of Bangladesh</text>
+</svg>

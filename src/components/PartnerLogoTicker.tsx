@@ -10,100 +10,82 @@ interface AccreditedBrand {
 
 const ACCREDITED_BRANDS: AccreditedBrand[] = [
   {
-    name: 'TÜV SÜD',
-    category: 'Welding & NDT Inspection Standards',
-    logo: '/partners/tuv-sud.svg',
-    alt: 'TÜV SÜD Certified Inspection Standards'
+    name: 'BMET Bangladesh',
+    category: 'Bureau of Manpower, Employment & Training',
+    logo: '/partners/bmet.svg',
+    alt: 'BMET Bureau of Manpower Employment and Training Bangladesh'
   },
   {
-    name: 'Lincoln Electric',
-    category: 'Dhanmondi Welding Testing Bays',
-    logo: '/partners/lincoln-electric.svg',
-    alt: 'Lincoln Electric Industrial Welding Systems'
+    name: 'BAIRA',
+    category: 'Bangladesh Association of Int\'l Recruiting Agencies',
+    logo: '/partners/baira.svg',
+    alt: 'BAIRA Bangladesh Association of International Recruiting Agencies'
   },
   {
-    name: 'STRABAG SE',
-    category: 'European Infrastructure General Contractor',
-    logo: '/partners/strabag.svg',
-    alt: 'STRABAG European Infrastructure'
+    name: 'Ministry of Expatriates\' Welfare',
+    category: 'Regulatory Ministry · Govt. of Bangladesh',
+    logo: '/partners/expatriates-welfare-ministry.svg',
+    alt: 'Ministry of Expatriates Welfare and Overseas Employment'
   },
   {
-    name: 'Liebherr',
-    category: 'Heavy Crane & Plant Equipment',
-    logo: '/partners/liebherr.svg',
-    alt: 'Liebherr Heavy Equipment'
+    name: 'Probashi Kallyan Bank',
+    category: 'Specialized Bank for Overseas Wage Earners',
+    logo: '/partners/probashi-kallyan-bank.svg',
+    alt: 'Probashi Kallyan Bank Bangladesh'
   },
   {
-    name: 'TÜV Rheinland',
-    category: 'EN ISO 9606-1 Welder Qualification',
-    logo: '/partners/tuv-rheinland.svg',
-    alt: 'TÜV Rheinland Welder Certification'
+    name: 'Biman Bangladesh Airlines',
+    category: 'National Flag Carrier · Worker Air Transit',
+    logo: '/partners/biman-bangladesh.svg',
+    alt: 'Biman Bangladesh Airlines National Carrier'
   },
   {
-    name: 'VINCI Construction',
-    category: 'Trans-European Concessionaire',
-    logo: '/partners/vinci.svg',
-    alt: 'VINCI Construction Partner Projects'
+    name: 'BTEB',
+    category: 'Technical Education & Trade Certification',
+    logo: '/partners/bteb.svg',
+    alt: 'Bangladesh Technical Education Board'
   },
   {
-    name: 'ISO Certification',
-    category: 'ISO 9001 / EN ISO Technical Standards',
-    logo: '/partners/iso.svg',
-    alt: 'ISO Quality & Technical Benchmarks'
+    name: 'BOESL',
+    category: 'State-Owned Overseas Employment Enterprise',
+    logo: '/partners/boesl.svg',
+    alt: 'Bangladesh Overseas Employment and Services Ltd'
   },
   {
-    name: 'Siemens Energy',
-    category: 'Industrial Automation & MEP Rigs',
-    logo: '/partners/siemens.svg',
-    alt: 'Siemens Industrial Engineering'
+    name: 'NSDA Bangladesh',
+    category: 'National Skills Development Authority · PMO',
+    logo: '/partners/nsda.svg',
+    alt: 'National Skills Development Authority Prime Ministers Office'
   },
   {
-    name: 'Caterpillar',
-    category: 'Heavy Machinery Simulators',
-    logo: '/partners/caterpillar.svg',
-    alt: 'Caterpillar Heavy Earthmoving Systems'
+    name: 'TTC Bangladesh',
+    category: 'Technical Training Centre · BMET Bay Testing',
+    logo: '/partners/ttc.svg',
+    alt: 'Technical Training Centre Bangladesh BMET'
   },
   {
-    name: 'Volvo Construction',
-    category: 'Heavy Civil & Fleet Machinery',
-    logo: '/partners/volvo.svg',
-    alt: 'Volvo Construction Equipment'
+    name: 'Sonali Bank PLC',
+    category: 'National Treasury & Probashi Remittance',
+    logo: '/partners/sonali-bank.svg',
+    alt: 'Sonali Bank PLC Probashi Wage Remittance'
   },
   {
-    name: 'Schneider Electric',
-    category: 'High-Voltage Switchgear & Power',
-    logo: '/partners/schneiderelectric.svg',
-    alt: 'Schneider Electric Power Systems'
+    name: 'Islami Bank Bangladesh',
+    category: 'Expatriate Wage Remittance Leader',
+    logo: '/partners/islami-bank.svg',
+    alt: 'Islami Bank Bangladesh PLC Expatriate Remittance'
   },
   {
-    name: 'Bosch Power Tools',
-    category: 'Industrial Fabrication & Fitting',
-    logo: '/partners/bosch.svg',
-    alt: 'Bosch Industrial Tooling'
+    name: 'bKash Probashi Remittance',
+    category: 'Instant Digital Expatriate Remittance',
+    logo: '/partners/bkash-remittance.svg',
+    alt: 'bKash Probashi Wage Remittance Corridor'
   },
   {
-    name: 'Scania Commercial',
-    category: 'Heavy Transport & Logistics Fleet',
-    logo: '/partners/scania.svg',
-    alt: 'Scania Commercial Logistics'
-  },
-  {
-    name: 'Hitachi Machinery',
-    category: 'Hydraulic Excavator & Civil Works',
-    logo: '/partners/hitachi.svg',
-    alt: 'Hitachi Construction Machinery'
-  },
-  {
-    name: 'Toyota Material Handling',
-    category: 'High-Bay Reach Trucks & Logistics',
-    logo: '/partners/toyota.svg',
-    alt: 'Toyota Material Handling & Forklifts'
-  },
-  {
-    name: 'Hyundai Heavy Industries',
-    category: 'Marine & Structural Steelwork',
-    logo: '/partners/hyundai.svg',
-    alt: 'Hyundai Heavy Industries'
+    name: 'Agrani Bank PLC',
+    category: 'Agrani Remittance House (EU & GCC)',
+    logo: '/partners/agrani-bank.svg',
+    alt: 'Agrani Bank PLC International Remittance Network'
   }
 ];
 
@@ -118,16 +100,16 @@ export default function PartnerLogoTicker() {
             </div>
             <div>
               <span className="text-xs sm:text-sm font-extrabold text-[#03203D] uppercase tracking-wider font-mono block">
-                Accredited Testing Standards & General Contractors
+                National Statutory Bodies &amp; Overseas Employment Ecosystem
               </span>
               <span className="text-[11px] text-slate-500 font-sans block mt-0.5">
-                Technical equipment, third-party inspection standards, and Tier-1 European & GCC enterprise deployment channels.
+                Sovereign manpower accreditation, national trade skills certification, expatriate welfare banking, and flag carrier air transit.
               </span>
             </div>
           </div>
           <div className="flex items-center gap-1.5 text-[11px] font-mono text-slate-500 bg-slate-50 border border-slate-200 px-3 py-1 rounded-full shrink-0">
             <Award className="w-3.5 h-3.5 text-[#1E40AF]" />
-            <span>EN ISO 9606-1 · RBA 7.0 · RL-1840 Sub-Agent</span>
+            <span>BMET Clearance · BAIRA Member · BTEB Testing · RL-1840 Sub-Agent</span>
           </div>
         </div>
       </div>
@@ -138,16 +120,16 @@ export default function PartnerLogoTicker() {
           {[...ACCREDITED_BRANDS, ...ACCREDITED_BRANDS].map((brand, idx) => (
             <div
               key={`${brand.name}-${idx}`}
-              className="h-20 sm:h-24 px-8 sm:px-10 py-4 bg-white hover:bg-slate-50 border border-slate-200/80 hover:border-[#03203D] rounded-2xl transition-all shadow-2xs hover:shadow-md group shrink-0 min-w-[170px] sm:min-w-[210px] flex items-center justify-center cursor-pointer"
+              className="h-20 sm:h-24 px-6 sm:px-8 py-3 bg-white hover:bg-slate-50 border border-slate-200/80 hover:border-[#03203D] rounded-2xl transition-all shadow-2xs hover:shadow-md group shrink-0 min-w-[240px] sm:min-w-[270px] flex items-center justify-center cursor-pointer"
               title={`${brand.name} · ${brand.category}`}
             >
               {/* Only the Logo — Bigger & Prominent */}
               <img
                 src={brand.logo}
                 alt={brand.alt}
-                width="160"
-                height="64"
-                className="max-h-10 sm:max-h-12 max-w-[130px] sm:max-w-[160px] w-auto h-auto object-contain transition-transform duration-300 group-hover:scale-110"
+                width="240"
+                height="65"
+                className="max-h-12 sm:max-h-14 max-w-[200px] sm:max-w-[230px] w-auto h-auto object-contain transition-transform duration-300 group-hover:scale-105"
                 loading="lazy"
               />
             </div>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 70" fill="none">
+  <g transform="translate(10, 8)">
+    <circle cx="27" cy="27" r="25" fill="#006A4E" />
+    <circle cx="27" cy="27" r="21" fill="#FFFFFF" />
+    <circle cx="27" cy="27" r="19" fill="#006A4E" opacity="0.08" />
+    <path d="M27 12a15 15 0 1 0 15 15 15 15 0 0 0-15-15zm0 24a9 9 0 1 1 9-9 9 9 0 0 1-9 9z" fill="#006A4E" />
+    <circle cx="27" cy="27" r="8" fill="#F42A41" />
+    <path d="M27 21l1.5 3.5 3.5.5-2.5 2.5.5 3.5-3-1.8-3 1.8.5-3.5-2.5-2.5 3.5-.5z" fill="#FFD700" />
+    <rect x="25" y="9" width="4" height="4" rx="1" fill="#006A4E" />
+    <rect x="25" y="41" width="4" height="4" rx="1" fill="#006A4E" />
+    <rect x="9" y="25" width="4" height="4" rx="1" fill="#006A4E" />
+    <rect x="41" y="25" width="4" height="4" rx="1" fill="#006A4E" />
+    <rect x="15" y="15" width="4" height="4" rx="1" transform="rotate(45 17 17)" fill="#006A4E" />
+    <rect x="35" y="35" width="4" height="4" rx="1" transform="rotate(45 37 37)" fill="#006A4E" />
+    <rect x="35" y="15" width="4" height="4" rx="1" transform="rotate(-45 37 17)" fill="#006A4E" />
+    <rect x="15" y="35" width="4" height="4" rx="1" transform="rotate(-45 17 37)" fill="#006A4E" />
+  </g>
+  <text x="74" y="25" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="18" fill="#006A4E" letter-spacing="1">BMET</text>
+  <text x="74" y="40" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="10" fill="#0B2545">Bureau of Manpower, Employment</text>
+  <text x="74" y="53" font-family="system-ui, -apple-system, sans-serif" font-weight="600" font-size="9" fill="#64748B">&amp; Training · জনশক্তি ব্যুরো</text>
+</svg>

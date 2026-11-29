@@ -403,7 +403,7 @@ export default function Home() {
       </section>
 
       {/* =========================================================================
-          SECTION 02.5: RENOWNED PARTNER AGENCY LOGO SLIDESHOW (Infinite Marquee)
+          SECTION 02.5: BANGLADESHI OVERSEAS STATUTORY BODIES & ECOSYSTEM LOGO MARQUEE
       ========================================================================== */}
       <div data-snap-section className="lg:snap-start bg-white">
         <PartnerLogoTicker />

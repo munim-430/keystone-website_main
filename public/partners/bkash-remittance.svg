@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 70" fill="none">
+  <g transform="translate(10, 8)">
+    <rect x="2" y="2" width="50" height="50" rx="10" fill="#E2136E" />
+    <path d="M12 28l12-10 16 14-8 10-14-3-6-11z" fill="#FFFFFF" opacity="0.95" />
+    <polygon points="24,18 36,32 28,39" fill="#FFF0F5" opacity="0.75" />
+    <polygon points="12,28 24,18 22,36" fill="#F8BBD0" opacity="0.8" />
+    <polygon points="36,32 44,28 40,24" fill="#FFFFFF" />
+  </g>
+  <text x="74" y="27" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="20" fill="#E2136E" letter-spacing="-0.5">bKash</text>
+  <text x="74" y="42" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="11" fill="#231F20">প্রবাসী রেমিট্যান্স</text>
+  <text x="74" y="53" font-family="system-ui, -apple-system, sans-serif" font-weight="600" font-size="8.5" fill="#64748B">Instant Worker Remittance to Bangladesh</text>
+</svg>

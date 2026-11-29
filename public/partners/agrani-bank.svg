@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 70" fill="none">
+  <g transform="translate(10, 8)">
+    <circle cx="27" cy="27" r="25" fill="#0B4F6C" />
+    <circle cx="27" cy="27" r="22" fill="#FFFFFF" />
+    <path d="M27 12c-8 0-15 7-15 15s7 15 15 15c4 0 7-1 10-4l-6-6c-1 1-2 1-4 1-5 0-9-4-9-9s4-9 9-9c2 0 4 1 5 2l6-6c-3-2-7-3-11-3z" fill="#0B4F6C" />
+    <path d="M36 21l-9 6 9 6 3-6-3-6z" fill="#D62828" />
+    <circle cx="27" cy="27" r="3" fill="#00A86B" />
+  </g>
+  <text x="74" y="26" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="15" fill="#0B4F6C" letter-spacing="0.5">Agrani Bank PLC</text>
+  <text x="74" y="40" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="11" fill="#00A86B">অগ্রণী ব্যাংক পিএলসি</text>
+  <text x="74" y="52" font-family="system-ui, -apple-system, sans-serif" font-weight="600" font-size="8.5" fill="#64748B">Agrani Remittance House (EU &amp; GCC)</text>
+</svg>

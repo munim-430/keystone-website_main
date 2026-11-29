@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 290 70" fill="none">
+  <g transform="translate(10, 8)">
+    <circle cx="27" cy="27" r="25" fill="#0D47A1" />
+    <circle cx="27" cy="27" r="23" fill="#FFFFFF" />
+    <circle cx="27" cy="27" r="21" fill="#EBF3FC" />
+    <ellipse cx="27" cy="27" rx="19" ry="19" stroke="#0D47A1" stroke-width="1.2" fill="none" />
+    <ellipse cx="27" cy="27" rx="9" ry="19" stroke="#0D47A1" stroke-width="1" fill="none" opacity="0.6" />
+    <line x1="8" y1="27" x2="46" y2="27" stroke="#0D47A1" stroke-width="1" opacity="0.6" />
+    <circle cx="25" cy="27" r="8" fill="#D32F2F" />
+    <path d="M19 33l13-11-2 7 8-4-15 11 2-5z" fill="#FFD700" />
+    <path d="M13 36c3 6 8 8 14 8s11-2 14-8" stroke="#006A4E" stroke-width="1.8" fill="none" stroke-linecap="round" />
+  </g>
+  <text x="74" y="25" font-family="system-ui, -apple-system, sans-serif" font-weight="900" font-size="18" fill="#0D47A1" letter-spacing="1.5">BAIRA</text>
+  <text x="74" y="40" font-family="system-ui, -apple-system, sans-serif" font-weight="700" font-size="10" fill="#03203D">Bangladesh Association of Int'l</text>
+  <text x="74" y="53" font-family="system-ui, -apple-system, sans-serif" font-weight="600" font-size="9" fill="#006A4E">Recruiting Agencies · বায়রা</text>
+</svg>
