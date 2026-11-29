@@ -14,6 +14,10 @@ export const WHATSAPP_B2B = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURICo
   'Hello Keystone Overseas. We are an international employer / staffing agency inquiring about a B2B manpower recruitment quota.'
 )}`;
 
+export const LINKEDIN_URL = 'https://www.linkedin.com/company/keystone-overseas/';
+export const FACEBOOK_URL = 'https://www.facebook.com/keystoneoverseasbd/';
+export const INSTAGRAM_URL = 'https://www.instagram.com/keystoneoverseasbd';
+
 export const B2B_EMAIL = 'b2b@keystoneoverseasbd.com';
 export const COMPLIANCE_EMAIL = 'compliance@keystoneoverseasbd.com';
 export const OPERATIONS_EMAIL = 'munim@keystoneoverseasbd.com';

@@ -1,6 +1,6 @@
 import React, { useState, lazy, Suspense } from 'react';
 import { Link } from 'react-router-dom';
-import { Mail, Phone, MapPin, FileCheck2 } from 'lucide-react';
+import { Mail, Phone, MapPin, FileCheck2, Linkedin, Facebook, Instagram } from 'lucide-react';
 import { 
   BRAND_NAME, 
   B2B_EMAIL, 
@@ -8,7 +8,10 @@ import {
   OFFICE_ADDRESS, 
   TRADE_LICENSE,
   RECRUITING_LICENSE, 
-  BMET_CLEARANCE 
+  BMET_CLEARANCE,
+  LINKEDIN_URL,
+  FACEBOOK_URL,
+  INSTAGRAM_URL
 } from '../constants';
 
 const DueDiligenceModal = lazy(() => import('./DueDiligenceModal'));
@@ -36,6 +39,45 @@ export default function Footer() {
             <p>• {TRADE_LICENSE}</p>
             <p>• {RECRUITING_LICENSE}</p>
             <p>• {BMET_CLEARANCE}</p>
+          </div>
+
+          {/* Official Social Media Channels */}
+          <div className="pt-2">
+            <p className="text-[11px] font-mono font-bold uppercase tracking-wider text-slate-300 mb-2.5">
+              Official Media Channels
+            </p>
+            <div className="flex items-center gap-2.5">
+              <a
+                href={LINKEDIN_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Keystone Overseas on LinkedIn"
+                className="w-8 h-8 rounded-lg bg-white/5 hover:bg-[#0A66C2] text-slate-300 hover:text-white border border-white/10 hover:border-[#0A66C2] flex items-center justify-center transition-all group"
+                title="LinkedIn Corporate Profile"
+              >
+                <Linkedin className="w-4 h-4 group-hover:scale-110 transition-transform" />
+              </a>
+              <a
+                href={FACEBOOK_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Keystone Overseas on Facebook"
+                className="w-8 h-8 rounded-lg bg-white/5 hover:bg-[#1877F2] text-slate-300 hover:text-white border border-white/10 hover:border-[#1877F2] flex items-center justify-center transition-all group"
+                title="Facebook Official Page"
+              >
+                <Facebook className="w-4 h-4 group-hover:scale-110 transition-transform" />
+              </a>
+              <a
+                href={INSTAGRAM_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Keystone Overseas on Instagram"
+                className="w-8 h-8 rounded-lg bg-white/5 hover:bg-[#E4405F] text-slate-300 hover:text-white border border-white/10 hover:border-[#E4405F] flex items-center justify-center transition-all group"
+                title="Instagram Official Profile"
+              >
+                <Instagram className="w-4 h-4 group-hover:scale-110 transition-transform" />
+              </a>
+            </div>
           </div>
         </div>
 

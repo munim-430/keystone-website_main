@@ -7,7 +7,10 @@ import {
   OFFICE_ADDRESS, 
   RECRUITING_LICENSE, 
   BMET_CLEARANCE, 
-  ETHICAL_STANDARD 
+  ETHICAL_STANDARD,
+  LINKEDIN_URL,
+  FACEBOOK_URL,
+  INSTAGRAM_URL 
 } from '../constants';
 
 export function StructuredData() {
@@ -21,6 +24,11 @@ export function StructuredData() {
     image: 'https://www.keystoneoverseasbd.com/hero-bangladeshi-workers-europe.webp',
     telephone: PHONE_DISPLAY,
     email: B2B_EMAIL,
+    sameAs: [
+      LINKEDIN_URL,
+      FACEBOOK_URL,
+      INSTAGRAM_URL
+    ],
     address: {
       '@type': 'PostalAddress',
       streetAddress: OFFICE_ADDRESS,

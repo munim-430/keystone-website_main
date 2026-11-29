@@ -10,7 +10,10 @@ import {
   UserPlus,
   CalendarCheck,
   SearchCheck,
-  BookOpen
+  BookOpen,
+  Linkedin,
+  Facebook,
+  Instagram
 } from 'lucide-react';
 import { 
   CandidateProvider, 
@@ -22,7 +25,10 @@ import {
   RECRUITING_LICENSE, 
   BMET_CLEARANCE, 
   OFFICE_ADDRESS, 
-  TRADE_FACILITY_ADDRESS 
+  TRADE_FACILITY_ADDRESS,
+  LINKEDIN_URL,
+  FACEBOOK_URL,
+  INSTAGRAM_URL 
 } from '../constants';
 
 function CandidateLayoutInner() {
@@ -259,6 +265,38 @@ function CandidateLayoutInner() {
               >
                 {PHONE_DISPLAY}
               </a>
+              <div className="flex items-center gap-2 pt-1">
+                <a
+                  href={LINKEDIN_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-6 h-6 rounded bg-slate-800 hover:bg-[#0A66C2] text-slate-400 hover:text-white flex items-center justify-center transition-colors"
+                  aria-label="LinkedIn"
+                  title="LinkedIn"
+                >
+                  <Linkedin className="w-3.5 h-3.5" />
+                </a>
+                <a
+                  href={FACEBOOK_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-6 h-6 rounded bg-slate-800 hover:bg-[#1877F2] text-slate-400 hover:text-white flex items-center justify-center transition-colors"
+                  aria-label="Facebook"
+                  title="Facebook"
+                >
+                  <Facebook className="w-3.5 h-3.5" />
+                </a>
+                <a
+                  href={INSTAGRAM_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-6 h-6 rounded bg-slate-800 hover:bg-[#E4405F] text-slate-400 hover:text-white flex items-center justify-center transition-colors"
+                  aria-label="Instagram"
+                  title="Instagram"
+                >
+                  <Instagram className="w-3.5 h-3.5" />
+                </a>
+              </div>
             </div>
           </div>
 

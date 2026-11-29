@@ -34,7 +34,10 @@ import {
   B2B_EMAIL, 
   OFFICE_ADDRESS, 
   TRADE_FACILITY_ADDRESS, 
-  WHATSAPP_B2B 
+  WHATSAPP_B2B,
+  LINKEDIN_URL,
+  FACEBOOK_URL,
+  INSTAGRAM_URL 
 } from '../constants';
 import WorkerCarousel from '../components/WorkerCarousel';
 import PartnerLogoTicker from '../components/PartnerLogoTicker';
@@ -310,7 +313,12 @@ export default function Home() {
             },
             "telephone": PHONE_DISPLAY,
             "email": B2B_EMAIL,
-            "areaServed": ["RO", "PL", "IT", "SA", "MY"]
+            "areaServed": ["RO", "PL", "IT", "SA", "MY"],
+            "sameAs": [
+              LINKEDIN_URL,
+              FACEBOOK_URL,
+              INSTAGRAM_URL
+            ]
           })}
         </script>
       </Helmet>

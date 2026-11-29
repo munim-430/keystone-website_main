@@ -10,12 +10,18 @@ import {
   Factory, 
   Truck, 
   Wheat, 
-  HeartHandshake 
+  HeartHandshake,
+  Linkedin,
+  Facebook,
+  Instagram 
 } from 'lucide-react';
 import { 
   BRAND_NAME, 
   PHONE_DISPLAY, 
-  RECRUITING_LICENSE 
+  RECRUITING_LICENSE,
+  LINKEDIN_URL,
+  FACEBOOK_URL,
+  INSTAGRAM_URL 
 } from '../constants';
 
 const DemandOrderModal = lazy(() => import('./DemandOrderModal'));
@@ -294,6 +300,45 @@ export default function Navbar() {
                 <ShieldCheck className="w-4 h-4" />
                 <span>Submit Demand Order</span>
               </button>
+            </div>
+
+            {/* Social Media Links */}
+            <div className="pt-3 border-t border-black/[0.06] flex items-center justify-between px-2">
+              <span className="text-[11px] font-mono text-slate-500 font-semibold">
+                Official Channels
+              </span>
+              <div className="flex items-center gap-2">
+                <a
+                  href={LINKEDIN_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-7 h-7 rounded-lg bg-slate-100 hover:bg-[#0A66C2] text-slate-600 hover:text-white flex items-center justify-center transition-colors"
+                  aria-label="Keystone Overseas LinkedIn"
+                  title="LinkedIn"
+                >
+                  <Linkedin className="w-3.5 h-3.5" />
+                </a>
+                <a
+                  href={FACEBOOK_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-7 h-7 rounded-lg bg-slate-100 hover:bg-[#1877F2] text-slate-600 hover:text-white flex items-center justify-center transition-colors"
+                  aria-label="Keystone Overseas Facebook"
+                  title="Facebook"
+                >
+                  <Facebook className="w-3.5 h-3.5" />
+                </a>
+                <a
+                  href={INSTAGRAM_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-7 h-7 rounded-lg bg-slate-100 hover:bg-[#E4405F] text-slate-600 hover:text-white flex items-center justify-center transition-colors"
+                  aria-label="Keystone Overseas Instagram"
+                  title="Instagram"
+                >
+                  <Instagram className="w-3.5 h-3.5" />
+                </a>
+              </div>
             </div>
           </div>
         )}
