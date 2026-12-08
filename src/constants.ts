@@ -8,8 +8,8 @@ export const RECRUITING_LICENSE = 'Authorized Sub-Agent under BMET RL-1840';
 export const BMET_CLEARANCE = 'BMET Emigration Clearance via Accredited RL-1840 Partner';
 export const ETHICAL_STANDARD = 'RBA 7.0 & JTKSM Act 1955 Section 60K (Statutory Compliance Framework)';
 
-export const WHATSAPP_NUMBER = '8801941646278';
-export const PHONE_DISPLAY = '+880 1941 646278';
+export const WHATSAPP_NUMBER = '8801410200064';
+export const PHONE_DISPLAY = '+880 1410 200064';
 export const WHATSAPP_B2B = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
   'Hello Keystone Overseas. We are an international employer / staffing agency inquiring about a B2B manpower recruitment quota.'
 )}`;
