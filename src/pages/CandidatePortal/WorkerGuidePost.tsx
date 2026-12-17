@@ -48,11 +48,14 @@ export default function WorkerGuidePost() {
     '@type': 'Article',
     headline: title,
     description: excerpt,
+    image: ['https://www.keystoneoverseasbd.com/hero-bangladeshi-workers-europe.webp'],
     datePublished: article.datePublished,
+    dateModified: article.datePublished,
     author: {
       '@type': 'Organization',
       name: 'Keystone Overseas (RL-1840 Sub-Agent)',
     },
+    publisher: { '@id': 'https://www.keystoneoverseasbd.com/#organization' },
     mainEntityOfPage: canonicalUrl,
   };
 

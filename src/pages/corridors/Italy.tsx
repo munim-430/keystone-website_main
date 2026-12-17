@@ -117,7 +117,7 @@ export default function Italy() {
         <title>Italy Decreto Flussi Staffing — Keystone Overseas</title>
         <meta 
           name="description" 
-          content="Official Italian bilateral workforce partner in Bangladesh. Mobilizing agricultural, transport, and hospitality personnel under Decreto Flussi Nulla Osta government quotas." 
+          content="Italian Decreto Flussi manpower partner in Bangladesh. Mobilizing agricultural, transport & hospitality workers under Nulla Osta quotas."
         />
         <link rel="canonical" href="https://www.keystoneoverseasbd.com/italy" />
         <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>

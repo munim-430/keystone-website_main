@@ -123,7 +123,7 @@ export default function SaudiArabia() {
         <title>Saudi Vision 2030 Manpower — Keystone Overseas</title>
         <meta 
           name="description" 
-          content="High-capacity manpower supply from Bangladesh to Saudi Arabia for Vision 2030 giga-projects. Mobilizing MEP, heavy civil, and facility crews via Qiwa & Musaned." 
+          content="Saudi Arabia manpower supply from Bangladesh for Vision 2030 projects. MEP, heavy civil & facility crews via Qiwa & Musaned."
         />
         <link rel="canonical" href="https://www.keystoneoverseasbd.com/saudi-arabia" />
         <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>

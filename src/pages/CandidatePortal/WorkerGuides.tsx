@@ -52,7 +52,7 @@ export default function WorkerGuides() {
         </title>
         <meta
           name="description"
-          content="Practical Bangla & English field guides for 6G welders, CNC operators, drivers, and electricians: Dhanmondi trade testing tips, BMET Smart Card steps, and European camp life."
+          content="Bangla & English field guides for 6G welders, CNC operators & electricians: Dhaka trade testing, BMET Smart Card steps & EU camp life."
         />
         <meta name="robots" content="index, follow" />
         <link rel="canonical" href="https://www.keystoneoverseasbd.com/candidate/guides" />

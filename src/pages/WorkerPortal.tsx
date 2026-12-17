@@ -66,7 +66,7 @@ export default function WorkerPortal() {
         <title>Trade Test Video Portfolios | Keystone Overseas</title>
         <meta 
           name="description" 
-          content="Explore verified YouTube-style trade testing video portfolios of certified Bangladeshi welders, CNC machinists, heavy equipment operators, and logistics crews for European and GCC employers." 
+          content="Watch verified trade-test videos of certified Bangladeshi 6G welders, CNC machinists & heavy equipment operators for EU and GCC employers."
         />
         <link rel="canonical" href="https://www.keystoneoverseasbd.com/worker-portal" />
       </Helmet>

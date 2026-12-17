@@ -60,7 +60,7 @@ function CandidateLayoutInner() {
           name="description" 
           content={
             lang === 'bn'
-              ? 'কীস্টোন ওভারসিজ কারিগরি মূল্যায়ন পোর্টাল। ৬জি ওয়েল্ডার, সিএনসি অপারেটর ও হেভি মেশিনারিজ প্র্যাকটিক্যাল টেস্টের স্লট বুকিং ও বিএমইটি স্মার্ট কার্ড ট্র্যাকার।'
+              ? 'কীস্টোন ওভারসিজ কারিগরি মূল্যায়ন পোর্টাল। ৬জি ওয়েল্ডার, সিএনসি ও হেভি মেশিনারি টেস্ট স্লট বুকিং ও বিএমইটি স্মার্ট কার্ড ট্র্যাকার।'
               : 'Direct candidate registration, trade testing bay appointments at Dhanmondi HQ, and BMET milestone tracking for skilled Bangladeshi tradespeople.'
           } 
         />

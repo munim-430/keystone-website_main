@@ -26,7 +26,7 @@ export const ARTICLES: Article[] = [
     "id": "art-1",
     "slug": "european-quota-igi-work-permit-fast-track-guide",
     "title": "2025/2026 European Quota & IGI Work Permit Fast-Track Guide: Sourcing Bangladeshi Technical Talent",
-    "excerpt": "Strategic operational breakdown for European general contractors and staffing aggregators navigating Romanian IGI Aviz de Munc\u0103 quotas, Poland Voivodeship Type A biometric pipelines, and Italian Decreto Flussi attestation.",
+    "excerpt": "Operational guide for EU contractors navigating Romanian IGI Aviz de Munc\u0103 quotas, Poland Voivodeship Type A permits & Italy Decreto Flussi.",
     "category": "Corridor Regulatory",
     "author": {
       "name": "Hasibul Munim",
@@ -55,7 +55,7 @@ export const ARTICLES: Article[] = [
     "id": "art-2",
     "slug": "dhanmondi-bay-03-iso-9606-radiographic-welding-standard",
     "title": "Inside Dhanmondi Bay 03: The ISO 9606-1 & AWS D1.1 Radiographic Welding Standard",
-    "excerpt": "A technical audit of Keystone Overseas physical screening bays in Dhaka. How 3G/6G welders, structural fitters, and CNC operators undergo non-destructive examination (NDE) and radiographic X-ray testing before European deployment.",
+    "excerpt": "Inside Keystone Overseas' Dhaka screening bays: how 3G/6G welders, fitters & CNC operators pass NDE and X-ray tests before EU deployment.",
     "category": "Trade Testing",
     "author": {
       "name": "Engr. Tariqul Islam",
@@ -84,7 +84,7 @@ export const ARTICLES: Article[] = [
     "id": "art-3",
     "slug": "statutory-compliance-standard-rba-compliance",
     "title": "The Statutory Compliance Standard: Why European General Contractors Choose Direct Sovereign Channels",
-    "excerpt": "Under EU CSDDD and the German Supply Chain Due Diligence Act (LkSG), legacy broker kickbacks and worker regulatory liability are corporate liabilities. Here is how Keystone Overseas sovereign model guarantees 100% RBA 7.0 compliance.",
+    "excerpt": "Under EU CSDDD and Germany's LkSG, informal broker chains create legal liability. How Keystone Overseas enforces direct RBA 7.0 compliance.",
     "category": "Compliance & Standards",
     "author": {
       "name": "Legal & Compliance Directorate",

@@ -123,7 +123,7 @@ export default function Malaysia() {
         <title>Malaysia JTKSM Sec 60K Staffing — Keystone Overseas</title>
         <meta 
           name="description" 
-          content="Audited Malaysian workforce recruitment agency in Bangladesh. Sourcing electronics manufacturing, plantation, and construction personnel under KESUMA and JTKSM Section 60K standards." 
+          content="Malaysian manpower agency in Bangladesh supplying electronics, plantation & construction crews under KESUMA and JTKSM Section 60K."
         />
         <link rel="canonical" href="https://www.keystoneoverseasbd.com/malaysia" />
         <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>

@@ -118,7 +118,7 @@ export default function Romania() {
         <title>Romania Manpower Recruitment — Keystone Overseas</title>
         <meta 
           name="description" 
-          content="Institutional B2B manpower agency in Bangladesh for Romanian employers. Recruit certified construction workers, welders, and logistics staff with IGI work permit clearance in 45 days." 
+          content="B2B manpower agency in Bangladesh for Romanian employers. Certified welders, construction & logistics crews with IGI work permits."
         />
         <link rel="canonical" href="https://www.keystoneoverseasbd.com/romania" />
         <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>

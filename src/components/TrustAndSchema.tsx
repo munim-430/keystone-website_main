@@ -1,56 +1,83 @@
 import { Helmet } from 'react-helmet-async';
 import { ShieldCheck, FileCheck2, Scale, Building2, CheckCircle2 } from 'lucide-react';
-import { 
-  BRAND_NAME, 
-  B2B_EMAIL, 
-  PHONE_DISPLAY, 
-  OFFICE_ADDRESS, 
-  RECRUITING_LICENSE, 
-  BMET_CLEARANCE, 
+import {
+  BRAND_NAME,
+  B2B_EMAIL,
+  PHONE_DISPLAY,
+  OFFICE_ADDRESS,
+  RECRUITING_LICENSE,
+  BMET_CLEARANCE,
   ETHICAL_STANDARD,
   LINKEDIN_URL,
   FACEBOOK_URL,
-  INSTAGRAM_URL 
+  INSTAGRAM_URL,
+  GOOGLE_MAPS_URL,
 } from '../constants';
 
 export function StructuredData() {
+  const e164 = `+${PHONE_DISPLAY.replace(/\D/g, '')}`;
   const graph = {
     '@context': 'https://schema.org',
-    '@type': ['ProfessionalService', 'Organization'],
-    '@id': 'https://www.keystoneoverseasbd.com/#organization',
-    name: BRAND_NAME,
-    url: 'https://www.keystoneoverseasbd.com/',
-    logo: 'https://www.keystoneoverseasbd.com/logo.svg',
-    image: 'https://www.keystoneoverseasbd.com/hero-bangladeshi-workers-europe.webp',
-    telephone: PHONE_DISPLAY,
-    email: B2B_EMAIL,
-    sameAs: [
-      LINKEDIN_URL,
-      FACEBOOK_URL,
-      INSTAGRAM_URL
+    '@graph': [
+      {
+        '@type': ['ProfessionalService', 'Organization'],
+        '@id': 'https://www.keystoneoverseasbd.com/#organization',
+        name: BRAND_NAME,
+        slogan: 'Your Pathway Beyond Borders',
+        url: 'https://www.keystoneoverseasbd.com/',
+        logo: 'https://www.keystoneoverseasbd.com/logo.svg',
+        image: 'https://www.keystoneoverseasbd.com/hero-bangladeshi-workers-europe.webp',
+        description:
+          'Dhaka-registered workforce consultancy (DSCC TRAD/DSCC/020645/2026) and authorized sub-agent under BMET RL-1840 supplying trade-tested technical talent to European and GCC employers.',
+        telephone: e164,
+        email: B2B_EMAIL,
+        sameAs: [LINKEDIN_URL, FACEBOOK_URL, INSTAGRAM_URL, GOOGLE_MAPS_URL],
+        address: {
+          '@type': 'PostalAddress',
+          streetAddress: OFFICE_ADDRESS,
+          addressLocality: 'Shahbag',
+          addressRegion: 'Dhaka',
+          postalCode: '1000',
+          addressCountry: 'BD',
+        },
+        geo: {
+          '@type': 'GeoCoordinates',
+          latitude: 23.7533,
+          longitude: 90.3769,
+        },
+        hasMap: GOOGLE_MAPS_URL,
+        contactPoint: {
+          '@type': 'ContactPoint',
+          telephone: e164,
+          email: B2B_EMAIL,
+          contactType: 'B2B workforce recruitment',
+          areaServed: ['RO', 'PL', 'IT', 'SA', 'MY', 'BD'],
+          availableLanguage: ['English', 'Bengali', 'Romanian', 'Italian'],
+        },
+        areaServed: [
+          { '@type': 'Country', name: 'Romania' },
+          { '@type': 'Country', name: 'Poland' },
+          { '@type': 'Country', name: 'Italy' },
+          { '@type': 'Country', name: 'Saudi Arabia' },
+          { '@type': 'Country', name: 'Malaysia' },
+        ],
+        knowsAbout: [
+          'Authorized BMET RL-1840 sub-agent workforce coordination',
+          'European IGI and Voivodeship work permit facilitation',
+          'Decreto Flussi bilateral Italian quotas',
+          'Certified 3G/6G welders and heavy construction crews',
+          'Statutory clearance recruitment compliance (RBA 7.0)',
+        ],
+      },
+      {
+        '@type': 'WebSite',
+        '@id': 'https://www.keystoneoverseasbd.com/#website',
+        url: 'https://www.keystoneoverseasbd.com/',
+        name: BRAND_NAME,
+        publisher: { '@id': 'https://www.keystoneoverseasbd.com/#organization' },
+        inLanguage: ['en', 'bn'],
+      },
     ],
-    address: {
-      '@type': 'PostalAddress',
-      streetAddress: OFFICE_ADDRESS,
-      addressLocality: 'Shahbag',
-      addressRegion: 'Dhaka',
-      postalCode: '1000',
-      addressCountry: 'BD',
-    },
-    areaServed: [
-      { '@type': 'Country', name: 'Romania' },
-      { '@type': 'Country', name: 'Poland' },
-      { '@type': 'Country', name: 'Italy' },
-      { '@type': 'Country', name: 'Saudi Arabia' },
-      { '@type': 'Country', name: 'Malaysia' }
-    ],
-    knowsAbout: [
-      'Authorized BMET RL-1840 sub-agent workforce coordination',
-      'European IGI and Voivodeship work permit facilitation',
-      'Decreto Flussi bilateral Italian quotas',
-      'Certified 3G/6G welders and heavy construction crews',
-      'Statutory clearance recruitment compliance (RBA 7.0)'
-    ]
   };
 
   return (
@@ -123,7 +150,7 @@ export function VerifiedSuccessStories() {
         <title>Verified Manpower Deployments | Keystone Overseas</title>
         <meta
           name="description"
-          content="Audited cross-border manpower deployments from Bangladesh to Romania, Poland, Italy, Saudi Arabia, and Malaysia coordinated under BMET RL-1840 sub-agent channel."
+          content="Audited manpower deployments from Bangladesh to Romania, Poland, Italy, Saudi Arabia & Malaysia under the BMET RL-1840 channel."
         />
         <link rel="canonical" href="https://www.keystoneoverseasbd.com/success-stories" />
       </Helmet>

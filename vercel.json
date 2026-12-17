@@ -1,6 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "cleanUrls": true,
+  "trailingSlash": false,
   "headers": [
     {
       "source": "/(.*)",
@@ -59,7 +60,15 @@
       "has": [
         { "type": "host", "value": "keystoneeducations.com" }
       ],
-      "destination": "https://www.keystoneeducations.com/:path*",
+      "destination": "https://keystoneacademy.bd/:path*",
+      "statusCode": 301
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        { "type": "host", "value": "www.keystoneeducations.com" }
+      ],
+      "destination": "https://keystoneacademy.bd/:path*",
       "statusCode": 301
     },
 

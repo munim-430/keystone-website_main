@@ -116,7 +116,7 @@ export default function Poland() {
         <title>Poland Skilled Workforce Supply — Keystone Overseas</title>
         <meta 
           name="description" 
-          content="Authorized Polish workforce recruitment agency in Bangladesh. Sourcing skilled factory operators, warehouse staff, and CNC technicians with Voivodeship Type A work permits." 
+          content="Polish workforce recruitment agency in Bangladesh sourcing factory, warehouse & CNC technicians with Voivodeship Type A permits."
         />
         <link rel="canonical" href="https://www.keystoneoverseasbd.com/poland" />
         <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>

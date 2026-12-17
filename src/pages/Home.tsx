@@ -57,7 +57,8 @@ export default function Home() {
   const [demandHeadcount, setDemandHeadcount] = useState<string>('25-50 workers');
   const [activeSlide, setActiveSlide] = useState(0);
   const [slideCount, setSlideCount] = useState(0);
-  const homeRootRef = useRef<HTMLDivElement>(null);
+  const homeRootRef = useRef(null);
+  const getHomeRoot = () => homeRootRef.current as HTMLDivElement | null;
   const wheelLockRef = useRef(0);
 
   useEffect(() => {
@@ -66,7 +67,7 @@ export default function Home() {
   }, []);
 
   useEffect(() => {
-    const root = homeRootRef.current;
+    const root = getHomeRoot();
     if (!root) return;
     const slides = Array.from(root.querySelectorAll<HTMLElement>('[data-snap-section]'));
     setSlideCount(slides.length);
@@ -127,7 +128,7 @@ export default function Home() {
   }, []);
 
   const scrollToSlide = (idx: number) => {
-    const root = homeRootRef.current;
+    const root = getHomeRoot();
     if (!root) return;
     const slides = Array.from(root.querySelectorAll<HTMLElement>('[data-snap-section]'));
     const target = slides[idx];
@@ -293,34 +294,8 @@ export default function Home() {
       )}
       <Helmet>
         <title>Keystone Overseas — Workforce Consultancy Dhaka</title>
-        <meta name="description" content="Dhaka-registered workforce consultancy (DSCC TRAD/DSCC/020645/2026) and authorized BMET RL-1840 sub-agent. Trade-tested welders, construction crews, and logistics personnel for European and GCC employers." />
+        <meta name="description" content="Dhaka workforce consultancy (DSCC TRAD/DSCC/020645/2026) & BMET RL-1840 sub-agent supplying trade-tested welders, CNC & civil crews to EU and GCC." />
         <link rel="canonical" href="https://www.keystoneoverseasbd.com/" />
-        <script type="application/ld+json">
-          {JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "ProfessionalService",
-            "name": BRAND_NAME,
-            "url": "https://www.keystoneoverseasbd.com",
-            "logo": "https://www.keystoneoverseasbd.com/logo.svg",
-            "description": "Dhaka-registered cross-border workforce consultancy (DSCC TRAD/DSCC/020645/2026) and authorized BMET RL-1840 sub-agent supplying trade-tested skilled talent to Europe and GCC.",
-            "address": {
-              "@type": "PostalAddress",
-              "streetAddress": OFFICE_ADDRESS,
-              "addressLocality": "Shahbag",
-              "addressRegion": "Dhaka",
-              "postalCode": "1000",
-              "addressCountry": "BD"
-            },
-            "telephone": PHONE_DISPLAY,
-            "email": B2B_EMAIL,
-            "areaServed": ["RO", "PL", "IT", "SA", "MY"],
-            "sameAs": [
-              LINKEDIN_URL,
-              FACEBOOK_URL,
-              INSTAGRAM_URL
-            ]
-          })}
-        </script>
       </Helmet>
 
       {/* =========================================================================
@@ -396,7 +371,7 @@ export default function Home() {
         </div>
 
         {/* Layer 2: Foreground Workers Cutout — Hidden on mobile to prevent occlusion, active on desktop for 3D depth */}
-        <div className="hidden lg:block absolute inset-0 z-20 pointer-events-none">
+        <div className="hidden lg:block absolute inset-0 z-20 pointer-events-none" aria-hidden="true">
           <img 
             src="/hero-workers-cutout.webp" 
             alt="" 

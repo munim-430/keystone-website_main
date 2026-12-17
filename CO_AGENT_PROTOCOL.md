@@ -5,7 +5,7 @@
 
 - **Agent 1: Spec & Invariant Integrity Agent (Lead Builder)**
   - Implements functional requirements, architectural upgrades, UI/UX components, and data pipelines.
-  - Maintains strict invariants: Brand (`Keystone Overseas`), HQ (`4th Floor, House 5/4, Sobhanbag, Sobhanbag Road No. 16, Dhaka 1207`), Phone (`+880 1941 646278`), Emails (`munim@keystoneoverseasbd.com`, `Fahim@keystoneoverseasbd.com`), and academic corridors.
+  - Maintains strict invariants: Brand (`Keystone Overseas`), HQ (`Suite- 1, 4th Floor, 5/4, Tollabag (Sobhanbag), Shahbag, Dhaka-1000`, per `src/constants.ts`), Phone (`+880 1941 646278`), Emails (`munim@keystoneoverseasbd.com`, `Fahim@keystoneoverseasbd.com`), and academic corridors.
   - Passes turn to Agent 2 after each implementation cycle.
 
 - **Agent 2: Adversarial Boundary Auditor (Lead Validator)**
