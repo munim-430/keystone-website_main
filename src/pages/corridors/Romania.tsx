@@ -15,6 +15,25 @@ import {
   ChevronDown 
 } from 'lucide-react';
 import DemandOrderModal from '../../components/DemandOrderModal';
+import EmployerCompliancePack, { buildCorridorServiceSchema } from '../../components/EmployerCompliancePack';
+
+const ROMANIA_EMPLOYER_DOCS = [
+  'Romanian company registration certificate (ONRC / CUI) and ANAF fiscal clearance showing no outstanding tax or social-security arrears.',
+  'County Employment Agency (AJOFM) job-demand registration and allocation under Romania’s annual non-EU work quota (contingent).',
+  'Signed employment contract or binding job offer stating gross salary at or above the Romanian statutory minimum for the worker’s qualification level.',
+  'Proof of compliant accommodation in Romania (rental or hosting agreement meeting minimum hygienic and space standards).',
+  'Candidate passport biodata copies and signed consent for IGI (General Inspectorate for Immigration) Aviz de Muncă filing.',
+  'Employer authorization letter empowering the accredited BMET RL-1840 channel in Dhaka to complete emigration clearance and Type D/AM visa submission.',
+];
+
+const ROMANIA_COST_ROWS = [
+  { item: 'Net monthly worker wage', benchmark: '€600–€900', notes: 'Varies by trade and qualification; must meet or exceed Romanian Law 53/2003 sector minimums.' },
+  { item: 'Gross employer payroll cost', benchmark: '€950–€1,450 / mo', notes: 'Includes gross wage plus employer CAS/CASS social and health contributions (~2.25% + benefits).' },
+  { item: 'IGI Aviz de Muncă state fee', benchmark: '~€20–€40', notes: 'Statutory immigration work-notice fee (RON 100–200), paid by the employer in Romania.' },
+  { item: 'Type D/AM visa & BMET clearance', benchmark: '€120 + statutory', notes: 'Consular visa fee via evisa.mae.ro / Embassy of Romania plus official BMET Smart Card charges in Dhaka.' },
+  { item: 'Shared worker accommodation', benchmark: '€80–€150 / worker', notes: 'Employer-arranged housing; utilities and local transport depend on city (Bucharest vs. Cluj/Timișoara).' },
+  { item: 'International airfare (DAC → OTP)', benchmark: '€550–€750', notes: 'One-way mobilization ticket; return ticket obligation applies at contract end per Romanian labor rules.' },
+];
 
 export default function Romania() {
   const [modalOpen, setModalOpen] = useState(false);
@@ -122,6 +141,16 @@ export default function Romania() {
         />
         <link rel="canonical" href="https://www.keystoneoverseasbd.com/romania" />
         <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
+        <script type="application/ld+json">
+          {JSON.stringify(
+            buildCorridorServiceSchema({
+              country: 'Romania',
+              path: '/romania',
+              serviceType: 'B2B manpower recruitment, IGI Aviz de Muncă coordination, trade testing, and BMET RL-1840 emigration clearance',
+              description: 'End-to-end recruitment and mobilization of pre-tested Bangladeshi welders, construction workers, and logistics staff for Romanian employers.',
+            })
+          )}
+        </script>
       </Helmet>
 
       {/* Hero Section — 60% White Canvas */}
@@ -310,6 +339,14 @@ export default function Romania() {
           </div>
         </div>
       </section>
+
+      <EmployerCompliancePack
+        country="Romania"
+        authority="AJOFM and the General Inspectorate for Immigration (IGI)"
+        employerDocs={ROMANIA_EMPLOYER_DOCS}
+        costRows={ROMANIA_COST_ROWS}
+        footnote="Indicative statutory benchmarks for employer budgeting only; Keystone Overseas never publishes or charges worker-paid recruitment fees. Confirm current RON/EUR rates and AJOFM/IGI fee schedules before filing."
+      />
 
       {/* FAQs */}
       <section className="py-20 bg-white border-b border-slate-200">

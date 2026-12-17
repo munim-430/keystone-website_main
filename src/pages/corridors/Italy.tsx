@@ -14,6 +14,25 @@ import {
   ChevronDown 
 } from 'lucide-react';
 import DemandOrderModal from '../../components/DemandOrderModal';
+import EmployerCompliancePack, { buildCorridorServiceSchema } from '../../components/EmployerCompliancePack';
+
+const ITALY_EMPLOYER_DOCS = [
+  'Italian Chamber of Commerce registration (Visura Camerale), Partita IVA, and valid DURC certifying regular INPS/INAIL social-security contributions.',
+  'Confirmed Decreto Flussi Click Day quota allocation (ricevuta telematica) from the Ministry of Interior portal for the Bangladeshi bilateral quota.',
+  'Draft CCNL employment contract (fixed-term or permanent) specifying gross monthly pay, working hours, and accommodation/meal terms.',
+  'Municipal certificate of housing suitability (idoneità alloggiativa) where required by the local Prefettura Sportello Unico (SUI).',
+  'Employer undertaking to cover repatriation travel costs if the employment relationship ends prematurely, as required under Italian immigration law.',
+  'Candidate passport biodata copies and digital Nulla Osta transmission from SUI to the Embassy of Italy in Dhaka for VFS Gulshan visa filing.',
+];
+
+const ITALY_COST_ROWS = [
+  { item: 'Gross monthly wage (CCNL)', benchmark: '€1,200–€1,600', notes: 'Entry-level CCNL rates for agriculture, logistics, hospitality, and civil works; higher for skilled trades.' },
+  { item: 'Employer social contributions', benchmark: '~28–32% of gross', notes: 'INPS pension/assistance and INAIL workplace insurance contributions paid by the Italian employer.' },
+  { item: 'Nulla Osta & residence permit fees', benchmark: '~€100–€130', notes: 'SUI authorization is free; post-arrival Permesso di Soggiorno kit, revenue stamp, and biometric fees apply.' },
+  { item: 'National Type D visa (Dhaka)', benchmark: '€116 + VFS charge', notes: 'Statutory Embassy of Italy visa fee plus VFS Global Gulshan center charge and official BMET clearance.' },
+  { item: 'Accommodation & meals', benchmark: 'Per CCNL / employer', notes: 'Often provided on-site or subsidized in agriculture and hospitality; must meet municipal habitability standards.' },
+  { item: 'International airfare (DAC → FCO/MXP)', benchmark: '€550–€800', notes: 'One-way mobilization ticket to Rome Fiumicino or Milan Malpensa; employer repatriation liability applies.' },
+];
 
 export default function Italy() {
   const [modalOpen, setModalOpen] = useState(false);
@@ -121,6 +140,16 @@ export default function Italy() {
         />
         <link rel="canonical" href="https://www.keystoneoverseasbd.com/italy" />
         <script type="application/ld+json">{JSON.stringify(faqSchema)}</script>
+        <script type="application/ld+json">
+          {JSON.stringify(
+            buildCorridorServiceSchema({
+              country: 'Italy',
+              path: '/italy',
+              serviceType: 'B2B Decreto Flussi quota mobilization, Nulla Osta coordination, trade screening, and BMET RL-1840 emigration clearance',
+              description: 'Compliant recruitment and 30-day post-Nulla Osta mobilization of Bangladeshi agricultural, logistics, construction, and hospitality workers for Italian employers.',
+            })
+          )}
+        </script>
       </Helmet>
 
       {/* Hero Section */}
@@ -266,6 +295,14 @@ export default function Italy() {
           </div>
         </div>
       </section>
+
+      <EmployerCompliancePack
+        country="Italy"
+        authority="the Ministry of Interior (Click Day) and Prefettura Sportello Unico (SUI)"
+        employerDocs={ITALY_EMPLOYER_DOCS}
+        costRows={ITALY_COST_ROWS}
+        footnote="Indicative statutory benchmarks for employer budgeting under applicable CCNL agreements; confirm current INPS/INAIL rates and Prefettura requirements before Click Day. Zero worker-paid recruitment fees."
+      />
 
       {/* FAQs */}
       <section className="py-20 bg-slate-50 border-b border-slate-200">
