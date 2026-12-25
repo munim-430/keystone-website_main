@@ -1,9 +1,87 @@
+import { createHash } from 'node:crypto';
+
 const ALLOWED_ORIGINS = new Set([
   'https://keystoneoverseasbd.com',
   'https://www.keystoneoverseasbd.com',
   'http://localhost:3000',
   'http://localhost:5173',
 ]);
+
+function sha256Lower(value: string | null | undefined): string | undefined {
+  if (!value) return undefined;
+  const normalized = value.trim().toLowerCase();
+  return normalized ? createHash('sha256').update(normalized).digest('hex') : undefined;
+}
+
+async function sendMetaCapiLead(params: {
+  req: any;
+  eventId: string | null;
+  eventSourceUrl: string | null;
+  phoneNormalized: string | null;
+  email: string | null;
+  fbp: string | null;
+  fbc: string | null;
+  value: number;
+  contentName: string;
+}) {
+  const pixelId = process.env.META_PIXEL_ID;
+  const token = process.env.META_CAPI_TOKEN;
+  if (!pixelId || !token) return;
+
+  const forwardedFor = params.req.headers?.['x-forwarded-for'];
+  const clientIp = typeof forwardedFor === 'string' ? forwardedFor.split(',')[0].trim() : undefined;
+  const userAgent = stringValue(params.req.headers?.['user-agent'], 500) || undefined;
+
+  const userData: Record<string, unknown> = {
+    country: [sha256Lower('bd')],
+  };
+  const ph = sha256Lower(params.phoneNormalized);
+  const em = sha256Lower(params.email);
+  if (ph) userData.ph = [ph];
+  if (em) userData.em = [em];
+  if (clientIp) userData.client_ip_address = clientIp;
+  if (userAgent) userData.client_user_agent = userAgent;
+  if (params.fbp) userData.fbp = params.fbp;
+  if (params.fbc) userData.fbc = params.fbc;
+
+  const payload: Record<string, unknown> = {
+    data: [
+      {
+        event_name: 'Lead',
+        event_time: Math.floor(Date.now() / 1000),
+        event_id: params.eventId || undefined,
+        event_source_url: params.eventSourceUrl || undefined,
+        action_source: 'website',
+        user_data: userData,
+        custom_data: {
+          currency: 'BDT',
+          value: params.value,
+          content_name: params.contentName,
+        },
+      },
+    ],
+  };
+
+  if (process.env.META_TEST_EVENT_CODE) {
+    payload.test_event_code = process.env.META_TEST_EVENT_CODE;
+  }
+
+  try {
+    const res = await fetch(
+      `https://graph.facebook.com/v21.0/${pixelId}/events?access_token=${encodeURIComponent(token)}`,
+      {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload),
+      },
+    );
+    if (!res.ok) {
+      console.error('meta-capi', res.status, (await res.text()).slice(0, 300));
+    }
+  } catch (err) {
+    console.error('meta-capi-err', err);
+  }
+}
 
 function normalizePhone(value: unknown) {
   if (typeof value !== 'string') return null;
@@ -156,6 +234,24 @@ export default async function handler(req: any, res: any) {
         metadata,
       }),
     });
+
+    // Only train Meta CAPI on qualified visa_score leads (score >= 60) or direct contact inquiries
+    if (!eventOnly && (kind === 'contact' || (kind === 'visa_score' && Number(body.score) >= 60))) {
+      await sendMetaCapiLead({
+        req,
+        eventId: stringValue(body.event_id, 120),
+        eventSourceUrl: stringValue(body.event_source_url, 500),
+        phoneNormalized,
+        email,
+        fbp: stringValue(body.fbp, 200),
+        fbc: stringValue(body.fbc, 200),
+        value: kind === 'visa_score' ? 1500 : 500,
+        contentName:
+          stringValue(body.country_interest, 120) ||
+          stringValue(body.preferred_destination, 120) ||
+          kind,
+      });
+    }
 
     return res.status(200).json({ ok: true, lead_id: leadId });
   } catch (error) {
